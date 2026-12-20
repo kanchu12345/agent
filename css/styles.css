@@ -1254,10 +1254,10 @@ section[id] {
 
 .train-motion-track {
   position: relative;
-  width: min(88%, 620px);
-  margin-left: -2%;
+  width: 102%;
+  margin-left: -1%;
   transform-origin: left center;
-  transform: translate3d(-2%, 0, 0) scale(1);
+  transform: translate3d(-1.5%, 0, 0) scale(1);
   transition: transform 0.2s ease-out;
   will-change: transform;
   pointer-events: none;
@@ -1286,22 +1286,25 @@ section[id] {
 
 .round-train-img {
   width: 100%;
+  max-height: clamp(140px, 21vw, 290px);
   height: auto;
+  object-fit: contain;
+  object-position: left bottom;
   display: block;
   animation: trainChug 1.6s ease-in-out infinite;
   -webkit-mask-image:
-    linear-gradient(to right, #000 0%, #000 84%, transparent 98%),
-    linear-gradient(to bottom, #000 0%, #000 66%, transparent 98%);
+    linear-gradient(to right, #000 0%, #000 88%, transparent 99%),
+    linear-gradient(to bottom, #000 0%, #000 74%, transparent 99%);
   -webkit-mask-composite: source-in;
   mask-image:
-    linear-gradient(to right, #000 0%, #000 84%, transparent 98%),
-    linear-gradient(to bottom, #000 0%, #000 66%, transparent 98%);
+    linear-gradient(to right, #000 0%, #000 88%, transparent 99%),
+    linear-gradient(to bottom, #000 0%, #000 74%, transparent 99%);
   mask-composite: intersect;
 }
 
 .train-headlight-glow {
   position: absolute;
-  right: 14.5%;
+  right: 8.6%;
   top: 22.5%;
   width: 44px;
   height: 44px;
@@ -1314,7 +1317,7 @@ section[id] {
 
 .train-steam {
   position: absolute;
-  right: 18%;
+  right: 11%;
   top: 15%;
   width: 56px;
   height: 56px;
