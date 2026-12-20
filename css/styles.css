@@ -1784,10 +1784,15 @@ section[id] {
   padding-bottom: 2.25rem;
 }
 
+.day-intro-grid {
+  margin-bottom: 2.5rem;
+  align-items: center;
+}
+
 .day-intro-header {
   max-width: 680px;
   text-align: left;
-  margin-bottom: 2.5rem;
+  margin-bottom: 0;
 }
 
 .day-stagger-card.is-hidden-slide,
