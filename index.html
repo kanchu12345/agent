@@ -23,7 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="preload" as="image" href="assets/images/hero-sigiriya.webp" type="image/webp">
-  <link rel="stylesheet" href="css/styles.css?v=43">
+  <link rel="stylesheet" href="css/styles.css?v=44">
   <link rel="stylesheet" href="css/cms-editor.css?v=1">
 </head>
 <body>
@@ -860,95 +860,79 @@
           </p>
         </header>
 
-        <div class="circle-grid circle-grid--4" id="day-tours-carousel">
-          <!-- Slide Group 0 (4 Iconic Day Tours matching reference) -->
-          <article class="circle-card circle-card--compact reveal" style="--stagger: 0;" data-day-group="0">
-            <div class="circle-card__photo-wrap">
-              <div class="circle-card__orbit" aria-hidden="true"></div>
-              <div class="circle-card__photo">
-                <img src="assets/images/dest-kandy.webp" alt="Kandy City Tour Temple of the Sacred Tooth Relic" width="600" height="600" loading="lazy">
-              </div>
+        <div class="stagger-grid day-stagger-grid" id="day-tours-carousel">
+          <!-- Slide Group 0 (4 Iconic Day Tours in Staggered Portrait Layout) -->
+          <article class="stagger-card day-stagger-card reveal" style="--stagger: 0;" data-day-group="0">
+            <img src="assets/images/dest-kandy.webp" alt="Kandy City Tour Temple of the Sacred Tooth Relic" width="600" height="800" loading="lazy">
+            <div class="stagger-card__scrim" aria-hidden="true"></div>
+            <div class="stagger-card__body">
+              <h3 class="ramayana-card__title">Kandy City Tour</h3>
+              <button class="stagger-card__link" type="button" data-modal-id="day-kandy">View Details &rarr;</button>
             </div>
-            <h3 class="circle-card__title">Kandy City Tour</h3>
-            <button class="text-cta" type="button" data-modal-id="day-kandy">Read More <span aria-hidden="true">&rarr;</span></button>
           </article>
 
-          <article class="circle-card circle-card--compact reveal" style="--stagger: 1;" data-day-group="0">
-            <div class="circle-card__photo-wrap">
-              <div class="circle-card__orbit" aria-hidden="true"></div>
-              <div class="circle-card__photo">
-                <img src="assets/images/dest-nuwara-eliya.webp" alt="Kandy to Nuwara Eliya emerald tea plantations day tour" width="600" height="600" loading="lazy">
-              </div>
+          <article class="stagger-card day-stagger-card reveal" style="--stagger: 1;" data-day-group="0">
+            <img src="assets/images/dest-nuwara-eliya.webp" alt="Kandy to Nuwara Eliya emerald tea plantations day tour" width="600" height="800" loading="lazy">
+            <div class="stagger-card__scrim" aria-hidden="true"></div>
+            <div class="stagger-card__body">
+              <h3 class="ramayana-card__title">Kandy to Nuwara Eliya</h3>
+              <button class="stagger-card__link" type="button" data-modal-id="day-nuwara">View Details &rarr;</button>
             </div>
-            <h3 class="circle-card__title">Kandy to Nuwara Eliya</h3>
-            <button class="text-cta" type="button" data-modal-id="day-nuwara">Read More <span aria-hidden="true">&rarr;</span></button>
           </article>
 
-          <article class="circle-card circle-card--compact reveal" style="--stagger: 2;" data-day-group="0">
-            <div class="circle-card__photo-wrap">
-              <div class="circle-card__orbit" aria-hidden="true"></div>
-              <div class="circle-card__photo">
-                <img src="assets/images/dest-yala.webp" alt="Kandy to Pinnawala elephant experience day tour" width="600" height="600" loading="lazy">
-              </div>
+          <article class="stagger-card day-stagger-card reveal" style="--stagger: 2;" data-day-group="0">
+            <img src="assets/images/dest-yala.webp" alt="Kandy to Pinnawala elephant experience day tour" width="600" height="800" loading="lazy">
+            <div class="stagger-card__scrim" aria-hidden="true"></div>
+            <div class="stagger-card__body">
+              <h3 class="ramayana-card__title">Kandy to Pinnawala</h3>
+              <button class="stagger-card__link" type="button" data-modal-id="day-pinnawala">View Details &rarr;</button>
             </div>
-            <h3 class="circle-card__title">Kandy to Pinnawala</h3>
-            <button class="text-cta" type="button" data-modal-id="day-pinnawala">Read More <span aria-hidden="true">&rarr;</span></button>
           </article>
 
-          <article class="circle-card circle-card--compact reveal" style="--stagger: 3;" data-day-group="0">
-            <div class="circle-card__photo-wrap">
-              <div class="circle-card__orbit" aria-hidden="true"></div>
-              <div class="circle-card__photo">
-                <img src="assets/images/hero-sigiriya.webp" alt="Kandy to Sigiriya Rock Fortress day tour" width="600" height="600" loading="lazy">
-              </div>
+          <article class="stagger-card day-stagger-card reveal" style="--stagger: 3;" data-day-group="0">
+            <img src="assets/images/hero-sigiriya.webp" alt="Kandy to Sigiriya Rock Fortress day tour" width="600" height="800" loading="lazy">
+            <div class="stagger-card__scrim" aria-hidden="true"></div>
+            <div class="stagger-card__body">
+              <h3 class="ramayana-card__title">Kandy to Sigiriya Day Tour</h3>
+              <button class="stagger-card__link" type="button" data-modal-id="day-sigiriya">View Details &rarr;</button>
             </div>
-            <h3 class="circle-card__title">Kandy to Sigiriya Day Tour</h3>
-            <button class="text-cta" type="button" data-modal-id="day-sigiriya">Read More <span aria-hidden="true">&rarr;</span></button>
           </article>
 
           <!-- Slide Group 1 (4 Additional Popular Day Tours) -->
-          <article class="circle-card circle-card--compact reveal is-hidden-slide" style="--stagger: 0;" data-day-group="1">
-            <div class="circle-card__photo-wrap">
-              <div class="circle-card__orbit" aria-hidden="true"></div>
-              <div class="circle-card__photo">
-                <img src="assets/images/hero-ella.webp" alt="Ella Nine Arch Bridge and Little Adam's Peak day tour" width="600" height="600" loading="lazy">
-              </div>
+          <article class="stagger-card day-stagger-card reveal is-hidden-slide" style="--stagger: 0;" data-day-group="1">
+            <img src="assets/images/hero-ella.webp" alt="Ella Nine Arch Bridge and Little Adam's Peak day tour" width="600" height="800" loading="lazy">
+            <div class="stagger-card__scrim" aria-hidden="true"></div>
+            <div class="stagger-card__body">
+              <h3 class="ramayana-card__title">Ella Scenic Day Tour</h3>
+              <button class="stagger-card__link" type="button" data-modal-id="day-ella">View Details &rarr;</button>
             </div>
-            <h3 class="circle-card__title">Ella Scenic Day Tour</h3>
-            <button class="text-cta" type="button" data-modal-id="day-ella">Read More <span aria-hidden="true">&rarr;</span></button>
           </article>
 
-          <article class="circle-card circle-card--compact reveal is-hidden-slide" style="--stagger: 1;" data-day-group="1">
-            <div class="circle-card__photo-wrap">
-              <div class="circle-card__orbit" aria-hidden="true"></div>
-              <div class="circle-card__photo">
-                <img src="assets/images/dest-galle.webp" alt="Galle Dutch Fort and Southern Coast day tour" width="600" height="600" loading="lazy">
-              </div>
+          <article class="stagger-card day-stagger-card reveal is-hidden-slide" style="--stagger: 1;" data-day-group="1">
+            <img src="assets/images/dest-galle.webp" alt="Galle Dutch Fort and Southern Coast day tour" width="600" height="800" loading="lazy">
+            <div class="stagger-card__scrim" aria-hidden="true"></div>
+            <div class="stagger-card__body">
+              <h3 class="ramayana-card__title">Galle Fort Day Tour</h3>
+              <button class="stagger-card__link" type="button" data-modal-id="day-galle">View Details &rarr;</button>
             </div>
-            <h3 class="circle-card__title">Galle Fort Day Tour</h3>
-            <button class="text-cta" type="button" data-modal-id="day-galle">Read More <span aria-hidden="true">&rarr;</span></button>
           </article>
 
-          <article class="circle-card circle-card--compact reveal is-hidden-slide" style="--stagger: 2;" data-day-group="1">
-            <div class="circle-card__photo-wrap">
-              <div class="circle-card__orbit" aria-hidden="true"></div>
-              <div class="circle-card__photo">
-                <img src="assets/images/service-transfers.webp" alt="Colombo City Highlights private day tour" width="600" height="600" loading="lazy">
-              </div>
+          <article class="stagger-card day-stagger-card reveal is-hidden-slide" style="--stagger: 2;" data-day-group="1">
+            <img src="assets/images/service-transfers.webp" alt="Colombo City Highlights private day tour" width="600" height="800" loading="lazy">
+            <div class="stagger-card__scrim" aria-hidden="true"></div>
+            <div class="stagger-card__body">
+              <h3 class="ramayana-card__title">Colombo City Day Tour</h3>
+              <button class="stagger-card__link" type="button" data-modal-id="day-colombo">View Details &rarr;</button>
             </div>
-            <h3 class="circle-card__title">Colombo City Day Tour</h3>
-            <button class="text-cta" type="button" data-modal-id="day-colombo">Read More <span aria-hidden="true">&rarr;</span></button>
           </article>
 
-          <article class="circle-card circle-card--compact reveal is-hidden-slide" style="--stagger: 3;" data-day-group="1">
-            <div class="circle-card__photo-wrap">
-              <div class="circle-card__orbit" aria-hidden="true"></div>
-              <div class="circle-card__photo">
-                <img src="assets/images/service-wildlife.webp" alt="Yala National Park Wildlife Safari day tour" width="600" height="600" loading="lazy">
-              </div>
+          <article class="stagger-card day-stagger-card reveal is-hidden-slide" style="--stagger: 3;" data-day-group="1">
+            <img src="assets/images/service-wildlife.webp" alt="Yala National Park Wildlife Safari day tour" width="600" height="800" loading="lazy">
+            <div class="stagger-card__scrim" aria-hidden="true"></div>
+            <div class="stagger-card__body">
+              <h3 class="ramayana-card__title">Yala Wildlife Day Tour</h3>
+              <button class="stagger-card__link" type="button" data-modal-id="day-yala">View Details &rarr;</button>
             </div>
-            <h3 class="circle-card__title">Yala Wildlife Day Tour</h3>
-            <button class="text-cta" type="button" data-modal-id="day-yala">Read More <span aria-hidden="true">&rarr;</span></button>
           </article>
         </div>
 
@@ -1021,7 +1005,7 @@
             </article>
 
             <article class="stagger-card ramayana-card reveal" style="--stagger: 2;">
-              <img src="assets/images/exp-culture.webp" alt="8 Days Ramayana Tour ancient heritage and sacred sites" width="600" height="800" loading="lazy">
+              <img src="assets/images/hero-sigiriya.webp" alt="8 Days Ramayana Tour ancient heritage and sacred sites" width="600" height="800" loading="lazy">
               <div class="stagger-card__scrim" aria-hidden="true"></div>
               <div class="stagger-card__body">
                 <h3 class="ramayana-card__title">8 Days Ramayana Tour</h3>

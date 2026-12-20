@@ -1742,12 +1742,21 @@ section[id] {
   .ramayana-flank--right { animation: none !important; }
 }
 
-.stagger-grid.ramayana-cards {
+.stagger-grid.ramayana-cards,
+.stagger-grid.day-stagger-grid {
   position: relative;
   z-index: 3;
-  max-width: 820px;
+  max-width: 980px;
   margin-top: 0;
   margin-inline: auto;
+}
+
+.day-stagger-grid {
+  padding-bottom: 2.25rem;
+}
+
+.day-stagger-card.is-hidden-slide {
+  display: none;
 }
 
 .ramayana-card__title {
