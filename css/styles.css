@@ -1363,7 +1363,7 @@ section[id] {
 .round-cards-overlap {
   position: relative;
   z-index: 2;
-  margin-top: clamp(-6.5rem, -7vw, -2.25rem);
+  margin-top: clamp(1rem, 2.5vw, 2rem);
 }
 
 .round-cards-grid {
