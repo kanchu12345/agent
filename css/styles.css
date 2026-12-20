@@ -2786,15 +2786,59 @@ section[id] {
   }
   .booking-flank--left {
     left: auto;
-    right: calc(50% + 324px);
-    width: clamp(275px, 24.5vw, 355px);
+    right: calc(50% + 298px);
+    width: clamp(330px, 29vw, 435px);
   }
-  .booking-flank--left img {
+  .booking-turtle-stage {
+    position: relative;
+    width: 100%;
+  }
+  .booking-flank--left .booking-turtle-img {
     width: 100%;
     height: auto;
     display: block;
-    filter: drop-shadow(0 18px 28px rgba(15, 44, 35, 0.22));
+    transform: rotate(-11deg);
+    transform-origin: 50% 52%;
+    filter: drop-shadow(0 20px 30px rgba(15, 44, 35, 0.22));
+    animation: turtleSwimFloat 5.5s ease-in-out infinite;
   }
+  .turtle-bubbles {
+    position: absolute;
+    left: 84%;
+    top: 26%;
+    width: 74px;
+    height: 225px;
+    transform: translate(-50%, -88%);
+    pointer-events: none;
+    overflow: visible;
+  }
+  .turtle-bubble {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle at 30% 28%,
+      rgba(255, 255, 255, 0.96) 0%,
+      rgba(145, 222, 236, 0.56) 46%,
+      rgba(20, 124, 145, 0.28) 84%,
+      rgba(255, 255, 255, 0.72) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    box-shadow:
+      inset 0 1px 3px rgba(255, 255, 255, 0.95),
+      0 3px 10px rgba(20, 124, 145, 0.24);
+    opacity: 0;
+    will-change: transform, opacity;
+  }
+  .turtle-bubble.tb-1 { width: 10px; height: 10px; left: 46%; animation: turtleBubbleRiseA 3.6s ease-in infinite 0.0s; }
+  .turtle-bubble.tb-2 { width: 15px; height: 15px; left: 54%; animation: turtleBubbleRiseB 4.4s ease-in infinite 0.7s; }
+  .turtle-bubble.tb-3 { width: 8px;  height: 8px;  left: 42%; animation: turtleBubbleRiseA 3.1s ease-in infinite 1.3s; }
+  .turtle-bubble.tb-4 { width: 18px; height: 18px; left: 50%; animation: turtleBubbleRiseB 5.0s ease-in infinite 1.9s; }
+  .turtle-bubble.tb-5 { width: 9px;  height: 9px;  left: 58%; animation: turtleBubbleRiseA 3.8s ease-in infinite 2.5s; }
+  .turtle-bubble.tb-6 { width: 13px; height: 13px; left: 44%; animation: turtleBubbleRiseB 4.6s ease-in infinite 3.1s; }
+  .turtle-bubble.tb-7 { width: 7px;  height: 7px;  left: 52%; animation: turtleBubbleRiseA 3.0s ease-in infinite 3.6s; }
+  .turtle-bubble.tb-8 { width: 12px; height: 12px; left: 48%; animation: turtleBubbleRiseB 4.2s ease-in infinite 1.1s; }
   .booking-flank--right {
     left: calc(50% + 330px);
     right: auto;
@@ -2806,6 +2850,70 @@ section[id] {
     height: auto;
     display: block;
     filter: drop-shadow(0 18px 28px rgba(15, 44, 35, 0.22));
+  }
+}
+
+@keyframes turtleSwimFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(-11deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-8deg);
+  }
+}
+
+@keyframes turtleBubbleRiseA {
+  0% {
+    transform: translate(0, 0) scale(0.35);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.94;
+  }
+  45% {
+    transform: translate(-11px, -88px) scale(0.95);
+    opacity: 0.88;
+  }
+  80% {
+    transform: translate(9px, -168px) scale(1.12);
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate(-4px, -215px) scale(1.22);
+    opacity: 0;
+  }
+}
+
+@keyframes turtleBubbleRiseB {
+  0% {
+    transform: translate(0, 0) scale(0.3);
+    opacity: 0;
+  }
+  14% {
+    opacity: 0.92;
+  }
+  48% {
+    transform: translate(13px, -95px) scale(0.98);
+    opacity: 0.84;
+  }
+  82% {
+    transform: translate(-8px, -178px) scale(1.15);
+    opacity: 0.42;
+  }
+  100% {
+    transform: translate(6px, -230px) scale(1.26);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .booking-flank--left .booking-turtle-img {
+    animation: none;
+    transform: rotate(-11deg);
+  }
+  .turtle-bubble {
+    animation: none !important;
+    display: none;
   }
 }
 
