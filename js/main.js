@@ -328,6 +328,57 @@
     bookingStatus.innerHTML = '';
   }
 
+  const bookingWhatsappBtn = document.getElementById('booking-whatsapp-btn');
+  const contactInput = document.getElementById('booking-contact');
+
+  function validateAndBuildBooking() {
+    clearStatus();
+
+    const tourType = tourTypeSelect ? tourTypeSelect.value.trim() : '';
+    const destination = destinationSelect ? destinationSelect.value.trim() : '';
+    const dateVal = travelDateInput ? travelDateInput.value.trim() : '';
+    const travellers = Number.parseInt(travellersInput ? travellersInput.value : '', 10);
+    const guestName = nameInput ? nameInput.value.trim() : '';
+    const guestContact = contactInput ? contactInput.value.trim() : '';
+
+    let ok = true;
+    if (!tourType) { setError(tourTypeSelect, 'Please choose a tour category or service.'); ok = false; }
+    if (!destination) { setError(destinationSelect, 'Please choose a destination.'); ok = false; }
+    if (!dateVal) {
+      setError(travelDateInput, 'Please select your travel date.');
+      ok = false;
+    } else if (travelDateInput.min && dateVal < travelDateInput.min) {
+      setError(travelDateInput, 'Please choose today or a future date.');
+      ok = false;
+    }
+    if (Number.isNaN(travellers) || travellers < 1 || travellers > 30) {
+      setError(travellersInput, 'Enter between 1 and 30 travellers.');
+      ok = false;
+    }
+
+    if (!ok) {
+      if (bookingStatus) {
+        bookingStatus.className = 'booking-status booking-status--error is-visible';
+        bookingStatus.textContent = 'Please complete all required journey details above.';
+      }
+      return null;
+    }
+
+    const lines = [
+      'Hello Ceylon Voyage Sri Lanka,',
+      guestName ? `My name is ${guestName}. I would like to enquire about:` : 'I would like to enquire about:',
+      `• Tour / Service: ${tourType}`,
+      `• Destination: ${destination}`,
+      `• Preferred Travel Date: ${dateVal}`,
+      `• Travellers: ${travellers}`,
+      guestContact ? `• Contact: ${guestContact}` : '',
+      '',
+      'Please share a tailored itinerary and quote. Thank you!'
+    ].filter(Boolean);
+
+    return { tourType, destination, dateVal, travellers, waUrl: buildWhatsAppUrl(lines.join('\n')) };
+  }
+
   if (bookingForm) {
     [tourTypeSelect, destinationSelect, travelDateInput, travellersInput].forEach((el) => {
       if (!el) return;
@@ -337,59 +388,33 @@
 
     bookingForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      clearStatus();
-
-      const tourType = tourTypeSelect ? tourTypeSelect.value.trim() : '';
-      const destination = destinationSelect ? destinationSelect.value.trim() : '';
-      const dateVal = travelDateInput ? travelDateInput.value.trim() : '';
-      const travellers = Number.parseInt(travellersInput ? travellersInput.value : '', 10);
-      const guestName = nameInput ? nameInput.value.trim() : '';
-
-      let ok = true;
-      if (!tourType) { setError(tourTypeSelect, 'Please choose a tour category or service.'); ok = false; }
-      if (!destination) { setError(destinationSelect, 'Please choose a destination.'); ok = false; }
-      if (!dateVal) {
-        setError(travelDateInput, 'Please select your travel date.');
-        ok = false;
-      } else if (travelDateInput.min && dateVal < travelDateInput.min) {
-        setError(travelDateInput, 'Please choose today or a future date.');
-        ok = false;
-      }
-      if (Number.isNaN(travellers) || travellers < 1 || travellers > 30) {
-        setError(travellersInput, 'Enter between 1 and 30 travellers.');
-        ok = false;
-      }
-
-      if (!ok) {
-        if (bookingStatus) {
-          bookingStatus.className = 'booking-status booking-status--error is-visible';
-          bookingStatus.textContent = 'Please complete all required journey details above.';
-        }
-        return;
-      }
-
-      const lines = [
-        'Hello Ceylon Voyage Sri Lanka,',
-        guestName ? `My name is ${guestName}. I would like to enquire about:` : 'I would like to enquire about:',
-        `• Tour / Service: ${tourType}`,
-        `• Destination: ${destination}`,
-        `• Preferred Travel Date: ${dateVal}`,
-        `• Travellers: ${travellers}`,
-        '',
-        'Please share a tailored itinerary and quote. Thank you!'
-      ];
-      const waUrl = buildWhatsAppUrl(lines.join('\n'));
+      const result = validateAndBuildBooking();
+      if (!result) return;
 
       if (bookingStatus) {
         bookingStatus.className = 'booking-status booking-status--success is-visible';
         bookingStatus.innerHTML = `
-          <span>Your inquiry is ready for WhatsApp with Ceylon Voyage Sri Lanka.</span>
-          <a class="pill-btn pill-btn--gold" style="min-height: 38px; padding: 0.4rem 1rem;" href="${waUrl}" target="_blank" rel="noopener noreferrer">Open WhatsApp</a>
+          <span>Quote request prepared for <strong>${result.tourType}</strong> (${result.destination}, ${result.travellers} travellers).</span>
+          <a class="pill-btn pill-btn--gold" style="min-height: 38px; padding: 0.4rem 1rem;" href="${result.waUrl}" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
         `;
       }
-
-      window.open(waUrl, '_blank', 'noopener,noreferrer');
     });
+
+    if (bookingWhatsappBtn) {
+      bookingWhatsappBtn.addEventListener('click', () => {
+        const result = validateAndBuildBooking();
+        if (!result) return;
+
+        if (bookingStatus) {
+          bookingStatus.className = 'booking-status booking-status--success is-visible';
+          bookingStatus.innerHTML = `
+            <span>Opening WhatsApp with your Sri Lanka itinerary details.</span>
+            <a class="pill-btn pill-btn--gold" style="min-height: 38px; padding: 0.4rem 1rem;" href="${result.waUrl}" target="_blank" rel="noopener noreferrer">Open WhatsApp</a>
+          `;
+        }
+        window.open(result.waUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -907,5 +932,77 @@
       }
     }, { passive: true });
     updateTrainPosition();
+  }
+
+  /* ------------------------------------------------------------------------
+     12. Curated Tour Packages — Interactive Category Tabs & Nav Hash Sync
+     ------------------------------------------------------------------------ */
+  const tourTabs = Array.from(document.querySelectorAll('.tour-tab[data-tour-tab]'));
+  const tourPanels = Array.from(document.querySelectorAll('.tour-tab-panel[data-tour-panel]'));
+  const curatedTabsSection = document.getElementById('curated-tours-tabs');
+
+  const HASH_TO_TAB = {
+    '#round-tours': 'round',
+    '#wildlife-tours': 'wildlife',
+    '#cultural-tours': 'cultural',
+    '#east-coast': 'east-coast',
+    '#budget-tours': 'budget'
+  };
+
+  function activateTourTab(tabKey, scrollToSection = false) {
+    if (!tourTabs.length || !tourPanels.length) return;
+    tourTabs.forEach((btn) => {
+      const isMatch = btn.getAttribute('data-tour-tab') === tabKey;
+      btn.classList.toggle('is-active', isMatch);
+      btn.setAttribute('aria-selected', String(isMatch));
+    });
+    tourPanels.forEach((panel) => {
+      const isMatch = panel.getAttribute('data-tour-panel') === tabKey;
+      panel.classList.toggle('is-active', isMatch);
+      panel.hidden = !isMatch;
+    });
+    if (scrollToSection && curatedTabsSection) {
+      curatedTabsSection.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+    }
+  }
+
+  if (tourTabs.length && tourPanels.length) {
+    tourTabs.forEach((btn, idx) => {
+      btn.addEventListener('click', () => {
+        activateTourTab(btn.getAttribute('data-tour-tab'), false);
+      });
+      btn.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          const next = tourTabs[(idx + 1) % tourTabs.length];
+          next.focus();
+          activateTourTab(next.getAttribute('data-tour-tab'), false);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          const prev = tourTabs[(idx - 1 + tourTabs.length) % tourTabs.length];
+          prev.focus();
+          activateTourTab(prev.getAttribute('data-tour-tab'), false);
+        }
+      });
+    });
+
+    // Sync header/mobile/footer links pointing to consolidated category hashes
+    Object.keys(HASH_TO_TAB).forEach((hash) => {
+      document.querySelectorAll(`a[href="${hash}"]`).forEach((link) => {
+        link.addEventListener('click', (e) => {
+          if (hash !== '#round-tours') {
+            e.preventDefault();
+            activateTourTab(HASH_TO_TAB[hash], true);
+          } else {
+            activateTourTab('round', false);
+          }
+        });
+      });
+    });
+
+    // Activate matching tab if page loads with a category hash
+    if (HASH_TO_TAB[window.location.hash]) {
+      activateTourTab(HASH_TO_TAB[window.location.hash], false);
+    }
   }
 })();
