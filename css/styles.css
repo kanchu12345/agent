@@ -1244,10 +1244,12 @@ section[id] {
 
 .round-train-stage {
   position: relative;
+  z-index: 1;
   width: 100%;
   overflow: hidden;
   margin-top: 1.25rem;
   line-height: 0;
+  pointer-events: none;
 }
 
 .train-motion-track {
@@ -1258,9 +1260,12 @@ section[id] {
   transform: translate3d(-2%, 0, 0) scale(1);
   transition: transform 0.2s ease-out;
   will-change: transform;
+  pointer-events: none;
 }
 
 .round-stagger-wrap {
+  position: relative;
+  z-index: 5;
   margin-top: 2.5rem;
 }
 
