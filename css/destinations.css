@@ -3,9 +3,10 @@
    ========================================================================== */
 
 .site-header.is-scrolled {
-  background: rgba(15, 44, 35, 0.96);
+  background: #0F2C23;
+  background-color: #0F2C23;
   background-image: none;
-  backdrop-filter: blur(14px);
+  backdrop-filter: none;
 }
 
 .dest-hero {
