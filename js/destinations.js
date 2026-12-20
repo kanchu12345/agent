@@ -1,0 +1,479 @@
+/* ==========================================================================
+   CEYLON VOYAGE SRI LANKA — Destinations Catalog, Filter & Detail Modal
+   ========================================================================== */
+
+(() => {
+  'use strict';
+
+  const DESTINATIONS = [
+    {
+      id: 'adams-peak',
+      name: "Adam's Peak",
+      category: 'culture',
+      categoryLabel: 'Culture & Heritage',
+      province: 'Sabaragamuwa Province',
+      unesco: true,
+      tagline: 'A Sacred Climb Above the Clouds',
+      description: "Adam's Peak (Sri Pada) is a revered mountain sanctuary famed for its nighttime lantern-lit pilgrimage trail, spiritual heritage, and breathtaking sunrise views above a sea of clouds.",
+      bestTime: 'December to May',
+      idealStay: '1–2 Days',
+      image: 'assets/images/service-adventure.webp',
+      highlights: ['Lantern-lit sunrise summit climb', 'Sacred footprint shrine at 2,243m', 'Panoramic views over Peak Wilderness Sanctuary']
+    },
+    {
+      id: 'ambuluwawa-tower',
+      name: 'Ambuluwawa Tower',
+      category: 'culture',
+      categoryLabel: 'Culture & Heritage',
+      province: 'Central Province',
+      unesco: false,
+      tagline: 'Panoramic Peaks & Cultural Harmony',
+      description: 'Rising above Gampola in the central hills, Ambuluwawa is celebrated for its iconic spiral tower, sweeping 360-degree mountain vistas, and multi-religious biodiversity sanctuary.',
+      bestTime: 'January to April',
+      idealStay: '1 Day',
+      image: 'assets/images/dest-nuwara-eliya.webp',
+      highlights: ['Iconic winding white spiral tower', '360-degree misty highland views', 'Multi-faith shrines & botanical gardens']
+    },
+    {
+      id: 'anuradhapura',
+      name: 'Anuradhapura',
+      category: 'culture',
+      categoryLabel: 'Culture & Heritage',
+      province: 'North Central Province',
+      unesco: true,
+      tagline: "A Sacred Journey Through Sri Lanka's Ancient Kingdom",
+      description: 'Step into over two millennia of island history among monumental brick stupas, ancient monastic complexes, carved moonstones, and the sacred Jaya Sri Maha Bodhi tree.',
+      bestTime: 'January to March',
+      idealStay: '1–2 Days',
+      image: 'assets/images/exp-culture.webp',
+      highlights: ['Jaya Sri Maha Bodhi sacred fig tree', 'Ruwanwelisaya & Jetavanaramaya stupas', 'Ancient stone reservoirs & royal gardens']
+    },
+    {
+      id: 'arugam-bay',
+      name: 'Arugam Bay',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Eastern Province',
+      unesco: false,
+      tagline: "Ride the Waves on Sri Lanka's Wild East Coast",
+      description: 'A world-renowned surf bay framed by swaying palms, golden crescent beaches, tranquil lagoons, and laid-back coastal cafes on the sun-drenched eastern shore.',
+      bestTime: 'May to September',
+      idealStay: '2–3 Days',
+      image: 'assets/images/service-beach.webp',
+      highlights: ['World-class right-hand point breaks', 'Pottuvil Lagoon mangrove boat safari', 'Kumana National Park birdlife nearby']
+    },
+    {
+      id: 'bentota',
+      name: 'Bentota',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Southern Province',
+      unesco: false,
+      tagline: 'Where Tranquil River Meets Golden Ocean',
+      description: 'Sri Lanka’s premier resort coast combines wide palm-fringed sands, calm river mangrove safaris, water sports, and Geoffrey Bawa’s celebrated tropical modernist gardens.',
+      bestTime: 'Nov – Apr',
+      idealStay: '2–3 Days',
+      image: 'assets/images/hero-beach.webp',
+      highlights: ['Bentota River mangrove boat cruise', 'Brief Garden & Lunuganga Estate', 'Sea turtle conservation hatcheries']
+    },
+    {
+      id: 'colombo',
+      name: 'Colombo',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Western Province',
+      unesco: false,
+      tagline: 'Where Heritage, Culture, and City Life Converge',
+      description: 'The vibrant oceanfront capital blends colonial-era architecture, contemporary art galleries, bustling spice markets, lakeside temples, and acclaimed Sri Lankan dining.',
+      bestTime: 'Year-round',
+      idealStay: '1–2 Days',
+      image: 'assets/images/service-transfers.webp',
+      highlights: ['Galle Face Green sunset promenade', 'Gangaramaya Temple & National Museum', 'Pettah markets & boutique dining']
+    },
+    {
+      id: 'dambulla',
+      name: 'Dambulla',
+      category: 'culture',
+      categoryLabel: 'Culture & Heritage',
+      province: 'Central Province',
+      unesco: false,
+      tagline: "A Gateway to Sri Lanka's Ancient Wonders",
+      description: 'Home to the awe-inspiring Golden Cave Temple filled with centuries-old Buddhist murals and statues, Dambulla is the ideal base for exploring the Cultural Triangle.',
+      bestTime: 'Year-round',
+      idealStay: '2–3 Days',
+      image: 'assets/images/hero-sigiriya.webp',
+      highlights: ['Five sacred painted rock cave shrines', 'Over 150 ancient Buddha statues', 'Easy access to Sigiriya & Minneriya']
+    },
+    {
+      id: 'ella',
+      name: 'Ella',
+      category: 'hills',
+      categoryLabel: 'Hill Country',
+      province: 'Uva Province',
+      unesco: false,
+      tagline: 'Where Misty Mountains Meet Tea Country',
+      description: 'Nestled among emerald tea estates and dramatic mountain gaps, Ella charms travellers with the iconic Nine Arch Bridge, Little Adam’s Peak, and scenic highland train journeys.',
+      bestTime: 'January to March',
+      idealStay: '2–3 Days',
+      image: 'assets/images/hero-ella.webp',
+      highlights: ['Nine Arch Bridge scenic train crossing', 'Little Adam’s Peak & Ella Rock hikes', 'Ravana Falls & artisan tea factories']
+    },
+    {
+      id: 'galle',
+      name: 'Galle',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Southern Province',
+      unesco: true,
+      tagline: 'Where Colonial Charm Meets Coastal Beauty',
+      description: 'Wander cobblestone lanes inside the 17th-century Dutch Fort, lined with boutique mansions, spice shops, oceanfront ramparts, and the iconic white Galle Lighthouse.',
+      bestTime: 'December to April',
+      idealStay: '1–2 Days',
+      image: 'assets/images/dest-galle.webp',
+      highlights: ['UNESCO Dutch Fort sunset rampart walk', 'Galle Lighthouse & Maritime Museum', 'Boutique cafes, galleries & artisan shops']
+    },
+    {
+      id: 'hikkaduwa',
+      name: 'Hikkaduwa',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Southern Province',
+      unesco: false,
+      tagline: 'Where Surfing Meets Marine Wonders',
+      description: 'A lively southern beach town famous for shallow coral reefs, wild green sea turtles swimming close to shore, reef surf breaks, and vibrant oceanfront sunsets.',
+      bestTime: 'November to March',
+      idealStay: '1–2 Days',
+      image: 'assets/images/dest-mirissa.webp',
+      highlights: ['Snorkeling with sea turtles & reef fish', 'Hikkaduwa Coral Sanctuary glass-bottom boats', 'Beginner & intermediate surf breaks']
+    },
+    {
+      id: 'horton-plains',
+      name: 'Horton Plains',
+      category: 'wildlife',
+      categoryLabel: 'Wildlife & Nature',
+      province: 'Central Province',
+      unesco: false,
+      tagline: 'Misty Highlands and Breathtaking Mountain Views',
+      description: 'A dramatic cloud-forest plateau standing over 2,000 metres high, featuring sweeping highland grasslands, Baker’s Falls, endemic sambar deer, and the sheer cliff of World’s End.',
+      bestTime: 'January to March',
+      idealStay: '1 Day',
+      image: 'assets/images/service-adventure.webp',
+      highlights: ["World's End 880m sheer cliff drop", "Baker's Falls scenic trail loop", 'Cloud forest & endemic highland wildlife']
+    },
+    {
+      id: 'induruwa-beach',
+      name: 'Induruwa Beach',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Southern Province',
+      unesco: false,
+      tagline: 'A Peaceful Escape by the Sea',
+      description: 'Just south of Bentota, Induruwa offers an uncrowded stretch of golden sand, gentle tropical breezes, serene beachfront villas, and unforgettable Indian Ocean sunsets.',
+      bestTime: 'November to April',
+      idealStay: '1–2 Days',
+      image: 'assets/images/hero-beach.webp',
+      highlights: ['Quiet uncrowded palm-lined shoreline', 'Boutique beachfront retreats', 'Nearby Kosgoda turtle conservation']
+    },
+    {
+      id: 'kalpitiya',
+      name: 'Kalpitiya',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'North Western Province',
+      unesco: false,
+      tagline: "An Adventure Playground on Sri Lanka's Northwestern Coast",
+      description: 'A sun-baked coastal peninsula famed for vast flat-water kitesurfing lagoons, pods of spinner dolphins offshore, Bar Reef coral snorkeling, and untouched sandy islands.',
+      bestTime: 'May to October',
+      idealStay: '2–3 Days',
+      image: 'assets/images/dest-trincomalee.webp',
+      highlights: ['World-class kitesurfing lagoons', 'Spinner dolphin watching expeditions', 'Bar Reef marine sanctuary snorkeling']
+    },
+    {
+      id: 'kandy',
+      name: 'Kandy',
+      category: 'culture',
+      categoryLabel: 'Culture & Heritage',
+      province: 'Central Province',
+      unesco: false,
+      tagline: 'A Timeless Journey Through Royal Heritage',
+      description: 'Sri Lanka’s last royal hill capital encircles a tranquil lake and safeguards the revered Temple of the Sacred Tooth Relic, Peradeniya Botanical Gardens, and vibrant Kandyan dance.',
+      bestTime: 'May – August',
+      idealStay: '2–3 Days',
+      image: 'assets/images/dest-kandy.webp',
+      highlights: ['Temple of the Sacred Tooth Relic', 'Royal Botanical Gardens of Peradeniya', 'Traditional Kandyan cultural performance']
+    },
+    {
+      id: 'minneriya',
+      name: 'Minneriya National Park & Wildlife',
+      category: 'wildlife',
+      categoryLabel: 'Wildlife & Nature',
+      province: 'North Central Province',
+      unesco: false,
+      tagline: 'Witness the Magic of the Wild Elephant Gathering',
+      description: 'During the dry season, hundreds of wild Asian elephants congregate along the lush shores of the ancient Minneriya tank in one of Asia’s greatest wildlife spectacles.',
+      bestTime: 'May to October',
+      idealStay: '1 Day',
+      image: 'assets/images/service-wildlife.webp',
+      highlights: ['Famous seasonal Wild Elephant Gathering', 'Private 4x4 jeep safari along Minneriya Tank', 'Rich flocks of pelicans, storks & eagles']
+    },
+    {
+      id: 'mirissa',
+      name: 'Mirissa',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Southern Province',
+      unesco: false,
+      tagline: 'Sun-Kissed Shores and Unforgettable Ocean Adventures',
+      description: 'A postcard-perfect crescent bay celebrated for Coconut Tree Hill, blue whale watching voyages, turquoise surf coves, and candlelit seafood dinners by the waves.',
+      bestTime: 'November to April',
+      idealStay: '2–3 Days',
+      image: 'assets/images/dest-mirissa.webp',
+      highlights: ['Seasonal blue whale & dolphin cruises', 'Coconut Tree Hill & Secret Beach', 'Golden sunset beach dining']
+    },
+    {
+      id: 'nuwara-eliya',
+      name: 'Nuwara Eliya',
+      category: 'hills',
+      categoryLabel: 'Hill Country',
+      province: 'Central Province',
+      unesco: false,
+      tagline: 'A Touch of English Charm in the Highlands',
+      description: 'Known as "Little England", this cool-climate hill station is wrapped in manicured Ceylon tea estates, misty waterfalls, heritage colonial bungalows, and Gregory Lake.',
+      bestTime: 'February to April',
+      idealStay: '2–3 Days',
+      image: 'assets/images/dest-nuwara-eliya.webp',
+      highlights: ['Working Ceylon tea factory & tasting', 'Gregory Lake & Victoria Park gardens', 'Colonial heritage bungalows & cool mountain air']
+    },
+    {
+      id: 'pinnawala',
+      name: 'Pinnawala',
+      category: 'wildlife',
+      categoryLabel: 'Wildlife & Nature',
+      province: 'Sabaragamuwa Province',
+      unesco: false,
+      tagline: 'A Heartwarming Encounter with Gentle Giants',
+      description: 'Set beside the Maha Oya River on the scenic route between Colombo and Kandy, Pinnawala offers memorable views of herds of Sri Lankan elephants bathing along the rocky riverbank.',
+      bestTime: 'January to April',
+      idealStay: '1 Day',
+      image: 'assets/images/dest-yala.webp',
+      highlights: ['Riverbank elephant bathing sessions', 'Scenic stop between Colombo & Kandy', 'Artisan eco-paper & spice garden visits']
+    },
+    {
+      id: 'polonnaruwa',
+      name: 'Polonnaruwa',
+      category: 'culture',
+      categoryLabel: 'Culture & Heritage',
+      province: 'North Central Province',
+      unesco: true,
+      tagline: 'Explore the Grandeur of a Forgotten Kingdom',
+      description: 'Sri Lanka’s medieval royal capital preserves exquisitely carved stone Buddha figures at Gal Vihara, grand palace ruins, lotus baths, and leafy cycling trails.',
+      bestTime: 'May to September',
+      idealStay: '1–2 Days',
+      image: 'assets/images/exp-culture.webp',
+      highlights: ['Gal Vihara rock-cut Buddha masterpieces', 'Royal Palace & Quadrangle stone ruins', 'Parakrama Samudra ancient reservoir']
+    },
+    {
+      id: 'sigiriya',
+      name: 'Sigiriya',
+      category: 'culture',
+      categoryLabel: 'Culture & Heritage',
+      province: 'Central Province',
+      unesco: false,
+      tagline: 'An Ancient Wonder Carved into the Sky',
+      description: 'Towering 200 metres above emerald jungle canopies, the 5th-century Lion Rock Fortress captivates visitors with landscaped water gardens, frescoes, and panoramic summit ruins.',
+      bestTime: 'January to April',
+      idealStay: '1–2 Days',
+      image: 'assets/images/hero-sigiriya.webp',
+      highlights: ['Lion Rock Fortress summit climb', 'Ancient water gardens & Mirror Wall', 'Pidurangala Rock sunrise viewpoint']
+    },
+    {
+      id: 'tangalle',
+      name: 'Tangalle',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Southern Province',
+      unesco: false,
+      tagline: 'Secluded Shores and Serene Coastal Beauty',
+      description: 'Along the tranquil deep south, Tangalle boasts sweeping palm-backed bays, turquoise lagoons, luxury boutique hideaways, and protected sea turtle nesting beaches at Rekawa.',
+      bestTime: 'November to April',
+      idealStay: '2–3 Days',
+      image: 'assets/images/service-hotels.webp',
+      highlights: ['Secluded Goyambokka & Silent Beach', 'Rekawa sea turtle nesting sanctuary', 'Mulkirigala Rock Temple excursion']
+    },
+    {
+      id: 'weligama',
+      name: 'Weligama',
+      category: 'beaches',
+      categoryLabel: 'Beaches & Coast',
+      province: 'Southern Province',
+      unesco: false,
+      tagline: 'A Laid-Back Surf Town with Authentic Coastal Charm',
+      description: 'Framed by a gentle sandy bay ideal for beginner surfers, Weligama pairs traditional stilt-fishing heritage and Taprobane Island views with lively beach cafes.',
+      bestTime: 'November to April',
+      idealStay: '1–2 Days',
+      image: 'assets/images/service-beach.webp',
+      highlights: ['Gentle sandy beach-break surfing', 'Iconic Taprobane Island & stilt fishermen', 'Vibrant surf cafes & coastal boutiques']
+    },
+    {
+      id: 'wilpattu',
+      name: 'Wilpattu National Park',
+      category: 'wildlife',
+      categoryLabel: 'Wildlife & Nature',
+      province: 'North Western Province',
+      unesco: false,
+      tagline: "Discover Sri Lanka's Wild Side",
+      description: 'Sri Lanka’s largest and oldest national park is famed for its natural sand-rimmed lakes ("willus"), dense untamed woodland, elusive Sri Lankan leopards, and sloth bears.',
+      bestTime: 'May to early September',
+      idealStay: '1–2 Days',
+      image: 'assets/images/dest-yala.webp',
+      highlights: ['Elusive Sri Lankan leopards & sloth bears', 'Uncrowded natural willu lake landscapes', 'Private morning & afternoon 4x4 safaris']
+    }
+  ];
+
+  const grid = document.getElementById('dest-grid');
+  const countLabel = document.getElementById('dest-count-label');
+  const filterButtons = Array.from(document.querySelectorAll('[data-dest-filter]'));
+
+  const modal = document.getElementById('dest-modal');
+  const modalClose = document.getElementById('dest-modal-close');
+  const modalImg = document.getElementById('dest-modal-img');
+  const modalProvince = document.getElementById('dest-modal-province');
+  const modalTitle = document.getElementById('dest-modal-title');
+  const modalTagline = document.getElementById('dest-modal-tagline');
+  const modalDesc = document.getElementById('dest-modal-desc');
+  const modalBestTime = document.getElementById('dest-modal-besttime');
+  const modalStay = document.getElementById('dest-modal-stay');
+  const modalHighlights = document.getElementById('dest-modal-highlights');
+  const modalPlanLink = document.getElementById('dest-modal-plan');
+
+  let activeFilter = 'all';
+
+  function renderCards(filter) {
+    if (!grid) return;
+    const filtered = filter === 'all'
+      ? DESTINATIONS
+      : DESTINATIONS.filter((d) => d.category === filter);
+
+    if (countLabel) {
+      countLabel.textContent = `SHOWING ${filtered.length} OF ${DESTINATIONS.length}`;
+    }
+
+    grid.innerHTML = filtered.map((d) => `
+      <article class="dest-card" data-dest-id="${d.id}" tabindex="0" role="button" aria-label="Explore ${d.name}">
+        <div class="dest-card__media">
+          <img src="${d.image}" alt="${d.name} — ${d.tagline}" width="640" height="480" loading="lazy">
+          <div class="dest-card__scrim" aria-hidden="true"></div>
+          <div class="dest-card__badges">
+            <span class="dest-badge-cat">${d.categoryLabel}</span>
+            ${d.unesco ? '<span class="dest-badge-unesco">UNESCO</span>' : ''}
+          </div>
+        </div>
+        <div class="dest-card__body">
+          <div class="dest-card__province">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>${d.province}</span>
+          </div>
+          <h3 class="dest-card__title">${d.name}</h3>
+          <p class="dest-card__tagline">${d.tagline}</p>
+          <p class="dest-card__desc">${d.description}</p>
+          <dl class="dest-card__meta">
+            <div class="dest-meta-item">
+              <dt>Best Time</dt>
+              <dd>${d.bestTime}</dd>
+            </div>
+            <div class="dest-meta-item">
+              <dt>Ideal Stay</dt>
+              <dd>${d.idealStay}</dd>
+            </div>
+          </dl>
+          <div class="dest-card__footer">
+            <span class="dest-card__cta">Explore Destination</span>
+            <span class="dest-card__arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </div>
+      </article>
+    `).join('');
+  }
+
+  function openDestinationModal(id) {
+    const dest = DESTINATIONS.find((d) => d.id === id);
+    if (!dest || !modal) return;
+    if (modalImg) {
+      modalImg.src = dest.image;
+      modalImg.alt = `${dest.name} — ${dest.tagline}`;
+    }
+    if (modalProvince) {
+      modalProvince.textContent = dest.unesco
+        ? `${dest.province} • UNESCO Heritage`
+        : `${dest.province} • ${dest.categoryLabel}`;
+    }
+    if (modalTitle) modalTitle.textContent = dest.name;
+    if (modalTagline) modalTagline.textContent = dest.tagline;
+    if (modalDesc) modalDesc.textContent = dest.description;
+    if (modalBestTime) modalBestTime.textContent = dest.bestTime;
+    if (modalStay) modalStay.textContent = dest.idealStay;
+    if (modalHighlights) {
+      modalHighlights.innerHTML = dest.highlights.map((h) => `<li>${h}</li>`).join('');
+    }
+    if (modalPlanLink) {
+      modalPlanLink.href = `index.html#book-now`;
+      modalPlanLink.textContent = `Plan a Trip to ${dest.name}`;
+    }
+
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('no-scroll');
+    if (modalClose) modalClose.focus();
+  }
+
+  function closeDestinationModal() {
+    if (!modal) return;
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('no-scroll');
+  }
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const next = btn.getAttribute('data-dest-filter') || 'all';
+      if (next === activeFilter) return;
+      activeFilter = next;
+      filterButtons.forEach((b) => {
+        const isCurrent = b === btn;
+        b.classList.toggle('is-active', isCurrent);
+        b.setAttribute('aria-pressed', String(isCurrent));
+      });
+      renderCards(activeFilter);
+    });
+  });
+
+  if (grid) {
+    grid.addEventListener('click', (e) => {
+      const card = e.target.closest('.dest-card');
+      if (card) openDestinationModal(card.getAttribute('data-dest-id'));
+    });
+    grid.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const card = e.target.closest('.dest-card');
+        if (card) {
+          e.preventDefault();
+          openDestinationModal(card.getAttribute('data-dest-id'));
+        }
+      }
+    });
+  }
+
+  if (modalClose) modalClose.addEventListener('click', closeDestinationModal);
+  if (modal) {
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeDestinationModal();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) {
+      closeDestinationModal();
+    }
+  });
+
+  renderCards('all');
+})();
