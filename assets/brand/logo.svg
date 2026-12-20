@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none" role="img" aria-label="Ceylon Voyage Sri Lanka">
+  <g transform="translate(2, 4)">
+    <!-- Compass / Tropical Horizon Emblem -->
+    <circle cx="24" cy="24" r="22" stroke="#D6AD60" stroke-width="1.5"/>
+    <circle cx="24" cy="24" r="18" stroke="#D6AD60" stroke-width="0.75" stroke-opacity="0.5"/>
+    <!-- Compass Star -->
+    <path d="M24 7L26.8 21.2L41 24L26.8 26.8L24 41L21.2 26.8L7 24L21.2 21.2L24 7Z" fill="#D6AD60"/>
+    <!-- Inner Ocean Wave Accent -->
+    <circle cx="24" cy="24" r="4" fill="#092C3E"/>
+    <circle cx="24" cy="24" r="2" fill="#FFFFFF"/>
+  </g>
+  <!-- Brand Wordmark -->
+  <text x="60" y="27" font-family="'Cormorant Garamond', Georgia, serif" font-size="22" font-weight="600" letter-spacing="2.5" fill="currentColor">CEYLON VOYAGE</text>
+  <text x="61" y="42" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="4.2" fill="#D6AD60">SRI LANKA</text>
+</svg>

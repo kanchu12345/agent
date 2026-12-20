@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" fill="none" role="img" aria-label="Traditional Sri Lankan Mayura Raksha Peacock Mask">
+  <defs>
+    <linearGradient id="oceanWing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1AAAE8"/>
+      <stop offset="55%" stop-color="#0066B3"/>
+      <stop offset="100%" stop-color="#06284D"/>
+    </linearGradient>
+    <linearGradient id="goldRich" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0B3"/>
+      <stop offset="45%" stop-color="#E8B84B"/>
+      <stop offset="100%" stop-color="#9E6D17"/>
+    </linearGradient>
+    <linearGradient id="emeraldFeather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22C58B"/>
+      <stop offset="60%" stop-color="#0D8A6A"/>
+      <stop offset="100%" stop-color="#064E40"/>
+    </linearGradient>
+    <linearGradient id="crimsonCarve" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E63946"/>
+      <stop offset="100%" stop-color="#8C1420"/>
+    </linearGradient>
+    <linearGradient id="faceDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B2430"/>
+      <stop offset="100%" stop-color="#06080B"/>
+    </linearGradient>
+    <filter id="maskShadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#06080B" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#maskShadow)">
+    <!-- LEFT PEACOCK FEATHER WING -->
+    <g id="wing-left">
+      <!-- Outer cobalt scalloped fan -->
+      <path d="M210 250 C145 200, 95 155, 62 182 C36 204, 48 258, 72 288 C45 312, 58 358, 96 362 C138 366, 178 338, 212 315 Z" fill="url(#oceanWing)" stroke="#061A33" stroke-width="3"/>
+      <!-- Inner emerald plumes -->
+      <path d="M202 258 C154 218, 114 188, 86 206 C68 218, 76 260, 102 284 C84 304, 92 336, 122 336 C152 336, 180 315, 206 298 Z" fill="url(#emeraldFeather)"/>
+      <!-- Feather eye-spots (Gold + Ocean + Deep Black) -->
+      <g transform="translate(86, 214) rotate(-28)">
+        <ellipse cx="0" cy="0" rx="18" ry="25" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="11" ry="16" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="5.5" ry="9" fill="#06080B"/>
+        <circle cx="-2" cy="1" r="2.2" fill="#FFFFFF"/>
+      </g>
+      <g transform="translate(118, 198) rotate(-14)">
+        <ellipse cx="0" cy="0" rx="16" ry="23" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="10" ry="14" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="5" ry="8" fill="#06080B"/>
+        <circle cx="-2" cy="1" r="2" fill="#FFFFFF"/>
+      </g>
+      <g transform="translate(76, 266) rotate(-52)">
+        <ellipse cx="0" cy="0" rx="16" ry="22" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="10" ry="14" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="5" ry="8" fill="#06080B"/>
+        <circle cx="-2" cy="1" r="2" fill="#FFFFFF"/>
+      </g>
+      <g transform="translate(96, 318) rotate(-72)">
+        <ellipse cx="0" cy="0" rx="15" ry="21" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="9" ry="13" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="4.5" ry="7" fill="#06080B"/>
+      </g>
+      <!-- Left Peacock Head Profile -->
+      <path d="M188 286 C158 278, 134 268, 118 284 C112 290, 118 302, 134 300 C148 298, 168 306, 188 304 Z" fill="url(#oceanWing)" stroke="#F2CD72" stroke-width="2"/>
+      <path d="M118 284 L102 292 L120 296 Z" fill="url(#goldRich)"/>
+      <circle cx="132" cy="286" r="4" fill="#FFFFFF"/>
+      <circle cx="131" cy="286" r="2" fill="#06080B"/>
+    </g>
+
+    <!-- RIGHT PEACOCK FEATHER WING (Mirrored) -->
+    <g id="wing-right" transform="translate(520, 0) scale(-1, 1)">
+      <path d="M210 250 C145 200, 95 155, 62 182 C36 204, 48 258, 72 288 C45 312, 58 358, 96 362 C138 366, 178 338, 212 315 Z" fill="url(#oceanWing)" stroke="#061A33" stroke-width="3"/>
+      <path d="M202 258 C154 218, 114 188, 86 206 C68 218, 76 260, 102 284 C84 304, 92 336, 122 336 C152 336, 180 315, 206 298 Z" fill="url(#emeraldFeather)"/>
+      <g transform="translate(86, 214) rotate(-28)">
+        <ellipse cx="0" cy="0" rx="18" ry="25" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="11" ry="16" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="5.5" ry="9" fill="#06080B"/>
+        <circle cx="-2" cy="1" r="2.2" fill="#FFFFFF"/>
+      </g>
+      <g transform="translate(118, 198) rotate(-14)">
+        <ellipse cx="0" cy="0" rx="16" ry="23" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="10" ry="14" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="5" ry="8" fill="#06080B"/>
+        <circle cx="-2" cy="1" r="2" fill="#FFFFFF"/>
+      </g>
+      <g transform="translate(76, 266) rotate(-52)">
+        <ellipse cx="0" cy="0" rx="16" ry="22" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="10" ry="14" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="5" ry="8" fill="#06080B"/>
+        <circle cx="-2" cy="1" r="2" fill="#FFFFFF"/>
+      </g>
+      <g transform="translate(96, 318) rotate(-72)">
+        <ellipse cx="0" cy="0" rx="15" ry="21" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="9" ry="13" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="4.5" ry="7" fill="#06080B"/>
+      </g>
+      <path d="M188 286 C158 278, 134 268, 118 284 C112 290, 118 302, 134 300 C148 298, 168 306, 188 304 Z" fill="url(#oceanWing)" stroke="#F2CD72" stroke-width="2"/>
+      <path d="M118 284 L102 292 L120 296 Z" fill="url(#goldRich)"/>
+      <circle cx="132" cy="286" r="4" fill="#FFFFFF"/>
+      <circle cx="131" cy="286" r="2" fill="#06080B"/>
+    </g>
+
+    <!-- TOP PEACOCK PLUME CROWN -->
+    <g id="crown-plume">
+      <path d="M260 44 C216 44, 186 78, 194 136 C200 176, 224 202, 260 202 C296 202, 320 176, 326 136 C334 78, 304 44, 260 44 Z" fill="url(#oceanWing)" stroke="#061A33" stroke-width="3"/>
+      <path d="M260 60 C226 60, 206 90, 212 138 C218 172, 236 192, 260 192 C284 192, 302 172, 308 138 C314 90, 294 60, 260 60 Z" fill="url(#emeraldFeather)"/>
+      <!-- 3 Crown Feather Eyes -->
+      <g transform="translate(260, 96)">
+        <ellipse cx="0" cy="0" rx="22" ry="30" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="3" rx="14" ry="20" fill="#0088C7"/>
+        <ellipse cx="0" cy="6" rx="7" ry="11" fill="#06080B"/>
+        <circle cx="-2.5" cy="2" r="2.6" fill="#FFFFFF"/>
+      </g>
+      <g transform="translate(222, 126) rotate(-18)">
+        <ellipse cx="0" cy="0" rx="14" ry="20" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="8.5" ry="13" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="4.5" ry="7" fill="#06080B"/>
+      </g>
+      <g transform="translate(298, 126) rotate(18)">
+        <ellipse cx="0" cy="0" rx="14" ry="20" fill="url(#goldRich)"/>
+        <ellipse cx="0" cy="2" rx="8.5" ry="13" fill="#0088C7"/>
+        <ellipse cx="0" cy="4" rx="4.5" ry="7" fill="#06080B"/>
+      </g>
+      <!-- Ornate Gold Diadem Band -->
+      <path d="M196 184 Q260 156 324 184 L318 206 Q260 182 202 206 Z" fill="url(#goldRich)" stroke="#06080B" stroke-width="2.5"/>
+      <circle cx="260" cy="180" r="8" fill="url(#crimsonCarve)" stroke="#FFF0B3" stroke-width="2"/>
+      <circle cx="230" cy="187" r="5" fill="#0088C7" stroke="#FFF0B3" stroke-width="1.5"/>
+      <circle cx="290" cy="187" r="5" fill="#0088C7" stroke="#FFF0B3" stroke-width="1.5"/>
+    </g>
+
+    <!-- CENTRAL CARVED RAKSHA FACE -->
+    <g id="mask-face">
+      <!-- Main Face Shield -->
+      <path d="M196 198 C184 248, 186 322, 200 378 C212 424, 234 456, 260 456 C286 456, 308 424, 320 378 C334 322, 336 248, 324 198 Q260 176 196 198 Z" fill="url(#faceDark)" stroke="url(#goldRich)" stroke-width="4"/>
+
+      <!-- Carved Forehead Flame Crest -->
+      <path d="M260 198 C248 214, 240 226, 260 242 C280 226, 272 214, 260 198 Z" fill="url(#crimsonCarve)" stroke="#F2CD72" stroke-width="2"/>
+      <circle cx="260" cy="222" r="4.5" fill="#FFF0B3"/>
+
+      <!-- Expressive Arched Eyebrows -->
+      <path d="M204 240 Q228 214 252 242 Q232 230 204 240 Z" fill="url(#goldRich)"/>
+      <path d="M316 240 Q292 214 268 242 Q288 230 316 240 Z" fill="url(#goldRich)"/>
+
+      <!-- Large Traditional Bulging Raksha Eyes -->
+      <g>
+        <ellipse cx="228" cy="268" rx="24" ry="22" fill="#FFFFFF" stroke="url(#crimsonCarve)" stroke-width="4"/>
+        <circle cx="230" cy="269" r="12" fill="#06080B"/>
+        <circle cx="230" cy="269" r="5.5" fill="#0088C7"/>
+        <circle cx="225" cy="263" r="3.5" fill="#FFFFFF"/>
+
+        <ellipse cx="292" cy="268" rx="24" ry="22" fill="#FFFFFF" stroke="url(#crimsonCarve)" stroke-width="4"/>
+        <circle cx="290" cy="269" r="12" fill="#06080B"/>
+        <circle cx="290" cy="269" r="5.5" fill="#0088C7"/>
+        <circle cx="285" cy="263" r="3.5" fill="#FFFFFF"/>
+      </g>
+
+      <!-- Carved Ornate Nose -->
+      <path d="M260 272 L244 316 Q260 326 276 316 Z" fill="url(#goldRich)" stroke="#06080B" stroke-width="2"/>
+      <circle cx="252" cy="312" r="3.5" fill="#06080B"/>
+      <circle cx="268" cy="312" r="3.5" fill="#06080B"/>
+
+      <!-- Cheek Swirls (Ocean Blue & Gold) -->
+      <path d="M198 304 C210 296, 224 304, 222 318 C220 328, 206 332, 200 322" stroke="#1AAAE8" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M322 304 C310 296, 296 304, 298 318 C300 328, 314 332, 320 322" stroke="#1AAAE8" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Crimson Mouth Frame & Traditional Teeth + Fangs -->
+      <path d="M204 344 Q260 328 316 344 C316 392, 294 426, 260 426 C226 426, 204 392, 204 344 Z" fill="url(#crimsonCarve)" stroke="url(#goldRich)" stroke-width="3"/>
+      <!-- Teeth Row -->
+      <path d="M214 352 Q260 340 306 352 L302 384 Q260 394 218 384 Z" fill="#FFFFFF" stroke="#06080B" stroke-width="2"/>
+      <line x1="234" y1="348" x2="234" y2="386" stroke="#06080B" stroke-width="2.2"/>
+      <line x1="251" y1="346" x2="251" y2="388" stroke="#06080B" stroke-width="2.2"/>
+      <line x1="269" y1="346" x2="269" y2="388" stroke="#06080B" stroke-width="2.2"/>
+      <line x1="286" y1="348" x2="286" y2="386" stroke="#06080B" stroke-width="2.2"/>
+      <line x1="216" y1="368" x2="304" y2="368" stroke="#06080B" stroke-width="2"/>
+      <!-- Curved Ivory Fangs -->
+      <path d="M214 350 C206 368, 212 388, 224 398 C222 380, 222 366, 226 352 Z" fill="#FFFDF5" stroke="#06080B" stroke-width="2"/>
+      <path d="M306 350 C314 368, 308 388, 296 398 C298 380, 298 366, 294 352 Z" fill="#FFFDF5" stroke="#06080B" stroke-width="2"/>
+      <!-- Stylized Chin Accent -->
+      <path d="M242 404 Q260 428 278 404 Q260 412 242 404 Z" fill="url(#goldRich)"/>
+    </g>
+
+    <!-- BOTTOM GOLD TAIL FEATHER FINIAL -->
+    <path d="M224 440 Q260 478 296 440 L282 470 Q260 492 238 470 Z" fill="url(#oceanWing)" stroke="url(#goldRich)" stroke-width="2.5"/>
+  </g>
+</svg>
