@@ -48,15 +48,13 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. Mobile Navigation Drawer & Tours Dropdowns
+     2. Mobile Navigation Drawer & Multi-Dropdowns
      ------------------------------------------------------------------------ */
   const navToggle = document.getElementById('nav-toggle');
   const mobileDrawer = document.getElementById('mobile-drawer');
   const drawerBackdrop = document.getElementById('mobile-drawer-backdrop');
-  const toursDropdown = document.getElementById('tours-dropdown');
-  const toursTrigger = document.getElementById('tours-dropdown-trigger');
-  const mobileToursDropdown = document.getElementById('mobile-tours-dropdown');
-  const mobileToursTrigger = document.getElementById('mobile-tours-trigger');
+  const navDropdowns = Array.from(document.querySelectorAll('[data-nav-dropdown]'));
+  const mobileDropdowns = Array.from(document.querySelectorAll('[data-mobile-dropdown]'));
 
   function setDrawerOpen(isOpen) {
     if (!navToggle || !mobileDrawer) return;
@@ -73,7 +71,7 @@
     if (drawerBackdrop) drawerBackdrop.addEventListener('click', () => setDrawerOpen(false));
     mobileDrawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setDrawerOpen(false)));
     window.addEventListener('resize', () => {
-      if (window.innerWidth >= 1024 && mobileDrawer.classList.contains('is-open')) setDrawerOpen(false);
+      if (window.innerWidth >= 1180 && mobileDrawer.classList.contains('is-open')) setDrawerOpen(false);
     });
 
     // Touch swipe-right to close mobile drawer
@@ -87,52 +85,85 @@
     }, { passive: true });
   }
 
-  function setToursDropdown(open) {
-    if (!toursDropdown || !toursTrigger) return;
-    toursDropdown.classList.toggle('is-open', open);
-    toursTrigger.setAttribute('aria-expanded', String(open));
+  function closeAllDesktopDropdowns(except = null) {
+    navDropdowns.forEach((dd) => {
+      if (dd === except) return;
+      dd.classList.remove('is-open');
+      const trig = dd.querySelector('.nav-dropdown__trigger');
+      if (trig) trig.setAttribute('aria-expanded', 'false');
+    });
   }
 
-  if (toursDropdown && toursTrigger) {
-    const dropdownItems = Array.from(toursDropdown.querySelectorAll('.dropdown-link'));
+  navDropdowns.forEach((dd) => {
+    const trigger = dd.querySelector('.nav-dropdown__trigger');
+    const items = Array.from(dd.querySelectorAll('.dropdown-link'));
+    if (!trigger) return;
 
-    toursTrigger.addEventListener('click', (e) => {
+    const setOpen = (open) => {
+      if (open) closeAllDesktopDropdowns(dd);
+      dd.classList.toggle('is-open', open);
+      trigger.setAttribute('aria-expanded', String(open));
+    };
+
+    trigger.addEventListener('click', (e) => {
       e.stopPropagation();
-      setToursDropdown(!toursDropdown.classList.contains('is-open'));
+      setOpen(!dd.classList.contains('is-open'));
     });
 
-    // Keyboard navigation (ArrowDown / ArrowUp / Escape) for Tours dropdown
-    toursDropdown.addEventListener('keydown', (e) => {
+    dd.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowDown') {
         e.preventDefault();
-        setToursDropdown(true);
-        const idx = dropdownItems.indexOf(document.activeElement);
-        const next = dropdownItems[(idx + 1) % dropdownItems.length];
+        setOpen(true);
+        const idx = items.indexOf(document.activeElement);
+        const next = items[(idx + 1) % items.length];
         if (next) next.focus();
       } else if (e.key === 'ArrowUp') {
         e.preventDefault();
-        const idx = dropdownItems.indexOf(document.activeElement);
-        const prev = dropdownItems[(idx - 1 + dropdownItems.length) % dropdownItems.length];
+        const idx = items.indexOf(document.activeElement);
+        const prev = items[(idx - 1 + items.length) % items.length];
         if (prev) prev.focus();
       } else if (e.key === 'Escape') {
-        setToursDropdown(false);
-        toursTrigger.focus();
+        setOpen(false);
+        trigger.focus();
       }
     });
 
-    toursDropdown.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setToursDropdown(false)));
-    document.addEventListener('click', (e) => {
-      if (!toursDropdown.contains(e.target)) setToursDropdown(false);
-    });
-  }
+    items.forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  });
 
-  if (mobileToursDropdown && mobileToursTrigger) {
-    mobileToursTrigger.addEventListener('click', () => {
-      const open = !mobileToursDropdown.classList.contains('is-open');
-      mobileToursDropdown.classList.toggle('is-open', open);
-      mobileToursTrigger.setAttribute('aria-expanded', String(open));
+  document.addEventListener('click', (e) => {
+    if (!navDropdowns.some((dd) => dd.contains(e.target))) {
+      closeAllDesktopDropdowns();
+    }
+  });
+
+  mobileDropdowns.forEach((mdd) => {
+    const trigger = mdd.querySelector('.mobile-dropdown__trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', () => {
+      const willOpen = !mdd.classList.contains('is-open');
+      mobileDropdowns.forEach((other) => {
+        if (other !== mdd) {
+          other.classList.remove('is-open');
+          const otherTrig = other.querySelector('.mobile-dropdown__trigger');
+          if (otherTrig) otherTrig.setAttribute('aria-expanded', 'false');
+        }
+      });
+      mdd.classList.toggle('is-open', willOpen);
+      trigger.setAttribute('aria-expanded', String(willOpen));
     });
-  }
+  });
+
+  // Pre-select booking tour/service when clicking Tailor-Made, Transfers, or Accommodations
+  document.querySelectorAll('[data-booking-tour]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const select = document.getElementById('booking-tour-type');
+      const val = link.getAttribute('data-booking-tour');
+      if (select && val) {
+        select.value = val;
+      }
+    });
+  });
 
   /* ------------------------------------------------------------------------
      3. Cinematic Hero Slider
