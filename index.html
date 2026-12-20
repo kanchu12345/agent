@@ -23,7 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="preload" as="image" href="assets/images/hero-sigiriya.webp" type="image/webp">
-  <link rel="stylesheet" href="css/styles.css?v=62">
+  <link rel="stylesheet" href="css/styles.css?v=63">
   <link rel="stylesheet" href="css/cms-editor.css?v=1">
 </head>
 <body>
@@ -57,12 +57,8 @@
               </svg>
             </button>
             <ul class="dropdown-menu" id="explore-dropdown-menu" role="menu">
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">Sigiriya &amp; Cultural Triangle</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Kandy &amp; Hill Country</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">Ella &amp; Scenic Highlands</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#ramayana-tours">Ramayana Heritage Trail</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Wildlife &amp; Safari Parks</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">Southern &amp; East Coast Beaches</a></li>
+              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">Destinations</a></li>
+              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Things to Do</a></li>
             </ul>
           </li>
 
@@ -82,13 +78,32 @@
               </svg>
             </button>
             <ul class="dropdown-menu" id="day-tours-dropdown-menu" role="menu">
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Kandy City Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Kandy to Nuwara Eliya</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Kandy to Pinnawala</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Kandy to Sigiriya Day Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Ella Scenic Day Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">Galle Fort Day Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours">View All Day Tours</a></li>
+              <li class="dropdown-submenu" data-nav-submenu role="none">
+                <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span>Colombo Day Tour</span>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+                <ul class="dropdown-submenu__menu" role="menu">
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Colombo City Day Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Colombo to Yala Day Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Colombo to Dambulla &amp; Sigiriya Day Tour with Village Safari</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Colombo to Galle Day Tour</a></li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu" data-nav-submenu role="none">
+                <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span>Kandy Day Tours</span>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+                <ul class="dropdown-submenu__menu" role="menu">
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Kandy City Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Kandy to Nuwara Eliya</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Kandy to Pinnawala</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Kandy to Sigiriya Day Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#day-tours" data-booking-tour="Day Tour">Kandy to Minneriya Tour</a></li>
+                </ul>
+              </li>
+              <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="#day-tours">All Day Tours</a></li>
             </ul>
           </li>
 
@@ -106,12 +121,98 @@
               </svg>
             </button>
             <ul class="dropdown-menu" id="round-tours-dropdown-menu" role="menu">
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">5 Days Sri Lanka Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">6 Days Sri Lanka Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">7 Days Sri Lanka Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">10 Days Sri Lanka Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours">12 Days Sri Lanka Tour</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="#ramayana-tours">Ramayana Tour Packages</a></li>
+              <li class="dropdown-submenu" data-nav-submenu role="none">
+                <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span>Honeymoon Tour Packages</span>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+                <ul class="dropdown-submenu__menu" role="menu">
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">07 Days Honeymoon Package</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">12 Days Sri Lanka Honeymoon Tour</a></li>
+                </ul>
+              </li>
+
+              <li class="dropdown-submenu" data-nav-submenu role="none">
+                <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span>Budget Tour Packages</span>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+                <ul class="dropdown-submenu__menu" role="menu">
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Budget Tour Package">Sri Lanka 4 Days Budget Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Budget Tour Package">5 Days Budget Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Budget Tour Package">4 Days City Budget Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Budget Tour Package">3 Days Budget Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Budget Tour Package">5 Days South &amp; City Budget Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Budget Tour Package">Sri Lanka 6 Days Budget Tour</a></li>
+                </ul>
+              </li>
+
+              <li class="dropdown-submenu" data-nav-submenu role="none">
+                <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span>Cultural Tour Packages</span>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+                <ul class="dropdown-submenu__menu" role="menu">
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#ramayana-tours" data-booking-tour="Cultural Tour Package">5 Days Ramayana Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#ramayana-tours" data-booking-tour="Cultural Tour Package">7 Days Ramayana Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#ramayana-tours" data-booking-tour="Cultural Tour Package">8 Days Ramayana Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#ramayana-tours" data-booking-tour="Cultural Tour Package">11 Days Ramayana Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Cultural Tour Package">5 Days Cultural Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Cultural Tour Package">12 Days Cultural Tour</a></li>
+                </ul>
+              </li>
+
+              <li class="dropdown-submenu" data-nav-submenu role="none">
+                <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span>East Coast Tour Packages</span>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+                <ul class="dropdown-submenu__menu" role="menu">
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="East Coast Tour">Sri Lanka East Coast Tour Package – 8 Days (7 Nights)</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="East Coast Tour">Sri Lanka East Coast Tour Package – 10 Days</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="East Coast Tour">Sri Lanka East Coast Tour Package – 12 Days</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="East Coast Tour">Sri Lanka East Coast Tour Package – 14 Days (13 Nights)</a></li>
+                </ul>
+              </li>
+
+              <li class="dropdown-submenu" data-nav-submenu role="none">
+                <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span>Other Tour Packages</span>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+                <ul class="dropdown-submenu__menu" role="menu">
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 8 Days Beach Tour Package</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 10 Days Beach Tour Package</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Wildlife &amp; Safari Tour">Sri Lanka 15 Days Wildlife Tour Package</a></li>
+                </ul>
+              </li>
+
+              <li class="dropdown-submenu" data-nav-submenu role="none">
+                <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span>Sightseeing Tour Packages</span>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                </button>
+                <ul class="dropdown-submenu__menu dropdown-submenu__menu--tall" role="menu">
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">08 Days Sightseeing Tour Package</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">10 Days Sri Lanka Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">07 Days Sightseeing Tour Package</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 8 Days Classic Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">7 Days Holidays to Sri Lanka (06 Nights)</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">14 Days Sightseeing Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 3 Days South Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 10 Days Sightseeing Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 12 Days Sightseeing Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 13 Days Sightseeing Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 8 Days Sightseeing Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 9 Days Sightseeing Tour</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka One Week Holiday Tour Package</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 18 Days Heritage &amp; Coastal Odyssey (17 Nights)</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 11 Days Tour Package (10 Nights)</a></li>
+                  <li role="none"><a class="dropdown-link" role="menuitem" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 13 Days Surf &amp; Heritage Tour Package (12 Nights)</a></li>
+                </ul>
+              </li>
+
+              <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="#round-tours">All Round Tours</a></li>
             </ul>
           </li>
 
@@ -160,12 +261,8 @@
             </svg>
           </button>
           <ul class="mobile-dropdown__list">
-            <li><a class="mobile-sub-link" href="#round-tours">Sigiriya &amp; Cultural Triangle</a></li>
-            <li><a class="mobile-sub-link" href="#day-tours">Kandy &amp; Hill Country</a></li>
-            <li><a class="mobile-sub-link" href="#round-tours">Ella &amp; Scenic Highlands</a></li>
-            <li><a class="mobile-sub-link" href="#ramayana-tours">Ramayana Heritage Trail</a></li>
-            <li><a class="mobile-sub-link" href="#day-tours">Wildlife &amp; Safari Parks</a></li>
-            <li><a class="mobile-sub-link" href="#round-tours">Southern &amp; East Coast Beaches</a></li>
+            <li><a class="mobile-sub-link" href="#round-tours">Destinations</a></li>
+            <li><a class="mobile-sub-link" href="#day-tours">Things to Do</a></li>
           </ul>
         </li>
 
@@ -179,12 +276,32 @@
             </svg>
           </button>
           <ul class="mobile-dropdown__list">
-            <li><a class="mobile-sub-link" href="#day-tours">Kandy City Tour</a></li>
-            <li><a class="mobile-sub-link" href="#day-tours">Kandy to Nuwara Eliya</a></li>
-            <li><a class="mobile-sub-link" href="#day-tours">Kandy to Pinnawala</a></li>
-            <li><a class="mobile-sub-link" href="#day-tours">Kandy to Sigiriya Day Tour</a></li>
-            <li><a class="mobile-sub-link" href="#day-tours">Ella Scenic Day Tour</a></li>
-            <li><a class="mobile-sub-link" href="#day-tours">Galle Fort Day Tour</a></li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Colombo Day Tour</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Colombo City Day Tour</a></li>
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Colombo to Yala Day Tour</a></li>
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Colombo to Dambulla &amp; Sigiriya Day Tour</a></li>
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Colombo to Galle Day Tour</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Kandy Day Tours</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Kandy City Tour</a></li>
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Kandy to Nuwara Eliya</a></li>
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Kandy to Pinnawala</a></li>
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Kandy to Sigiriya Day Tour</a></li>
+                <li><a class="mobile-sub-link" href="#day-tours" data-booking-tour="Day Tour">Kandy to Minneriya Tour</a></li>
+              </ul>
+            </li>
+            <li><a class="mobile-sub-link" href="#day-tours">All Day Tours</a></li>
           </ul>
         </li>
 
@@ -196,12 +313,92 @@
             </svg>
           </button>
           <ul class="mobile-dropdown__list">
-            <li><a class="mobile-sub-link" href="#round-tours">5 Days Sri Lanka Tour</a></li>
-            <li><a class="mobile-sub-link" href="#round-tours">6 Days Sri Lanka Tour</a></li>
-            <li><a class="mobile-sub-link" href="#round-tours">7 Days Sri Lanka Tour</a></li>
-            <li><a class="mobile-sub-link" href="#round-tours">10 Days Sri Lanka Tour</a></li>
-            <li><a class="mobile-sub-link" href="#round-tours">12 Days Sri Lanka Tour</a></li>
-            <li><a class="mobile-sub-link" href="#ramayana-tours">Ramayana Tour Packages</a></li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Honeymoon Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">07 Days Honeymoon Package</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">12 Days Sri Lanka Honeymoon Tour</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Budget Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Budget Tour Package">Sri Lanka 4 Days Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Budget Tour Package">5 Days Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Budget Tour Package">4 Days City Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Budget Tour Package">3 Days Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Budget Tour Package">5 Days South &amp; City Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Budget Tour Package">Sri Lanka 6 Days Budget Tour</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Cultural Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="#ramayana-tours" data-booking-tour="Cultural Tour Package">5 Days Ramayana Tour</a></li>
+                <li><a class="mobile-sub-link" href="#ramayana-tours" data-booking-tour="Cultural Tour Package">7 Days Ramayana Tour</a></li>
+                <li><a class="mobile-sub-link" href="#ramayana-tours" data-booking-tour="Cultural Tour Package">8 Days Ramayana Tour</a></li>
+                <li><a class="mobile-sub-link" href="#ramayana-tours" data-booking-tour="Cultural Tour Package">11 Days Ramayana Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Cultural Tour Package">5 Days Cultural Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Cultural Tour Package">12 Days Cultural Tour</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>East Coast Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="East Coast Tour">East Coast Tour – 8 Days (7 Nights)</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="East Coast Tour">East Coast Tour – 10 Days</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="East Coast Tour">East Coast Tour – 12 Days</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="East Coast Tour">East Coast Tour – 14 Days (13 Nights)</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Other Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 8 Days Beach Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 10 Days Beach Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Wildlife &amp; Safari Tour">Sri Lanka 15 Days Wildlife Tour Package</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Sightseeing Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">08 Days Sightseeing Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">10 Days Sri Lanka Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">07 Days Sightseeing Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 8 Days Classic Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">7 Days Holidays to Sri Lanka (06 Nights)</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">14 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 3 Days South Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 10 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 12 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 13 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 8 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka 9 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">Sri Lanka One Week Holiday Tour</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">18 Days Heritage &amp; Coastal Odyssey</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">11 Days Tour Package (10 Nights)</a></li>
+                <li><a class="mobile-sub-link" href="#round-tours" data-booking-tour="Round Tour Package">13 Days Surf &amp; Heritage Tour</a></li>
+              </ul>
+            </li>
+            <li><a class="mobile-sub-link" href="#round-tours">All Round Tours</a></li>
           </ul>
         </li>
 
@@ -1284,7 +1481,7 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=25" defer></script>
+  <script src="js/main.js?v=26" defer></script>
   <script type="module" src="js/firebase-cms.js?v=1"></script>
 </body>
 </html>
