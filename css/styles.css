@@ -2776,33 +2776,35 @@ section[id] {
 
 @media (min-width: 1120px) {
   .booking-flank {
-    display: block;
+    display: flex;
+    align-items: center;
     position: absolute;
+    top: 0;
+    bottom: 0;
     z-index: 1;
+    pointer-events: none;
   }
   .booking-flank--left {
     left: auto;
-    right: calc(50% + 292px);
-    top: 58%;
-    transform: translateY(-50%);
-    width: clamp(320px, 31vw, 455px);
+    right: calc(50% + 310px);
+    width: clamp(275px, 24vw, 350px);
   }
   .booking-flank--left img {
     width: 100%;
     height: auto;
+    display: block;
   }
   .booking-flank--right {
-    left: calc(50% + 338px);
+    left: calc(50% + 330px);
     right: auto;
-    top: 54%;
-    transform: translateY(-44%);
-    width: 168px;
+    width: clamp(195px, 16.5vw, 240px);
     z-index: 1;
   }
   .booking-flank--right img {
     width: 100%;
     height: auto;
-    filter: drop-shadow(0 16px 24px rgba(15, 44, 35, 0.18));
+    display: block;
+    filter: drop-shadow(0 18px 28px rgba(15, 44, 35, 0.22));
   }
 }
 
