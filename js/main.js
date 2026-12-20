@@ -190,7 +190,37 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Sri Lanka Day Tours Circular Carousel (5 items)
+     4A. Sri Lanka Round Tours Staggered Portrait Carousel (8 items)
+     ------------------------------------------------------------------------ */
+  const roundStaggerCards = Array.from(document.querySelectorAll('#round-stagger-carousel [data-round-group]'));
+  const roundStaggerPrev = document.getElementById('round-stagger-prev');
+  const roundStaggerNext = document.getElementById('round-stagger-next');
+  const roundStaggerToggleAll = document.getElementById('round-stagger-toggle-all');
+  let roundGroup = 0;
+  let showingAllRounds = false;
+
+  function renderRoundStaggerTours() {
+    roundStaggerCards.forEach((card) => {
+      const grp = Number(card.getAttribute('data-round-group'));
+      const show = showingAllRounds || grp === roundGroup;
+      card.classList.toggle('is-hidden-slide', !show);
+      if (show) card.classList.add('is-visible');
+    });
+    if (roundStaggerToggleAll) {
+      roundStaggerToggleAll.textContent = showingAllRounds ? 'Show 4-Card Carousel' : 'View More Tours →';
+    }
+  }
+
+  if (roundStaggerPrev && roundStaggerNext) {
+    roundStaggerPrev.addEventListener('click', () => { showingAllRounds = false; roundGroup = (roundGroup + 1) % 2; renderRoundStaggerTours(); });
+    roundStaggerNext.addEventListener('click', () => { showingAllRounds = false; roundGroup = (roundGroup + 1) % 2; renderRoundStaggerTours(); });
+  }
+  if (roundStaggerToggleAll) {
+    roundStaggerToggleAll.addEventListener('click', () => { showingAllRounds = !showingAllRounds; renderRoundStaggerTours(); });
+  }
+
+  /* ------------------------------------------------------------------------
+     4B. Sri Lanka Day Tours Staggered Portrait Carousel (8 items)
      ------------------------------------------------------------------------ */
   const dayCards = Array.from(document.querySelectorAll('#day-tours-carousel [data-day-group]'));
   const dayPrev = document.getElementById('day-tours-prev');

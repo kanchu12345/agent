@@ -1246,18 +1246,37 @@ section[id] {
   position: relative;
   width: 100%;
   overflow: hidden;
-  margin-top: -0.5rem;
+  margin-top: 1.25rem;
   line-height: 0;
 }
 
 .train-motion-track {
   position: relative;
-  width: 106%;
-  margin-left: -4%;
+  width: min(88%, 620px);
+  margin-left: -2%;
   transform-origin: left center;
   transform: translate3d(-2%, 0, 0) scale(1);
   transition: transform 0.2s ease-out;
   will-change: transform;
+}
+
+.round-stagger-wrap {
+  margin-top: 2.5rem;
+}
+
+.round-stagger-badge {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: rgba(15, 44, 35, 0.78);
+  border: 1px solid rgba(200, 155, 60, 0.55);
+  color: #DFB85E;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(4px);
 }
 
 .round-train-img {
@@ -1743,7 +1762,8 @@ section[id] {
 }
 
 .stagger-grid.ramayana-cards,
-.stagger-grid.day-stagger-grid {
+.stagger-grid.day-stagger-grid,
+.stagger-grid.round-stagger-grid {
   position: relative;
   z-index: 3;
   max-width: 980px;
@@ -1751,11 +1771,13 @@ section[id] {
   margin-inline: auto;
 }
 
-.day-stagger-grid {
+.day-stagger-grid,
+.round-stagger-grid {
   padding-bottom: 2.25rem;
 }
 
-.day-stagger-card.is-hidden-slide {
+.day-stagger-card.is-hidden-slide,
+.round-stagger-card.is-hidden-slide {
   display: none;
 }
 
