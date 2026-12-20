@@ -192,7 +192,7 @@
   /* ------------------------------------------------------------------------
      4. Sri Lanka Day Tours Circular Carousel (5 items)
      ------------------------------------------------------------------------ */
-  const dayCards = Array.from(document.querySelectorAll('#day-tours-carousel .circle-card'));
+  const dayCards = Array.from(document.querySelectorAll('#day-tours-carousel [data-day-group]'));
   const dayPrev = document.getElementById('day-tours-prev');
   const dayNext = document.getElementById('day-tours-next');
   const dayToggleAll = document.getElementById('day-tours-toggle-all');
