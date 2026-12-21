@@ -3199,12 +3199,13 @@ section[id] {
 
 .footer-wordmark {
   text-align: center;
-  font-family: var(--font-serif);
-  font-size: clamp(2.6rem, 8.4vw, 6.4rem);
-  font-weight: 700;
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(2.25rem, 4.4vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: 0.03em;
   color: var(--color-white);
-  line-height: 1.05;
-  padding-block: 1.85rem;
+  line-height: 1.2;
+  padding-block: 1.35rem;
   border-top: 1px solid var(--color-white-subtle);
   border-bottom: 1px solid var(--color-white-subtle);
 }
@@ -3215,7 +3216,7 @@ section[id] {
   background-clip: text;
   color: transparent;
   font-style: normal;
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .footer-payments {
