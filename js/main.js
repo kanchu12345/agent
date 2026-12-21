@@ -1108,4 +1108,43 @@
       activateTourTab(HASH_TO_TAB[window.location.hash], false);
     }
   }
+
+  /* ------------------------------------------------------------------------
+     12. Package Card Multi-Image Auto-Swap Slider (supports up to 4 images)
+         Add extra <img> tags inside any .card-slider container — auto-swaps!
+     ------------------------------------------------------------------------ */
+  const cardSliders = Array.from(document.querySelectorAll('.card-slider'));
+  cardSliders.forEach((slider, sliderIdx) => {
+    const imgs = Array.from(slider.querySelectorAll('img')).slice(0, 4);
+    if (!imgs.length) return;
+    imgs.forEach((img, i) => img.classList.toggle('is-active', i === 0));
+    if (imgs.length < 2 || prefersReducedMotion) return;
+
+    const card = slider.closest('.stagger-card') || slider;
+    const dotsWrap = document.createElement('div');
+    dotsWrap.className = 'card-slider__dots';
+    dotsWrap.setAttribute('aria-hidden', 'true');
+    const dots = imgs.map((_, i) => {
+      const dot = document.createElement('span');
+      dot.className = `card-slider__dot${i === 0 ? ' is-active' : ''}`;
+      dotsWrap.appendChild(dot);
+      return dot;
+    });
+    card.appendChild(dotsWrap);
+
+    let current = 0;
+    let paused = false;
+    card.addEventListener('mouseenter', () => { paused = true; });
+    card.addEventListener('mouseleave', () => { paused = false; });
+
+    const intervalMs = 3600 + (sliderIdx % 4) * 450;
+    window.setInterval(() => {
+      if (paused || document.hidden) return;
+      imgs[current].classList.remove('is-active');
+      dots[current].classList.remove('is-active');
+      current = (current + 1) % imgs.length;
+      imgs[current].classList.add('is-active');
+      dots[current].classList.add('is-active');
+    }, intervalMs);
+  });
 })();
