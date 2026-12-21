@@ -4,7 +4,7 @@
 
 .exp-hero__subtitle-italic {
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-size: clamp(1.08rem, 1.65vw, 1.32rem);
   color: rgba(250, 248, 245, 0.92);
   max-width: 640px;
@@ -188,7 +188,7 @@
 
 .exp-photo-card__tagline {
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-size: 0.98rem;
   line-height: 1.45;
   color: rgba(250, 248, 245, 0.86);
