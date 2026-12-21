@@ -3269,6 +3269,20 @@ section[id] {
   color: rgba(250, 248, 245, 0.72);
 }
 
+.footer-credit-link {
+  color: var(--color-gold-bright);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(223, 184, 94, 0.45);
+  text-underline-offset: 3px;
+  transition: color var(--t-fast), text-decoration-color var(--t-fast);
+}
+
+.footer-credit-link:hover {
+  color: var(--color-white);
+  text-decoration-color: var(--color-white);
+}
+
 /* Luxury Brand-Matched Floating WhatsApp Button with Subtle Tooltip */
 .whatsapp-fab {
   position: fixed;
