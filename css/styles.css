@@ -503,7 +503,7 @@ section[id] {
   bottom: 0;
   width: 100%;
   height: 2px;
-  background: linear-gradient(90deg, var(--color-ocean-bright), var(--color-gold-bright));
+  background: #C89B3C;
   transform: scaleX(0);
   transform-origin: center;
   transition: transform var(--t-fast);
@@ -4034,4 +4034,44 @@ section[id] {
   font-weight: 700;
   letter-spacing: 0.03em;
   white-space: nowrap;
+}
+
+/* ==========================================================================
+   Left-Aligned Ramayana Rama vs Ravana Cutout Divider
+   ========================================================================== */
+.panorama-divider--ramayana-battle {
+  position: relative;
+  display: flex !important;
+  align-items: flex-end;
+  justify-content: flex-start;
+  width: 100%;
+  height: auto !important;
+  margin: 1.5rem 0 0 0;
+  padding: 0 0 0 clamp(0rem, 2.5vw, 2rem);
+  background: transparent !important;
+  overflow: visible;
+}
+
+.panorama-divider--ramayana-battle::before,
+.panorama-divider--ramayana-battle::after {
+  display: none !important;
+  content: none !important;
+}
+
+.panorama-divider--ramayana-battle img {
+  display: block;
+  width: min(100%, 760px) !important;
+  height: auto !important;
+  object-fit: contain !important;
+  object-position: left bottom !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 768px) {
+  .panorama-divider--ramayana-battle {
+    padding-left: 0;
+  }
+  .panorama-divider--ramayana-battle img {
+    width: 100% !important;
+  }
 }
