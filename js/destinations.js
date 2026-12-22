@@ -18,7 +18,7 @@
       bestTime: 'December to May',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/service-adventure.webp'
+        'assets/images/sltda/adams-peak.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -37,7 +37,7 @@
       bestTime: 'January to March',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/exp-culture.webp'
+        'assets/images/sltda/anuradhapura.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -56,7 +56,7 @@
       bestTime: 'May to September',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/service-beach.webp'
+        'assets/images/sltda/arugambay.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -75,7 +75,7 @@
       bestTime: 'May to September',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/dest-trincomalee.webp'
+        'assets/images/sltda/batticaloa.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -94,7 +94,7 @@
       bestTime: 'Nov – Apr',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/hero-beach.webp'
+        'assets/images/sltda/bentota.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -113,7 +113,7 @@
       bestTime: 'November to April',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/hero-beach.webp'
+        'assets/images/sltda/beruwela.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -132,7 +132,7 @@
       bestTime: 'September to March',
       idealStay: '1 Day',
       images: [
-        'assets/images/dest-yala.webp'
+        'assets/images/sltda/bundala.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -151,7 +151,7 @@
       bestTime: 'Year-round',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/service-transfers.webp'
+        'assets/images/sltda/colombo.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -170,7 +170,7 @@
       bestTime: 'Year-round',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/hero-sigiriya.webp'
+        'assets/images/sltda/dambulla.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -189,7 +189,7 @@
       bestTime: 'January to March',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/hero-ella.webp'
+        'assets/images/sltda/ella.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -208,7 +208,7 @@
       bestTime: 'December to April',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/dest-galle.webp'
+        'assets/images/sltda/galle.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -227,7 +227,7 @@
       bestTime: 'November to April',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/service-beach.webp'
+        'assets/images/sltda/hambantota.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -246,7 +246,7 @@
       bestTime: 'November to March',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/dest-mirissa.webp'
+        'assets/images/sltda/hikkaduwa.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -265,7 +265,7 @@
       bestTime: 'January to March',
       idealStay: '1 Day',
       images: [
-        'assets/images/service-adventure.webp'
+        'assets/images/sltda/horton-plains.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -284,7 +284,7 @@
       bestTime: 'January to September',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/exp-culture.webp'
+        'assets/images/sltda/jaffna.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -303,7 +303,7 @@
       bestTime: 'May to September',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/service-hotels.webp'
+        'assets/images/sltda/kalkudah.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -322,7 +322,7 @@
       bestTime: 'May to October',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/dest-trincomalee.webp'
+        'assets/images/sltda/kalpitiya.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -341,7 +341,7 @@
       bestTime: 'May – August',
       idealStay: '2–3 Days',
       images: [
-        'assets/images/dest-kandy.webp'
+        'assets/images/sltda/kandy.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -360,7 +360,7 @@
       bestTime: 'Year-round',
       idealStay: '1 Day',
       images: [
-        'assets/images/service-transfers.webp'
+        'assets/images/sltda/katunayake.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -379,7 +379,7 @@
       bestTime: 'January to April',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/service-adventure.webp'
+        'assets/images/sltda/kitulgala.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -398,7 +398,7 @@
       bestTime: 'January to April',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/hero-ella.webp'
+        'assets/images/sltda/knuckles-range.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -417,7 +417,7 @@
       bestTime: 'January to March',
       idealStay: '1–2 Days',
       images: [
-        'assets/images/dest-trincomalee.webp'
+        'assets/images/sltda/mannar.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -436,7 +436,7 @@
       bestTime: 'November to April',
       idealStay: '1 Day',
       images: [
-        'assets/images/dest-galle.webp'
+        'assets/images/sltda/matara.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -455,7 +455,7 @@
       bestTime: 'May to October',
       idealStay: '1 Day',
       images: [
-        'assets/images/service-wildlife.webp'
+        'assets/images/sltda/minneriya.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -474,7 +474,7 @@
       bestTime: 'November to April',
       idealStay: '1 Day',
       images: [
-        'assets/images/hero-beach.webp'
+        'assets/images/sltda/negombo.webp'
         // , 'assets/images/YOUR-IMAGE-2.webp'
         // , 'assets/images/YOUR-IMAGE-3.webp'
         // , 'assets/images/YOUR-IMAGE-4.webp'
@@ -784,7 +784,7 @@
       const imgs = Array.from(slider.querySelectorAll('img')).slice(0, 4);
       if (imgs.length < 2) return;
       const dots = Array.from(slider.parentElement.querySelectorAll('.dest-slider-dot'));
-      const card = slider.closest('.dest-card');
+      const card = slider.closest('.dest-row, .dest-card');
       let current = 0;
       let paused = false;
 
@@ -816,33 +816,34 @@
       countLabel.textContent = `SHOWING ${filtered.length} OF ${DESTINATIONS.length}`;
     }
 
-    grid.innerHTML = filtered.map((d) => {
+    grid.innerHTML = filtered.map((d, idx) => {
       const imgs = (d.images && d.images.length ? d.images : [d.image]).slice(0, 4);
+      const isReverse = idx % 2 === 1;
       const dotsHtml = imgs.length > 1
         ? `<div class="dest-slider-dots" aria-hidden="true">${imgs.map((_, i) => `<span class="dest-slider-dot${i === 0 ? ' is-active' : ''}"></span>`).join('')}</div>`
         : '';
       return `
-      <article class="dest-card" data-dest-id="${d.id}" tabindex="0" role="button" aria-label="Explore ${d.name}">
-        <div class="dest-card__media">
+      <article class="dest-row${isReverse ? ' dest-row--reverse' : ''}" data-dest-id="${d.id}" tabindex="0" role="button" aria-label="Explore ${d.name}">
+        <div class="dest-row__media">
           <div class="dest-card-slider">
-            ${imgs.map((src, i) => `<img class="${i === 0 ? 'is-active' : ''}" src="${src}" alt="${i === 0 ? `${d.name} — ${d.tagline}` : ''}" width="640" height="480" loading="lazy">`).join('')}
+            ${imgs.map((src, i) => `<img class="${i === 0 ? 'is-active' : ''}" src="${src}" alt="${i === 0 ? `${d.name} — ${d.tagline}` : ''}" width="1200" height="800" loading="lazy">`).join('')}
           </div>
-          <div class="dest-card__scrim" aria-hidden="true"></div>
-          <div class="dest-card__badges">
+          <div class="dest-row__scrim" aria-hidden="true"></div>
+          <div class="dest-row__badges">
             <span class="dest-badge-cat">${d.categoryLabel}</span>
             ${d.unesco ? '<span class="dest-badge-unesco">UNESCO</span>' : ''}
           </div>
+          <h3 class="dest-row__title-overlay">${d.name}</h3>
           ${dotsHtml}
         </div>
-        <div class="dest-card__body">
+        <div class="dest-row__body">
           <div class="dest-card__province">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             <span>${d.province}</span>
           </div>
-          <h3 class="dest-card__title">${d.name}</h3>
           <p class="dest-card__tagline">${d.tagline}</p>
-          <p class="dest-card__desc">${d.description}</p>
-          <dl class="dest-card__meta">
+          <p class="dest-row__desc">${d.description}</p>
+          <dl class="dest-row__meta">
             <div class="dest-meta-item">
               <dt>Best Time</dt>
               <dd>${d.bestTime}</dd>
@@ -852,10 +853,7 @@
               <dd>${d.idealStay}</dd>
             </div>
           </dl>
-          <div class="dest-card__footer">
-            <span class="dest-card__cta">Explore Destination</span>
-            <span class="dest-card__arrow" aria-hidden="true">&rarr;</span>
-          </div>
+          <span class="dest-row__cta">Explore Destination <span aria-hidden="true">&rarr;</span></span>
         </div>
       </article>
     `;
@@ -918,12 +916,12 @@
 
   if (grid) {
     grid.addEventListener('click', (e) => {
-      const card = e.target.closest('.dest-card');
+      const card = e.target.closest('.dest-row, .dest-card');
       if (card) openDestinationModal(card.getAttribute('data-dest-id'));
     });
     grid.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
-        const card = e.target.closest('.dest-card');
+        const card = e.target.closest('.dest-row, .dest-card');
         if (card) {
           e.preventDefault();
           openDestinationModal(card.getAttribute('data-dest-id'));
