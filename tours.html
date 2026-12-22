@@ -427,60 +427,6 @@
 
     <section class="tour-sheet" aria-label="Tour Packages Directory">
       <div class="container">
-        <div class="tours-controls" role="region" aria-label="Filter tour packages">
-          <div class="tours-cat-tabs-wrap">
-            <div class="tours-cat-tabs" id="tours-cat-tabs" role="group" aria-label="Filter tours by category"></div>
-          </div>
-
-          <div class="tours-refine-row">
-            <div>
-              <label class="sr-only" for="filter-duration">Duration</label>
-              <select class="tours-select" id="filter-duration" aria-label="Filter by duration">
-                <option value="all">Any Duration</option>
-                <option value="day">Day Tour (1 Day)</option>
-                <option value="short">Short Break (3–5 Days)</option>
-                <option value="classic">Classic Week (6–8 Days)</option>
-                <option value="extended">Extended Circuit (9–12 Days)</option>
-                <option value="odyssey">Grand Odyssey (13–18 Days)</option>
-              </select>
-            </div>
-
-            <div>
-              <label class="sr-only" for="filter-season">Best Season</label>
-              <select class="tours-select" id="filter-season" aria-label="Filter by best season">
-                <option value="all">All Seasons</option>
-                <option value="nov-apr">Nov – Apr (South &amp; West)</option>
-                <option value="may-sep">May – Sep (East Coast &amp; Gathering)</option>
-                <option value="year-round">Year-Round Routes</option>
-              </select>
-            </div>
-
-            <div class="tours-search-wrap">
-              <svg class="tours-search-wrap__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-              </svg>
-              <label class="sr-only" for="tours-search">Search tour packages</label>
-              <input class="tours-search" id="tours-search" type="search" placeholder="Search Sigiriya, Ramayana, surf, 8 days..." autocomplete="off">
-              <button class="tours-search__clear" id="tours-search-clear" type="button" aria-label="Clear tour search" hidden>&times;</button>
-            </div>
-
-            <div class="tours-currency-seg" role="group" aria-label="Display currency" data-currency-group>
-              <button type="button" class="tours-currency-btn is-active" data-currency="USD" aria-pressed="true">USD</button>
-              <button type="button" class="tours-currency-btn" data-currency="EUR" aria-pressed="false">EUR</button>
-              <button type="button" class="tours-currency-btn" data-currency="GBP" aria-pressed="false">GBP</button>
-              <button type="button" class="tours-currency-btn" data-currency="AUD" aria-pressed="false">AUD</button>
-            </div>
-          </div>
-
-          <div class="tours-meta-bar">
-            <span class="tours-count" id="tours-count" aria-live="polite">Showing 46 of 46 Packages</span>
-            <div class="tours-meta-right">
-              <span class="tours-currency-note">Display estimate only. Final quotes are itemized clearly in your preferred currency.</span>
-              <button class="tours-reset-btn" id="tours-reset-btn" type="button" hidden>Reset filters</button>
-            </div>
-          </div>
-        </div>
-
         <div class="tours-grid" id="tours-grid"></div>
 
         <p class="tours-grid-footnote">
