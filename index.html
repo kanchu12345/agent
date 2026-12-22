@@ -66,7 +66,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="preload" as="image" href="assets/images/hero-sigiriya.webp" type="image/webp">
-  <link rel="stylesheet" href="css/styles.css?v=67">
+  <link rel="stylesheet" href="css/styles.css?v=68">
   <link rel="stylesheet" href="css/cms-editor.css?v=1">
 </head>
 <body>
@@ -467,7 +467,8 @@
     <section class="hero" id="home" aria-label="Welcome to Ceylon Voyage Sri Lanka">
       <div class="hero-slides" aria-hidden="true">
         <video
-          class="hero-video-bg"
+          class="hero-video-bg is-active"
+          id="hero-video-mp4"
           src="https://www.srilanka.travel/videos/hero.mp4"
           poster="assets/images/hero-sigiriya.webp"
           autoplay
@@ -476,6 +477,8 @@
           playsinline
           preload="auto"
         ></video>
+        <div class="hero-yt-layer" id="hero-yt-wrap-1"><div id="hero-yt-1"></div></div>
+        <div class="hero-yt-layer" id="hero-yt-wrap-2"><div id="hero-yt-2"></div></div>
       </div>
       <div class="hero-overlay" aria-hidden="true"></div>
 
@@ -1638,6 +1641,7 @@
   </div>
 
   <script src="js/main.js?v=30" defer></script>
+  <script src="js/hero-reel.js?v=1" defer></script>
   <script type="module" src="js/firebase-cms.js?v=2"></script>
 </body>
 </html>
