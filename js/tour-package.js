@@ -411,7 +411,10 @@
     if (cat.includes('ramayana') || sl.includes('ramayana')) {
       src = 'assets/images/ramayana-rama-ravana.png?v=1';
       alt = 'Lord Rama and King Ravana Ramayana heritage illustration';
-    } else if (cat === 'colombo-day' || cat === 'kandy-day' || pkg.type === 'day') {
+    } else if (cat === 'kandy-day' || (cat.includes('cultural') && !sl.includes('ramayana'))) {
+      src = 'assets/images/cutout-perahera-nilame.png?v=1';
+      alt = 'Kandy Esala Perahera Nilame and ceremonial elephant';
+    } else if (cat === 'colombo-day' || pkg.type === 'day') {
       src = 'assets/images/cutout-kandyan-drummer.png?v=1';
       alt = 'Traditional Sri Lankan Kandyan Geta Bera drummer';
     } else if (cat === 'honeymoon' || cat === 'budget') {
