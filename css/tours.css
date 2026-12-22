@@ -3536,3 +3536,70 @@
   border: none;
   background: transparent;
 }
+
+/* ==========================================================================
+   v6 Polish: 4-Column Snapshot Bar, Gallery Framing, Stop Chips & Tier Price
+   ========================================================================== */
+@media (min-width: 1024px) {
+  .pkg-glance {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+
+.pkg-gallery {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 768px) {
+  .pkg-gallery {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+}
+
+.pkg-step-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.pkg-step-chips span {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: rgba(15, 44, 35, 0.06);
+  color: var(--tour-emerald);
+}
+
+.pkg-stop-dot {
+  color: var(--tour-gold);
+  font-size: 0.6rem;
+}
+
+.pkg-tier-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(200, 155, 60, 0.4);
+}
+
+.pkg-price-label,
+.pkg-price-unit {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.pkg-price-num {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #f3d792;
+  line-height: 1;
+}
