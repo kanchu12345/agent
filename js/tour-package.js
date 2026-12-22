@@ -215,13 +215,52 @@
     });
 
     if (points.length >= 2) {
-      L.polyline(points, {
+      // Initial soft fallback line while real road route loads
+      const fallbackLine = L.polyline(points, {
         color: '#C89B3C',
-        weight: 4,
-        opacity: 0.9,
-        dashArray: '8, 7'
+        weight: 3,
+        opacity: 0.45,
+        dashArray: '6, 8'
       }).addTo(map);
-      map.fitBounds(points, { padding: [44, 44], maxZoom: 12 });
+      map.fitBounds(points, { padding: [46, 46], maxZoom: 12 });
+
+      // Fetch real Sri Lankan driving road route via OSRM (free, keyless)
+      const coordStr = points.map(([lat, lng]) => `${lng},${lat}`).join(';');
+      const osrmUrl = `https://router.project-osrm.org/route/v1/driving/${coordStr}?overview=full&geometries=geojson`;
+      fetch(osrmUrl)
+        .then((res) => res.ok ? res.json() : Promise.reject(new Error('OSRM failed')))
+        .then((data) => {
+          const route = data && data.routes && data.routes[0];
+          if (!route || !route.geometry || !route.geometry.coordinates) return;
+          const latLngs = route.geometry.coordinates.map(([lng, lat]) => [lat, lng]);
+          map.removeLayer(fallbackLine);
+
+          // Crisp Deep Emerald casing + glowing Gold road path
+          L.polyline(latLngs, {
+            color: '#0F2C23',
+            weight: 7,
+            opacity: 0.85,
+            lineCap: 'round',
+            lineJoin: 'round'
+          }).addTo(map);
+          const goldRoute = L.polyline(latLngs, {
+            color: '#E5B94E',
+            weight: 4,
+            opacity: 1,
+            lineCap: 'round',
+            lineJoin: 'round'
+          }).addTo(map);
+
+          map.fitBounds(goldRoute.getBounds(), { padding: [46, 46], maxZoom: 12 });
+
+          const km = Math.round(route.distance / 1000);
+          const hrs = (route.duration / 3600).toFixed(1);
+          const noteEl = document.querySelector('.pkg-map-note');
+          if (noteEl) {
+            noteEl.textContent = `Real driving route: ~${km} km • ~${hrs} hrs total across ${points.length} stops — tap any numbered pin to explore.`;
+          }
+        })
+        .catch(() => {});
     } else if (points.length === 1) {
       map.setView(points[0], 12);
       if (markers[0]) markers[0].openPopup();
