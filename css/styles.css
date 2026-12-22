@@ -3847,3 +3847,86 @@ section[id] {
   .brand-logo-img { height: 48px; }
   .site-header.is-scrolled .brand-logo-img { height: 42px; }
 }
+
+
+/* ==========================================================================
+   Animated Two-Layer Sri Lankan Leopard & Spotted Deer Scene
+   ========================================================================== */
+.wildlife-anim-stage {
+  display: flex !important;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: clamp(0.5rem, 3vw, 2rem);
+  background: transparent !important;
+  overflow: hidden;
+}
+
+.wildlife-anim-stage .wildlife-leopard,
+.wildlife-anim-stage .wildlife-deer {
+  width: 44% !important;
+  max-width: 520px;
+  height: auto !important;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  will-change: transform;
+}
+
+.wildlife-leopard {
+  animation: leopardStalk 7.5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.wildlife-deer {
+  animation: deerAlert 7.5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes leopardStalk {
+  0%, 100% {
+    transform: translateX(0) translateY(0) scaleY(1);
+  }
+  30% {
+    transform: translateX(26px) translateY(-3px) scaleY(1.012);
+  }
+  55% {
+    transform: translateX(42px) translateY(1px) scaleY(0.992);
+  }
+  75% {
+    transform: translateX(18px) translateY(-2px) scaleY(1.008);
+  }
+}
+
+@keyframes deerAlert {
+  0%, 100% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  28% {
+    transform: translateX(-6px) translateY(-4px) rotate(-0.6deg);
+  }
+  54% {
+    transform: translateX(14px) translateY(-2px) rotate(0.9deg);
+  }
+  76% {
+    transform: translateX(6px) translateY(0) rotate(-0.3deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .wildlife-anim-stage {
+    gap: 0.4rem;
+  }
+  .wildlife-anim-stage .wildlife-leopard,
+  .wildlife-anim-stage .wildlife-deer {
+    width: 48% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wildlife-leopard,
+  .wildlife-deer {
+    animation: none !important;
+  }
+}
