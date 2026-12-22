@@ -128,6 +128,7 @@
   <link rel="stylesheet" href="css/destinations.css?v=4">
   <link rel="stylesheet" href="css/experiences.css?v=4">
   <link rel="stylesheet" href="css/cms-editor.css?v=1">
+  <link rel="stylesheet" href="css/sl-hero.css?v=1">
 </head>
 <body class="cv-experiences-page">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -382,43 +383,40 @@
     <!-- ===================================================================
          1. EDITORIAL HERO + SYNCED 3-STAT STRIP
          =================================================================== -->
-    <section class="dest-hero wtd-hero" aria-labelledby="exp-hero-title">
-      <img
-        class="dest-hero__bg"
-        src="assets/images/heroes/hero-things-to-do.webp?v=1"
-        alt="Temple of the Sacred Tooth Relic beside Kandy Lake at sunset in Sri Lanka"
-        width="1600"
-        height="900"
-        fetchpriority="high"
-      >
-      <div class="dest-hero__overlay" aria-hidden="true"></div>
-
-      <div class="dest-hero__inner wtd-hero__inner">
-        <nav class="dest-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Things to Do</span>
-        </nav>
-
-        <span class="wtd-hero__eyebrow">Curated Private Experiences &middot; Sri Lanka</span>
-        <h1 class="dest-hero__title wtd-hero__title" id="exp-hero-title">Things to Do in <em>Sri Lanka</em></h1>
-        <p class="exp-hero__subtitle-italic wtd-hero__subtitle">
-          Sunlit coastal bays, fifth-century sky citadels, misty highland trails, and quiet local corners — woven into one seamless private journey by people who call this island home.
-        </p>
-
-        <div class="dest-stats-pill wtd-stats-pill" aria-label="Sri Lanka experiences overview">
-          <div class="dest-stat">
-            <span class="dest-stat__num">22</span>
-            <span class="dest-stat__label">Curated Experiences</span>
-          </div>
-          <div class="dest-stat">
-            <span class="dest-stat__num">2</span>
-            <span class="dest-stat__label">Collections</span>
-          </div>
-          <div class="dest-stat">
-            <span class="dest-stat__num">5</span>
-            <span class="dest-stat__label">Travel Themes</span>
-          </div>
+    <section class="sl-hero" aria-label="What To Do">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-things-to-do.webp?v=1" alt="Sunlit Sri Lanka beaches, palms and experiences" width="1600" height="900" fetchpriority="high">
+      <div class="sl-hero__scrim" aria-hidden="true"></div>
+      <div class="sl-hero__grid">
+        <div>
+          <span class="sl-hero__eyebrow">What To Do</span>
+          <h1 class="sl-hero__display">
+            <span>Where</span>
+            <span>You Want To</span>
+            <span>Explore</span>
+          </h1>
+          <p class="sl-hero__desc">Follow the palms and find your kind of adventure — from golden coastal hours and misty train rides to wildlife safaris, wellness, and island flavours.</p>
+        </div>
+        <div class="sl-hero__polaroids" aria-hidden="false">
+          <a class="sl-polaroid sl-polaroid--1" href="#main-content">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/hero-ella.webp" alt="Scenic Railways" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">EXPLORE</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">01</span>
+              <span>Scenic Railways</span>
+            </div>
+          </a>
+          <a class="sl-polaroid sl-polaroid--2" href="#main-content">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/sltda/kitulgala.webp" alt="River Adventures" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">ADVENTURE</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">02</span>
+              <span>River Adventures</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>

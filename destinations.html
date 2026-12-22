@@ -104,6 +104,7 @@
   <link rel="stylesheet" href="css/styles.css?v=79">
   <link rel="stylesheet" href="css/destinations.css?v=8">
   <link rel="stylesheet" href="css/cms-editor.css?v=1">
+  <link rel="stylesheet" href="css/sl-hero.css?v=1">
 </head>
 <body class="dest-page">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -358,51 +359,41 @@
     <!-- ===================================================================
          1. EDITORIAL HERO + CORRECTED STATS STRIP + ANCHOR MICRO-BAR
          =================================================================== -->
-    <section class="dest-hero" aria-labelledby="dest-hero-title">
-      <img
-        class="dest-hero__bg"
-        src="assets/images/heroes/hero-destinations.webp?v=1"
-        alt="Misty tea plantations and emerald hills in Sri Lanka's hill country at sunrise"
-        width="1600"
-        height="900"
-        fetchpriority="high"
-      >
-      <div class="dest-hero__overlay" aria-hidden="true"></div>
-
-      <div class="dest-hero__inner">
-        <nav class="dest-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Destinations</span>
-        </nav>
-
-        <span class="dest-hero__eyebrow">39 Curated Destinations &middot; 9 Provinces</span>
-        <h1 class="dest-hero__title" id="dest-hero-title">
-          One Island, Many Worlds &mdash; <em>39 Places Worth Knowing</em>
-        </h1>
-        <p class="dest-hero__subtitle">
-          Few islands hold fifth-century rock citadels, misty Ceylon tea hills, wild leopard plains, and reef-sheltered bays within a single morning&rsquo;s drive. Browse Sri Lanka at your own pace, then let our local planners weave your favorites into one seamless private route.
-        </p>
-
-        <div class="dest-stats-pill" aria-label="Sri Lanka destinations overview">
-          <div class="dest-stat" title="39 iconic and off-the-beaten-path places across Sri Lanka">
-            <span class="dest-stat__num">39</span>
-            <span class="dest-stat__label">Curated Destinations</span>
-          </div>
-          <div class="dest-stat" title="8 official UNESCO World Heritage Sites spanning 10 places in this guide">
-            <span class="dest-stat__num">8</span>
-            <span class="dest-stat__label">UNESCO Sites</span>
-          </div>
-          <div class="dest-stat" title="Every province of Sri Lanka, routed around dual-monsoon sunshine">
-            <span class="dest-stat__num">9</span>
-            <span class="dest-stat__label">Provinces</span>
-          </div>
+    <section class="sl-hero" aria-label="Explore Sri Lanka">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-destinations.webp?v=1" alt="Sunlit Sri Lanka coast and emerald landscape" width="1600" height="900" fetchpriority="high">
+      <div class="sl-hero__scrim" aria-hidden="true"></div>
+      <div class="sl-hero__grid">
+        <div>
+          <span class="sl-hero__eyebrow">Explore Sri Lanka</span>
+          <h1 class="sl-hero__display">
+            <span>39 Places</span>
+            <span>Worth</span>
+            <span>Discovering</span>
+          </h1>
+          <p class="sl-hero__desc">From fifth-century rock fortresses and misty tea hills to turquoise coral bays and wild national parks — plan your private island route with ease.</p>
         </div>
-
-        <nav class="dest-anchor-bar" aria-label="Jump to section">
-          <a href="#destinations-catalog">Explore All 39 Places</a>
-          <a href="#destinations-faq">Planning FAQs</a>
-        </nav>
+        <div class="sl-hero__polaroids" aria-hidden="false">
+          <a class="sl-polaroid sl-polaroid--1" href="#destinations-catalog">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/hero-sigiriya.webp" alt="Sigiriya Lion Rock" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">EXPLORE</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">01</span>
+              <span>Sigiriya Lion Rock</span>
+            </div>
+          </a>
+          <a class="sl-polaroid sl-polaroid--2" href="#destinations-catalog">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/dest-galle.webp" alt="Galle Dutch Fort" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">HERITAGE</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">02</span>
+              <span>Galle Dutch Fort</span>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 

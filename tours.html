@@ -28,6 +28,7 @@
     }
   }
   </script>
+  <link rel="stylesheet" href="css/sl-hero.css?v=1">
 </head>
 <body class="tours-page" data-tours-view="hub">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -373,28 +374,40 @@
   </div>
 
   <main id="main-content">
-    <section class="tour-hero" aria-labelledby="tours-hero-title">
-      <img class="tour-hero__bg" id="tours-hero-img" src="assets/images/heroes/hero-tours.webp?v=1" alt="Misty sunrise over Sri Lanka highlands" width="1600" height="900" fetchpriority="high">
-      <div class="tour-hero__overlay" aria-hidden="true"></div>
-      <div class="tour-hero__inner">
-        <nav class="tour-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="tours.html" id="tours-breadcrumb-parent" hidden>Tours</a>
-          <span id="tours-breadcrumb-parent-sep" aria-hidden="true" hidden>/</span>
-          <span id="tours-breadcrumb-current" aria-current="page">Tours</span>
-        </nav>
-        <span class="tour-hero__eyebrow" id="tours-hero-eyebrow">CURATED PRIVATE COLLECTIONS</span>
-        <h1 class="tour-hero__title" id="tours-hero-title">Sri Lanka <em>Tour Packages</em></h1>
-        <p class="tour-hero__subtitle" id="tours-hero-subtitle">
-          Forty-six private chauffeur-guided journeys across Sri Lanka — from single-day heritage escapes to eighteen-day island odysseys, each tailored around your dates and travel pace.
-        </p>
-        <div class="tour-hero__stats" id="tours-hero-stats" aria-label="Collection summary">
-          <span class="tour-hero__stat" id="tours-stat-count">46 Private Packages</span>
-          <span class="tour-hero__stat-sep" aria-hidden="true">&middot;</span>
-          <span class="tour-hero__stat" id="tours-stat-duration">1 &ndash; 18 Days</span>
-          <span class="tour-hero__stat-sep" aria-hidden="true">&middot;</span>
-          <span class="tour-hero__stat">100% Private AC Vehicle &middot; Zero Forced Stops</span>
+    <section class="sl-hero" aria-label="Private Sri Lanka Tours">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-tours.webp?v=1" alt="Golden sunrise across Sri Lanka misty highlands" width="1600" height="900" fetchpriority="high">
+      <div class="sl-hero__scrim" aria-hidden="true"></div>
+      <div class="sl-hero__grid">
+        <div>
+          <span class="sl-hero__eyebrow">Private Sri Lanka Tours</span>
+          <h1 class="sl-hero__display">
+            <span>Journeys</span>
+            <span>Across The</span>
+            <span>Island</span>
+          </h1>
+          <p class="sl-hero__desc">Day tours, multi-day round tours, honeymoons, wildlife safaris, East Coast escapes, and sacred Ramayana trails — tailored around your own pace.</p>
+        </div>
+        <div class="sl-hero__polaroids" aria-hidden="false">
+          <a class="sl-polaroid sl-polaroid--1" href="tours.html?type=day">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/dest-kandy.webp" alt="City and Heritage" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">DAY TOURS</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">01</span>
+              <span>City and Heritage</span>
+            </div>
+          </a>
+          <a class="sl-polaroid sl-polaroid--2" href="tours.html?category=ramayana">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/ramayana-rama-ravana.png" alt="Sacred Trail" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">RAMAYANA</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">02</span>
+              <span>Sacred Trail</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>

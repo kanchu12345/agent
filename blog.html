@@ -38,6 +38,7 @@
   <link rel="stylesheet" href="css/styles.css?v=79">
   <link rel="stylesheet" href="css/destinations.css?v=5">
   <link rel="stylesheet" href="css/cms-editor.css?v=1">
+  <link rel="stylesheet" href="css/sl-hero.css?v=1">
 </head>
 <body>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -107,35 +108,40 @@
   </div>
 
   <main id="main-content">
-    <section class="dest-hero" aria-labelledby="blog-hero-title">
-      <img class="dest-hero__bg" src="assets/images/heroes/hero-blog.webp?v=1" alt="Sri Lanka Tourism News and Travel Stories" width="1600" height="900" fetchpriority="high">
-      <div class="dest-hero__overlay" aria-hidden="true"></div>
-
-      <div class="dest-hero__inner">
-        <nav class="dest-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Blog and News</span>
-        </nav>
-
-        <h1 class="dest-hero__title" id="blog-hero-title">Blog and Tourism News</h1>
-        <p class="dest-hero__subtitle">
-          Latest official Sri Lanka tourism updates from srilanka.travel alongside practical seasonal guides, safari advice, and Cultural Triangle planning tips.
-        </p>
-
-        <div class="dest-stats-pill" aria-label="Blog and news overview">
-          <div class="dest-stat">
-            <span class="dest-stat__num">12</span>
-            <span class="dest-stat__label">Articles</span>
-          </div>
-          <div class="dest-stat">
-            <span class="dest-stat__num">9</span>
-            <span class="dest-stat__label">News Updates</span>
-          </div>
-          <div class="dest-stat">
-            <span class="dest-stat__num">3</span>
-            <span class="dest-stat__label">Travel Guides</span>
-          </div>
+    <section class="sl-hero" aria-label="Blog and News">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-blog.webp?v=1" alt="Sri Lanka festivals, culture and tourism stories" width="1600" height="900" fetchpriority="high">
+      <div class="sl-hero__scrim" aria-hidden="true"></div>
+      <div class="sl-hero__grid">
+        <div>
+          <span class="sl-hero__eyebrow">Blog and News</span>
+          <h1 class="sl-hero__display">
+            <span>Stories</span>
+            <span>From The</span>
+            <span>Island</span>
+          </h1>
+          <p class="sl-hero__desc">Official Sri Lanka tourism updates, seasonal travel guides, festival highlights, and fresh inspiration to help time your journey right.</p>
+        </div>
+        <div class="sl-hero__polaroids" aria-hidden="false">
+          <a class="sl-polaroid sl-polaroid--1" href="#main-content">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/news/news-1.webp" alt="Tourism News" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">LATEST</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">01</span>
+              <span>Tourism News</span>
+            </div>
+          </a>
+          <a class="sl-polaroid sl-polaroid--2" href="#main-content">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/exp-culture.webp" alt="Festivals and Life" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">CULTURE</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">02</span>
+              <span>Festivals and Life</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
