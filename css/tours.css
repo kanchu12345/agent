@@ -3882,3 +3882,70 @@
   font-weight: 800;
   box-shadow: 0 4px 12px rgba(15, 44, 35, 0.38);
 }
+
+/* ==========================================================================
+   v9 Luxury Key Highlights Cards (Numbered Gold Badges + Balanced Grid)
+   ========================================================================== */
+.pkg-highlights {
+  list-style: none !important;
+  counter-reset: hl-num;
+  display: grid !important;
+  grid-template-columns: 1fr;
+  gap: 0.95rem !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+@media (min-width: 640px) {
+  .pkg-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 1.05rem !important;
+  }
+
+  /* Balance odd trailing highlight across both columns so no awkward gap */
+  .pkg-highlights li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+.pkg-highlights li {
+  counter-increment: hl-num;
+  position: relative;
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 0.95rem !important;
+  padding: 1.25rem 1.35rem !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%) !important;
+  border: 1px solid rgba(200, 155, 60, 0.28) !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 10px 26px rgba(15, 44, 35, 0.045), 0 2px 5px rgba(15, 44, 35, 0.025) !important;
+  font-size: 0.92rem !important;
+  line-height: 1.62 !important;
+  color: #2f3b46 !important;
+  transition: transform 0.26s ease, box-shadow 0.26s ease, border-color 0.26s ease;
+}
+
+.pkg-highlights li:hover {
+  transform: translateY(-3px);
+  border-color: rgba(200, 155, 60, 0.65) !important;
+  box-shadow: 0 16px 34px rgba(15, 44, 35, 0.09) !important;
+}
+
+.pkg-highlights li::before {
+  content: "0" counter(hl-num) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  width: 34px !important;
+  height: 34px !important;
+  margin-top: 0.08rem !important;
+  border-radius: 999px !important;
+  background: #0F2C23 !important;
+  border: 1.5px solid #C89B3C !important;
+  color: #f3d792 !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 0.72rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+}
