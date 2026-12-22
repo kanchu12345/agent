@@ -942,16 +942,23 @@ section[id] {
 }
 
 .hero-trust-item__icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: rgba(200, 155, 60, 0.13);
-  border: 1px solid rgba(200, 155, 60, 0.34);
-  color: #C89B3C;
+  width: 30px;
+  height: 30px;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  color: #0F2C23;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.hero-trust-item__icon svg {
+  width: 24px;
+  height: 24px;
+  stroke-width: 1.35;
 }
 
 .hero-trust-item__text {
