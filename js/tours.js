@@ -1,125 +1,77 @@
 /* ==========================================================================
-   CEYLON VOYAGE SRI LANKA — Tours Hub Page Logic (tours.html)
+   CEYLON VOYAGE SRI LANKA — Tours Hub Page Renderer (tours.html)
+   Bulletproof rendering for All Tours, Day Tours, Round Tours & Ramayana Tours
    ========================================================================== */
 
 (() => {
   'use strict';
 
   const tours = window.CV_TOURS || [];
-  const categories = window.CV_TOUR_CATEGORIES || [];
-
   const params = new URLSearchParams(window.location.search);
-  let activeCategory = params.get('category') || 'all';
-  let activeType = params.get('type') || 'all';
-  let searchQuery = '';
+  const rawCat = (params.get('category') || '').toLowerCase().trim();
+  const rawType = (params.get('type') || '').toLowerCase().trim();
 
-  const pillsEl = document.getElementById('tours-pills');
-  const searchEl = document.getElementById('tours-search');
-  const countEl = document.getElementById('tours-count');
   const gridEl = document.getElementById('tours-grid');
-  const heroTitleEl = document.getElementById('tours-hero-title');
-  const heroSubEl = document.getElementById('tours-hero-subtitle');
-  const breadcrumbCurrent = document.getElementById('tours-breadcrumb-current');
+  if (!gridEl) return;
 
-  function updateHero() {
-    const cat = categories.find((c) => c.id === activeCategory);
-    if (cat && cat.id !== 'all') {
-      if (heroTitleEl) heroTitleEl.textContent = cat.label;
-      if (heroSubEl) heroSubEl.textContent = `Private, chauffeur-guided ${cat.label.toLowerCase()} across Sri Lanka — open any package below to view the full day-by-day itinerary and request a custom quote.`;
-      if (breadcrumbCurrent) breadcrumbCurrent.textContent = cat.label;
-    } else if (activeType === 'day') {
-      if (heroTitleEl) heroTitleEl.textContent = 'Sri Lanka Day Tours';
-      if (heroSubEl) heroSubEl.textContent = 'Explore ancient cities, misty tea hills, wildlife parks, and coastal forts in a single relaxed day with your private AC vehicle and local guide.';
-      if (breadcrumbCurrent) breadcrumbCurrent.textContent = 'Day Tours';
-    } else if (activeType === 'round') {
-      if (heroTitleEl) heroTitleEl.textContent = 'Sri Lanka Round Tours';
-      if (heroSubEl) heroSubEl.textContent = '3 to 18-day tailor-made Sri Lanka itineraries covering heritage, honeymoon escapes, East Coast beaches, wildlife safaris, and island-wide sightseeing.';
-      if (breadcrumbCurrent) breadcrumbCurrent.textContent = 'Round Tours';
-    } else {
-      if (heroTitleEl) heroTitleEl.textContent = 'Sri Lanka Tour Packages';
-      if (heroSubEl) heroSubEl.textContent = 'Browse all 46 private day tours and multi-day round tours. Open any package for its full itinerary, route stops, inclusions, and instant WhatsApp quote.';
-      if (breadcrumbCurrent) breadcrumbCurrent.textContent = 'Tours';
-    }
-  }
+  const cleanAmp = (s) => String(s || '').replace(/\s+&\s+/g, ' and ');
 
-  function renderPills() {
-    if (!pillsEl) return;
-    pillsEl.innerHTML = categories.map((c) => {
-      const count = c.id === 'all' ? tours.length : tours.filter((t) => t.category === c.id).length;
-      const active = activeCategory === c.id && (c.id !== 'all' || activeType === 'all');
-      return `<button type="button" class="tours-pill${active ? ' is-active' : ''}" data-cat="${c.id}">${c.label} (${count})</button>`;
-    }).join('');
-  }
-
-  function renderGrid() {
-    if (!gridEl) return;
-    let filtered = tours.slice();
-    if (activeCategory !== 'all') {
-      filtered = filtered.filter((t) => t.category === activeCategory);
-    } else if (activeType === 'day' || activeType === 'round') {
-      filtered = filtered.filter((t) => t.type === activeType);
-    }
-    if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase();
-      filtered = filtered.filter((t) =>
-        t.title.toLowerCase().includes(q) ||
-        t.categoryLabel.toLowerCase().includes(q) ||
-        t.summary.toLowerCase().includes(q) ||
-        t.routeStops.some((s) => s.name.toLowerCase().includes(q))
-      );
-    }
-
-    if (countEl) {
-      countEl.textContent = `Showing ${filtered.length} of ${tours.length} Packages`;
-    }
-
-    if (!filtered.length) {
-      gridEl.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:3rem;background:#fff;border-radius:1rem;border:1px dashed rgba(15,44,35,0.2);">No packages match your search. Try another category or clear your search term.</div>';
-      return;
-    }
-
-    gridEl.innerHTML = filtered.map((t) => {
-      const routeText = t.routeStops.map((s) => s.name).join(' · ');
-      return `
-        <a class="tour-card" href="tour-package.html?slug=${encodeURIComponent(t.slug)}">
-          <div class="tour-card__media">
-            <img src="${t.heroImage}" alt="${t.title}" width="800" height="600" loading="lazy">
-            <span class="tour-card__tag">${t.duration}</span>
-          </div>
-          <div class="tour-card__body">
-            <span class="tour-card__cat">${t.categoryLabel}</span>
-            <h2 class="tour-card__title">${t.title}</h2>
-            <p class="tour-card__route">${routeText}</p>
-            <div class="tour-card__footer">
-              <span>${t.bestSeason}</span>
-              <span class="tour-card__cta">View Itinerary &rarr;</span>
-            </div>
-          </div>
-        </a>
-      `;
-    }).join('');
-  }
-
-  if (pillsEl) {
-    pillsEl.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-cat]');
-      if (!btn) return;
-      activeCategory = btn.getAttribute('data-cat') || 'all';
-      activeType = 'all';
-      updateHero();
-      renderPills();
-      renderGrid();
+  let filtered = tours.slice();
+  if (rawCat && rawCat !== 'all') {
+    filtered = filtered.filter((t) => {
+      const cat = String(t.category || '').toLowerCase();
+      const sl = String(t.slug || '').toLowerCase();
+      return cat === rawCat || cat.includes(rawCat) || sl.includes(rawCat);
     });
+  } else if (rawType === 'day' || rawType === 'round') {
+    filtered = filtered.filter((t) => t.type === rawType);
   }
 
-  if (searchEl) {
-    searchEl.addEventListener('input', (e) => {
-      searchQuery = e.target.value || '';
-      renderGrid();
-    });
+  // Update sunlit Polaroid hero dynamically when viewing Ramayana / Day / Round
+  const eyebrowEl = document.querySelector('.sl-hero__eyebrow');
+  const displayEl = document.querySelector('.sl-hero__display');
+  const descEl = document.querySelector('.sl-hero__desc');
+
+  if (rawCat.includes('ramayana')) {
+    document.title = 'Ramayana Trail Tours | Ceylon Voyage Sri Lanka';
+    if (eyebrowEl) eyebrowEl.textContent = 'Sacred Ramayana Trail';
+    if (displayEl) displayEl.innerHTML = '<span>Sacred</span><span>Ramayana</span><span>Tours</span>';
+    if (descEl) descEl.textContent = 'Journey across Sri Lanka’s revered Ramayana heritage shrines — Munneswaram, Manavari, Ramboda, Seetha Amman, Ashok Vatika, and Koneswaram.';
+  } else if (rawType === 'day') {
+    document.title = 'Sri Lanka Day Tours | Ceylon Voyage Sri Lanka';
+    if (eyebrowEl) eyebrowEl.textContent = 'Private Day Trips';
+    if (displayEl) displayEl.innerHTML = '<span>Explore</span><span>Sri Lanka</span><span>Day Tours</span>';
+    if (descEl) descEl.textContent = 'Unforgettable single-day private journeys from Colombo and Kandy with a dedicated AC vehicle and licensed local chauffeur-guide.';
+  } else if (rawType === 'round') {
+    document.title = 'Sri Lanka Round Tours | Ceylon Voyage Sri Lanka';
+    if (eyebrowEl) eyebrowEl.textContent = 'Multi-Day Private Loops';
+    if (displayEl) displayEl.innerHTML = '<span>Journeys</span><span>Across The</span><span>Island</span>';
+    if (descEl) descEl.textContent = 'Tailor-made 3 to 18-day Sri Lanka itineraries blending heritage, misty tea hills, wildlife safaris, and golden beaches.';
   }
 
-  updateHero();
-  renderPills();
-  renderGrid();
+  if (!filtered.length) {
+    gridEl.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:3rem;background:#fff;border-radius:1rem;border:1px dashed rgba(15,44,35,0.2);">No packages found for this category. <a href="tours.html" style="color:#9f7520;font-weight:700;">View all 46 tours &rarr;</a></div>';
+    return;
+  }
+
+  gridEl.innerHTML = filtered.map((t) => {
+    const routeText = (t.routeStops || []).map((s) => cleanAmp(typeof s === 'string' ? s : s.name)).join(' · ');
+    return `
+      <a class="tour-card" href="tour-package.html?slug=${encodeURIComponent(t.slug)}">
+        <div class="tour-card__media">
+          <img src="${t.heroImage}" alt="${cleanAmp(t.title)}" width="800" height="600" loading="lazy">
+          <span class="tour-card__tag">${cleanAmp(t.duration)}</span>
+        </div>
+        <div class="tour-card__body">
+          <span class="tour-card__cat">${cleanAmp(t.categoryLabel)}</span>
+          <h2 class="tour-card__title">${cleanAmp(t.title)}</h2>
+          <p class="tour-card__route">${routeText}</p>
+          <div class="tour-card__footer">
+            <span>${cleanAmp(t.bestSeason)}</span>
+            <span class="tour-card__cta">View Itinerary &rarr;</span>
+          </div>
+        </div>
+      </a>
+    `;
+  }).join('');
 })();
