@@ -400,28 +400,32 @@
     window.addEventListener('load', initRouteMap);
   }
 
-  // Package-Matched Floating Cutout Image in Sidebar + Direct Auto-Fill Quote Link
+  // Strict per-tab cutout mapping so every tour under the same tab shares its signature visual
   const cutoutImg = document.getElementById('pkg-cutout-img');
   if (cutoutImg) {
-    const key = `${pkg.category} ${pkg.slug}`.toLowerCase();
-    let src = 'assets/images/sidebar-diver.png?v=1';
-    let alt = 'Sri Lanka coastal and adventure experience';
+    const cat = String(pkg.category || '').toLowerCase();
+    const sl = String(pkg.slug || '').toLowerCase();
+    let src = 'assets/images/cutout-raksha-dancer.png?v=1';
+    let alt = 'Traditional Sri Lankan Naga Raksha dancer';
 
-    if (key.includes('ramayana') || key.includes('cultural')) {
+    if (cat.includes('ramayana') || sl.includes('ramayana')) {
       src = 'assets/images/ramayana-rama-ravana.png?v=1';
       alt = 'Lord Rama and King Ravana Ramayana heritage illustration';
-    } else if (key.includes('wildlife') || key.includes('safari') || key.includes('yala') || key.includes('minneriya') || key.includes('pinnawala')) {
+    } else if (cat === 'colombo-day' || cat === 'kandy-day' || pkg.type === 'day') {
+      src = 'assets/images/cutout-kandyan-drummer.png?v=1';
+      alt = 'Traditional Sri Lankan Kandyan Geta Bera drummer';
+    } else if (cat === 'honeymoon' || cat === 'budget') {
+      src = 'assets/images/cutout-family.png?v=1';
+      alt = 'Happy family enjoying a Sri Lanka holiday';
+    } else if (sl.includes('wildlife') || sl.includes('safari')) {
       src = 'assets/images/wildlife-chase-live.png?v=1';
       alt = 'Sri Lanka wildlife safari illustration';
-    } else if (key.includes('east') || key.includes('beach') || key.includes('surf') || key.includes('galle') || key.includes('south')) {
+    } else if (cat === 'east-coast' || cat === 'beach-wildlife' || sl.includes('beach') || sl.includes('surf')) {
       src = 'assets/images/sidebar-diver.png?v=1';
       alt = 'Scuba diving and coastal adventure in Sri Lanka';
-    } else if (key.includes('honeymoon')) {
-      src = 'assets/images/booking-turtles.webp?v=4';
-      alt = 'Serene Sri Lanka sea turtle ocean escape';
     } else {
-      src = 'assets/images/booking-parrot.webp?v=3';
-      alt = 'Vibrant tropical bird of Sri Lanka';
+      src = 'assets/images/cutout-raksha-dancer.png?v=1';
+      alt = 'Traditional Sri Lankan Naga Raksha dancer';
     }
     cutoutImg.src = src;
     cutoutImg.alt = alt;

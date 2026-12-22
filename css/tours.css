@@ -4025,10 +4025,12 @@
 
 .pkg-cutout-img {
   display: block;
-  width: min(100%, 340px);
-  height: auto;
-  object-fit: contain;
-  filter: drop-shadow(0 22px 34px rgba(15, 44, 35, 0.2));
+  width: 100% !important;
+  max-width: 390px !important;
+  max-height: 520px !important;
+  height: auto !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 24px 36px rgba(15, 44, 35, 0.22));
   animation: pkgCutoutFloat 5.5s ease-in-out infinite;
   will-change: transform;
 }
