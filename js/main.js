@@ -973,7 +973,7 @@
       title: 'Empowering Sri Lanka’s Tourism Industry Through Digital Innovation',
       duration: 'Tourism News • Nov 16, 2026',
       route: 'Source: srilanka.travel/tourism-news',
-      image: 'assets/images/service-transfers.webp',
+      image: 'assets/images/news/news-1.webp',
       summary: 'The Sri Lanka Tourism Promotion Bureau (SLTPB) and Aleph strengthened their partnership to drive Sri Lanka’s global tourism growth through Google’s digital platforms, helping international travellers discover the island more easily.',
       highlights: [
         'Published by Sri Lanka Tourism Promotion Bureau',
@@ -985,7 +985,7 @@
       title: 'Sri Lanka Showcases Diverse Experiences at JATA Tourism Expo 2026',
       duration: 'Tourism News • Oct 6, 2026',
       route: 'Tokyo, Japan • Source: srilanka.travel/tourism-news',
-      image: 'assets/images/hero-sigiriya.webp',
+      image: 'assets/images/news/news-2.webp',
       summary: 'Sri Lanka Tourism showcased the island’s heritage sites, hill-country railways, wildlife parks, Ayurveda wellness, and golden beaches at JATA Tourism Expo 2026 in Tokyo.',
       highlights: [
         'Featured Sri Lanka’s cultural, nature, and coastal diversity',
@@ -997,7 +997,7 @@
       title: 'Strengthening Trade Partnerships in Australia and New Zealand',
       duration: 'Tourism News • Oct 1, 2026',
       route: 'Australia & New Zealand • Source: srilanka.travel/tourism-news',
-      image: 'assets/images/hero-beach.webp',
+      image: 'assets/images/news/news-3.webp',
       summary: 'Sri Lankan tourism delegates engaged over 250 Australian and New Zealand travel agents across a landmark five-city B2B roadshow showcasing private tours, coastal holidays, and cultural routes.',
       highlights: [
         'Five-city networking series across Australia and New Zealand',
@@ -1009,7 +1009,7 @@
       title: 'Deputy Tourism Minister Joins Sichuan University 130th Anniversary',
       duration: 'Tourism News • Sep 30, 2026',
       route: 'Source: srilanka.travel/tourism-news',
-      image: 'assets/images/dest-kandy.webp',
+      image: 'assets/images/news/news-4.webp',
       summary: 'Deputy Tourism Minister Prof. Ruwan Ranasinghe participated as a key special guest at the 130th anniversary celebrations of Sichuan University, highlighting educational and cultural tourism cooperation.',
       highlights: [
         'Official representation by Sri Lanka’s Deputy Tourism Minister',
