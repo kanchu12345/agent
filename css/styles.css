@@ -3862,102 +3862,106 @@ section[id] {
 
 
 /* ==========================================================================
-   Animated Running Tiger & Spotted Deer Chase Divider
+   Illustrated Wildlife Chase Divider with Rising Dust Animation
    ========================================================================== */
-.wildlife-chase-stage {
+.wildlife-chase-live {
   position: relative;
+  display: flex !important;
+  align-items: flex-end;
+  justify-content: flex-start;
   width: 100%;
   height: auto !important;
-  min-height: clamp(120px, 19vw, 250px);
-  margin: 2.5rem 0 calc(var(--section-y) * -1) 0;
-  padding: 1.25rem 0 0.5rem;
+  margin: 1.5rem 0 calc(var(--section-y) * -1) 0;
+  padding: 0 0 0 clamp(0rem, 2vw, 1.5rem);
   background: transparent !important;
   overflow: hidden;
-  display: flex;
-  align-items: flex-end;
 }
 
-.wildlife-chase-stage::before,
-.wildlife-chase-stage::after {
+.wildlife-chase-live::before,
+.wildlife-chase-live::after {
   display: none !important;
   content: none !important;
 }
 
-.chase-runner {
-  display: inline-flex;
-  align-items: flex-end;
-  gap: clamp(10px, 2.2vw, 34px);
-  flex-shrink: 0;
-  will-change: transform;
-  animation: chaseRunAcross 12s linear infinite;
+.chase-live-wrap {
+  position: relative;
+  display: inline-block;
+  width: min(100%, 780px);
+  line-height: 0;
 }
 
-.wildlife-chase-stage .chase-tiger,
-.wildlife-chase-stage .chase-deer {
+.wildlife-chase-live .chase-live-img {
   display: block;
-  width: auto !important;
-  height: clamp(92px, 16vw, 215px) !important;
+  width: 100% !important;
+  height: auto !important;
   object-fit: contain !important;
+  position: relative;
+  z-index: 2;
+  animation: chaseLiveSubtle 5.5s ease-in-out infinite;
   will-change: transform;
-  transform-origin: bottom center;
 }
 
-.chase-tiger {
-  animation: tigerGallop 0.62s ease-in-out infinite;
+.chase-dust {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  background: radial-gradient(circle, rgba(168, 146, 118, 0.42) 0%, rgba(168, 146, 118, 0.16) 48%, rgba(168, 146, 118, 0) 74%);
+  filter: blur(5px);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: dustKickUp 3.2s ease-out infinite;
 }
 
-.chase-deer {
-  animation: deerBound 0.54s ease-in-out infinite;
-}
+/* Tiger hind paw dust */
+.chase-dust--1 { left: 6%;  bottom: 24%; width: 76px; height: 48px; animation-delay: 0s;   animation-duration: 2.9s; }
+.chase-dust--2 { left: 13%; bottom: 21%; width: 64px; height: 42px; animation-delay: 1.1s; animation-duration: 3.3s; }
+.chase-dust--3 { left: 19%; bottom: 18%; width: 58px; height: 38px; animation-delay: 2.0s; animation-duration: 2.8s; }
 
-@keyframes chaseRunAcross {
+/* Deer hooves dust */
+.chase-dust--4 { left: 48%; bottom: 12%; width: 82px; height: 50px; animation-delay: 0.4s; animation-duration: 3.0s; }
+.chase-dust--5 { left: 56%; bottom: 9%;  width: 72px; height: 44px; animation-delay: 1.5s; animation-duration: 3.4s; }
+.chase-dust--6 { left: 64%; bottom: 7%;  width: 66px; height: 40px; animation-delay: 2.3s; animation-duration: 2.7s; }
+
+@keyframes dustKickUp {
   0% {
-    transform: translateX(-105%);
+    opacity: 0;
+    transform: translate(0, 4px) scale(0.55);
+  }
+  25% {
+    opacity: 0.82;
   }
   100% {
-    transform: translateX(108vw);
+    opacity: 0;
+    transform: translate(-54px, -28px) scale(1.65);
   }
 }
 
-@keyframes tigerGallop {
+@keyframes chaseLiveSubtle {
   0%, 100% {
-    transform: translateY(0) rotate(0deg) scaleX(1) scaleY(1);
+    transform: translateX(0) translateY(0) scale(1);
   }
-  30% {
-    transform: translateY(-9px) rotate(1.8deg) scaleX(1.03) scaleY(0.98);
-  }
-  60% {
-    transform: translateY(2px) rotate(-1.2deg) scaleX(0.98) scaleY(1.02);
-  }
-  80% {
-    transform: translateY(-4px) rotate(0.9deg) scaleX(1.01) scaleY(0.99);
+  50% {
+    transform: translateX(6px) translateY(-3px) scale(1.012);
   }
 }
 
-@keyframes deerBound {
-  0%, 100% {
-    transform: translateY(0) rotate(0deg);
+@media (max-width: 768px) {
+  .wildlife-chase-live {
+    padding-left: 0;
   }
-  35% {
-    transform: translateY(-11px) rotate(1.4deg);
-  }
-  70% {
-    transform: translateY(1px) rotate(-0.8deg);
-  }
-}
-
-@media (max-width: 640px) {
-  .chase-runner {
-    animation-duration: 9s;
+  .chase-live-wrap {
+    width: 100%;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .chase-runner,
-  .chase-tiger,
-  .chase-deer {
+  .chase-live-img,
+  .chase-dust {
     animation: none !important;
-    transform: none !important;
+  }
+  .chase-dust {
+    display: none;
   }
 }
 
