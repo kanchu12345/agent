@@ -4292,3 +4292,86 @@ body {
   background-color: transparent !important;
   box-shadow: none !important;
 }
+
+/* ==========================================================================
+   Homepage Contact Us Diver — Gentle Underwater Float & Rising Water Bubbles
+   ========================================================================== */
+.contact-left-art--diver {
+  position: relative;
+  overflow: visible !important;
+}
+
+.contact-left-art--diver .contact-diver-img {
+  object-fit: contain !important;
+  filter: drop-shadow(0 20px 30px rgba(15, 44, 35, 0.22));
+  animation: diverFloat 5.6s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes diverFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(1.1deg);
+  }
+}
+
+.diver-bubbles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.diver-bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.92) 0%, rgba(165, 232, 245, 0.45) 55%, rgba(80, 190, 215, 0.12) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow: inset 0 0 4px rgba(255, 255, 255, 0.8), 0 2px 6px rgba(14, 116, 144, 0.18);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: diverBubbleRise 4.6s ease-in infinite;
+}
+
+/* Rising from the diver's regulator / mask area upward */
+.db-1 { left: 26%; top: 44%; width: 10px; height: 10px; animation-delay: 0s;   animation-duration: 3.8s; }
+.db-2 { left: 31%; top: 46%; width: 15px; height: 15px; animation-delay: 0.7s; animation-duration: 4.5s; }
+.db-3 { left: 22%; top: 48%; width: 8px;  height: 8px;  animation-delay: 1.4s; animation-duration: 3.6s; }
+.db-4 { left: 35%; top: 42%; width: 12px; height: 12px; animation-delay: 2.0s; animation-duration: 4.2s; }
+.db-5 { left: 28%; top: 40%; width: 18px; height: 18px; animation-delay: 2.6s; animation-duration: 5.0s; }
+.db-6 { left: 18%; top: 45%; width: 11px; height: 11px; animation-delay: 3.1s; animation-duration: 4.1s; }
+.db-7 { left: 33%; top: 47%; width: 7px;  height: 7px;  animation-delay: 1.0s; animation-duration: 3.4s; }
+.db-8 { left: 24%; top: 41%; width: 14px; height: 14px; animation-delay: 3.7s; animation-duration: 4.7s; }
+.db-9 { left: 30%; top: 38%; width: 9px;  height: 9px;  animation-delay: 0.3s; animation-duration: 3.9s; }
+
+@keyframes diverBubbleRise {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.45);
+  }
+  18% {
+    opacity: 0.92;
+  }
+  55% {
+    transform: translate(-10px, -85px) scale(0.9);
+  }
+  85% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(12px, -175px) scale(1.18);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-left-art--diver .contact-diver-img,
+  .diver-bubble {
+    animation: none !important;
+  }
+  .diver-bubbles {
+    display: none;
+  }
+}
