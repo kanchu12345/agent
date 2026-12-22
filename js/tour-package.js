@@ -1,6 +1,6 @@
 /* ==========================================================================
-   CEYLON VOYAGE SRI LANKA — Minimal Visual Tour Package Page Logic (v3)
-   Handles both string and {src, alt} gallery formats + live tier pricing
+   CEYLON VOYAGE SRI LANKA — Minimal Visual Tour Package Page Logic (v4)
+   Interactive OpenStreetMap / Leaflet Route Map for all 46 tour packages
    ========================================================================== */
 
 (() => {
@@ -52,7 +52,7 @@
   setTxt('pkg-glance-season', pkg.bestSeason);
   setTxt('pkg-glance-pace', pkg.pace);
 
-  // Visual Photo Strip (supports BOTH string paths AND { src, alt } objects!)
+  // Visual Photo Strip (handles string paths & { src, alt } objects)
   const galleryEl = document.getElementById('pkg-gallery');
   if (galleryEl) {
     const rawPhotos = (pkg.gallery && pkg.gallery.length ? pkg.gallery : [pkg.heroImage]).slice(0, 4);
@@ -67,7 +67,7 @@
     }).join('');
   }
 
-  // Compact Visual Journey Plan Cards (concise + scannable stops)
+  // Compact Visual Journey Plan Cards
   const timelineEl = document.getElementById('pkg-timeline');
   if (timelineEl) {
     timelineEl.innerHTML = (pkg.itinerary || []).map((step) => {
@@ -90,30 +90,168 @@
     }).join('');
   }
 
-  // Route Stop Pills
-  const stopsEl = document.getElementById('pkg-stops');
-  if (stopsEl) {
-    stopsEl.innerHTML = (pkg.routeStops || []).map((s) => `
-      <a class="pkg-stop-link" href="destinations.html">
-        <span class="pkg-stop-dot">&#9679;</span>
-        <span>${cleanAmp(typeof s === 'string' ? s : s.name)}</span>
-      </a>
-    `).join('');
-  }
-
   // Key Highlights
   const highlightsEl = document.getElementById('pkg-highlights');
   if (highlightsEl) {
     highlightsEl.innerHTML = (pkg.highlights || []).map((h) => `<li>${cleanAmp(h)}</li>`).join('');
   }
 
-  // Side-by-side Included / Not Included
-  const incYes = document.getElementById('pkg-inc-yes');
-  const incNo = document.getElementById('pkg-inc-no');
-  if (incYes) incYes.innerHTML = (pkg.included || []).map((i) => `<li>${cleanAmp(i)}</li>`).join('');
-  if (incNo) incNo.innerHTML = (pkg.notIncluded || []).map((i) => `<li>${cleanAmp(i)}</li>`).join('');
+  // Sri Lanka Destination GPS Coordinates
+  const COORDS = {
+    'colombo': [6.9271, 79.8612],
+    'negombo': [7.2008, 79.8737],
+    'katunayake': [7.1808, 79.8841],
+    'sigiriya': [7.9570, 80.7603],
+    'habarana': [8.0362, 80.7460],
+    'dambulla': [7.8742, 80.6511],
+    'anuradhapura': [8.3114, 80.4037],
+    'polonnaruwa': [7.9403, 81.0188],
+    'minneriya': [8.0329, 80.8315],
+    'kandy': [7.2906, 80.6337],
+    'peradeniya': [7.2696, 80.5938],
+    'ramboda': [7.0558, 80.7031],
+    'nuwara-eliya': [6.9497, 80.7891],
+    'nuwara eliya': [6.9497, 80.7891],
+    'seetha-eliya': [6.9333, 80.8108],
+    'ella': [6.8667, 81.0466],
+    'haputale': [6.7681, 80.9510],
+    'pinnawala': [7.3005, 80.3863],
+    'galle': [6.0329, 80.2168],
+    'bentota': [6.4213, 79.9958],
+    'beruwala': [6.4737, 79.9844],
+    'hikkaduwa': [6.1395, 80.1063],
+    'unawatuna': [6.0174, 80.2493],
+    'weligama': [5.9750, 80.4297],
+    'mirissa': [5.9483, 80.4716],
+    'matara': [5.9549, 80.5550],
+    'tangalle': [6.0243, 80.7911],
+    'hambantota': [6.1429, 81.1212],
+    'yala': [6.3725, 81.5185],
+    'udawalawe': [6.4744, 80.8987],
+    'bundala': [6.1973, 81.2099],
+    'kataragama': [6.4135, 81.3324],
+    'wilpattu': [8.4596, 80.0329],
+    'trincomalee': [8.5874, 81.2152],
+    'nilaveli': [8.6952, 81.1904],
+    'pasikudah': [7.9301, 81.5613],
+    'kalkudah': [7.9167, 81.5667],
+    'batticaloa': [7.7310, 81.6747],
+    'arugam-bay': [6.8404, 81.8368],
+    'arugam bay': [6.8404, 81.8368],
+    'jaffna': [9.6615, 80.0255],
+    'mannar': [8.9810, 79.9044],
+    'kalpitiya': [8.2368, 79.7660],
+    'puttalam': [8.0362, 79.8283],
+    'chilaw': [7.5758, 79.7953],
+    'munneswaram': [7.5789, 79.8165],
+    'kitulgala': [6.9906, 80.4178],
+    'horton-plains': [6.8096, 80.8020],
+    'horton plains': [6.8096, 80.8020],
+    'knuckles-range': [7.4600, 80.7800],
+    'knuckles': [7.4600, 80.7800],
+    'adams-peak': [6.8096, 80.4994],
+    'sinharaja': [6.4050, 80.4550],
+    'ratnapura': [6.7056, 80.3847]
+  };
 
-  // Comfort Tier Selector + Live Indicative Estimate from tours-data.js
+  function getCoord(stop) {
+    const name = (typeof stop === 'string' ? stop : (stop.name || '')).toLowerCase().trim();
+    const id = (typeof stop === 'object' && stop.destId ? stop.destId : '').toLowerCase().trim();
+    if (id && COORDS[id]) return COORDS[id];
+    if (COORDS[name]) return COORDS[name];
+    const key = Object.keys(COORDS).find((k) => name.includes(k));
+    return key ? COORDS[key] : null;
+  }
+
+  // Interactive Route Stop Pills (click flies to pin on map)
+  const stopsEl = document.getElementById('pkg-stops');
+  const routeStops = pkg.routeStops || [];
+  if (stopsEl) {
+    stopsEl.innerHTML = routeStops.map((s, idx) => `
+      <button type="button" class="pkg-stop-link" data-stop-idx="${idx}" style="cursor:pointer;">
+        <span class="pkg-stop-dot">${idx + 1}</span>
+        <span>${cleanAmp(typeof s === 'string' ? s : s.name)}</span>
+      </button>
+    `).join('');
+  }
+
+  // Initialize Leaflet Street Map (OpenStreetMap)
+  function initRouteMap() {
+    const mapEl = document.getElementById('pkg-route-map');
+    if (!mapEl || typeof L === 'undefined') return;
+
+    const points = [];
+    const markers = [];
+
+    const map = L.map(mapEl, {
+      scrollWheelZoom: false,
+      zoomControl: true
+    }).setView([7.8731, 80.7718], 7);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    routeStops.forEach((s, idx) => {
+      const coord = getCoord(s);
+      if (!coord) return;
+      const name = cleanAmp(typeof s === 'string' ? s : s.name);
+      points.push(coord);
+
+      const icon = L.divIcon({
+        className: 'pkg-map-pin-wrap',
+        html: `<div class="pkg-map-pin">${idx + 1}</div>`,
+        iconSize: [30, 30],
+        iconAnchor: [15, 15],
+        popupAnchor: [0, -16]
+      });
+
+      const marker = L.marker(coord, { icon })
+        .addTo(map)
+        .bindPopup(`<strong>${idx + 1}. ${name}</strong><br><a href="destinations.html">Explore destination &rarr;</a>`);
+
+      markers[idx] = marker;
+    });
+
+    if (points.length >= 2) {
+      L.polyline(points, {
+        color: '#C89B3C',
+        weight: 4,
+        opacity: 0.9,
+        dashArray: '8, 7'
+      }).addTo(map);
+      map.fitBounds(points, { padding: [44, 44], maxZoom: 12 });
+    } else if (points.length === 1) {
+      map.setView(points[0], 12);
+      if (markers[0]) markers[0].openPopup();
+    }
+
+    if (stopsEl) {
+      stopsEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-stop-idx]');
+        if (!btn) return;
+        const idx = Number(btn.getAttribute('data-stop-idx'));
+        const marker = markers[idx];
+        if (marker) {
+          mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          window.setTimeout(() => {
+            map.flyTo(marker.getLatLng(), 11, { duration: 0.7 });
+            marker.openPopup();
+          }, 220);
+        }
+      });
+    }
+  }
+
+  // Wait for deferred Leaflet script if needed
+  if (typeof L !== 'undefined') {
+    initRouteMap();
+  } else {
+    window.addEventListener('load', initRouteMap);
+  }
+
+  // Comfort Tier Selector + Live Indicative Estimate
   const tierKeyMap = {
     'Chauffeur-Only': 'chauffeur-only',
     '3-Star Comfort': '3-star',
@@ -148,7 +286,7 @@
     });
   }
 
-  // Related Tours (3-column visual grid)
+  // Related Tours
   const relatedEl = document.getElementById('pkg-related-grid');
   if (relatedEl) {
     let related = tours.filter((t) => t.slug !== pkg.slug && t.category === pkg.category);

@@ -13,7 +13,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=78">
   <link rel="stylesheet" href="css/destinations.css?v=8">
-  <link rel="stylesheet" href="css/tours.css?v=7">
+  <link rel="stylesheet" href="css/tours.css?v=8">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <script type="application/ld+json" id="pkg-jsonld">
   {
     "@context": "https://schema.org",
@@ -463,19 +464,13 @@
               <ul class="pkg-highlights" id="pkg-highlights"></ul>
             </div>
 
-            <!-- Clean Side-by-Side Included / Not Included -->
-            <div class="pkg-section">
-              <span class="pkg-section__eyebrow">Clarity First</span>
-              <h2 class="pkg-section__title">Included and Optional</h2>
-              <div class="pkg-inc-grid">
-                <div class="pkg-inc-card">
-                  <h3 class="pkg-inc-card__title">Included</h3>
-                  <ul class="pkg-inc-list pkg-inc-list--yes" id="pkg-inc-yes"></ul>
-                </div>
-                <div class="pkg-inc-card">
-                  <h3 class="pkg-inc-card__title">Not Included</h3>
-                  <ul class="pkg-inc-list pkg-inc-list--no" id="pkg-inc-no"></ul>
-                </div>
+            <!-- Interactive Route Street Map -->
+            <div class="pkg-section" id="pkg-map-section">
+              <span class="pkg-section__eyebrow">Route Map</span>
+              <h2 class="pkg-section__title">Destinations on the Map</h2>
+              <div class="pkg-map-card">
+                <div class="pkg-route-map" id="pkg-route-map" aria-label="Interactive street map showing tour route stops"></div>
+                <p class="pkg-map-note">Tap any numbered pin or route stop above to preview the destination location.</p>
               </div>
             </div>
           </div>
@@ -734,7 +729,8 @@
 
   <script src="js/site-config.js?v=1" defer></script>
   <script src="js/main.js?v=30" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="js/tours-data.js?v=1" defer></script>
-  <script src="js/tour-package.js?v=3" defer></script>
+  <script src="js/tour-package.js?v=4" defer></script>
 </body>
 </html>

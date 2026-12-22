@@ -3839,3 +3839,46 @@
   text-align: center;
   line-height: 1.55;
 }
+
+/* ==========================================================================
+   v8 Interactive Leaflet Route Street Map Card
+   ========================================================================== */
+.pkg-map-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(200, 155, 60, 0.34);
+  border-radius: 1.25rem;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(15, 44, 35, 0.08);
+}
+
+.pkg-route-map {
+  width: 100%;
+  height: clamp(320px, 46vw, 460px);
+  background: #e9efe9;
+  z-index: 1;
+}
+
+.pkg-map-note {
+  margin: 0;
+  padding: 0.78rem 1.25rem;
+  font-size: 0.79rem;
+  color: #52606D;
+  background: #FAF8F5;
+  border-top: 1px solid rgba(15, 44, 35, 0.08);
+}
+
+.pkg-map-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #0F2C23;
+  color: #f3d792;
+  border: 2.5px solid #C89B3C;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(15, 44, 35, 0.38);
+}
