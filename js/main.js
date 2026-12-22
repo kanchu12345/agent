@@ -548,9 +548,9 @@
       image: 'assets/images/dest-kandy.webp',
       summary: 'A thoughtfully paced 5-day private spiritual journey connecting Sri Lanka’s most revered Ramayana shrines with comfortable chauffeur-driven transport.',
       highlights: [
-        'Munneswaram & Manavari ancient Shiva temples',
-        'Sri Bhakta Hanuman Temple in Ramboda & Seetha Amman Temple in Nuwara Eliya',
-        'Hakgala Botanical Gardens (Ashok Vatika) & Kandy Sacred Tooth Temple'
+        'Munneswaram and Manavari ancient Shiva temples',
+        'Sri Bhakta Hanuman Temple in Ramboda and Seetha Amman Temple in Nuwara Eliya',
+        'Hakgala Botanical Gardens (Ashok Vatika) and Kandy Sacred Tooth Temple'
       ]
     },
     'rama-7': {
@@ -561,8 +561,8 @@
       summary: 'Follow the sacred Ramayana trail from the eastern coast of Trincomalee through the misty central highlands of Nuwara Eliya and Ravana Cave in Ella.',
       highlights: [
         'Thirukoneswaram Kovil overlooking Trincomalee Bay',
-        'Seetha Amman Temple, Gayathri Peedam & Divurumpola in the hill country',
-        'Ravana Falls, Ravana Cave & Kelaniya Raja Maha Viharaya'
+        'Seetha Amman Temple, Gayathri Peedam and Divurumpola in the hill country',
+        'Ravana Falls, Ravana Cave and Kelaniya Raja Maha Viharaya'
       ]
     },
     'rama-8': {
@@ -572,9 +572,9 @@
       image: 'assets/images/hero-sigiriya.webp',
       summary: 'An immersive 8-day pilgrimage uniting major Ramayana temples, UNESCO heritage wonders, and tranquil hill-country landscapes with a dedicated private guide.',
       highlights: [
-        'Munneswaram, Thirukoneswaram & Sigiriya heritage exploration',
-        'Ramboda Hanuman Temple, Seetha Amman Temple & Kataragama sacred shrine',
-        'Flexible private vehicle & comfortable hotel assistance throughout'
+        'Munneswaram, Thirukoneswaram and Sigiriya heritage exploration',
+        'Ramboda Hanuman Temple, Seetha Amman Temple and Kataragama sacred shrine',
+        'Flexible private vehicle and comfortable hotel assistance throughout'
       ]
     },
     'rama-11': {
@@ -597,8 +597,8 @@
       summary: 'Discover Sri Lanka’s royal cultural capital in a private air-conditioned vehicle with visits to sacred temples, botanical gardens, and scenic city viewpoints.',
       highlights: [
         'Temple of the Sacred Tooth Relic (Sri Dalada Maligawa)',
-        'Peradeniya Royal Botanical Gardens & Kandy Lake walk',
-        'Bahirawakanda viewpoint & traditional Kandyan cultural highlights'
+        'Peradeniya Royal Botanical Gardens and Kandy Lake walk',
+        'Bahirawakanda viewpoint and traditional Kandyan cultural highlights'
       ]
     },
     'day-nuwara': {
@@ -608,9 +608,9 @@
       image: 'assets/images/dest-nuwara-eliya.webp',
       summary: 'Journey into Sri Lanka’s cool misty hill country past emerald tea plantations, cascading waterfalls, and charming colonial gardens.',
       highlights: [
-        'Ramboda Waterfall scenic stop & highland tea factory visit',
+        'Ramboda Waterfall scenic stop and highland tea factory visit',
         'Taste freshly brewed single-origin Ceylon tea',
-        'Gregory Lake & Nuwara Eliya colonial town landmarks'
+        'Gregory Lake and Nuwara Eliya colonial town landmarks'
       ]
     },
     'day-pinnawala': {
@@ -621,8 +621,8 @@
       summary: 'A relaxed private day excursion from Kandy to observe Sri Lankan elephants by the riverside along with scenic countryside stops.',
       highlights: [
         'Private air-conditioned round-trip transfer from Kandy',
-        'Elephant riverside viewing & countryside photography',
-        'Optional herbal spice garden & cultural craft stop'
+        'Elephant riverside viewing and countryside photography',
+        'Optional herbal spice garden and cultural craft stop'
       ]
     },
     'day-sigiriya': {
@@ -633,7 +633,7 @@
       summary: 'Experience two iconic UNESCO World Heritage wonders in one seamless private day trip from Kandy.',
       highlights: [
         'Climb the ancient 5th-century Sigiriya Lion Rock Fortress',
-        'Explore the Royal Water Gardens & Lion’s Paw terrace',
+        'Explore the Royal Water Gardens and Lion’s Paw terrace',
         'Visit the golden Dambulla Royal Cave Temple en route'
       ]
     },
@@ -644,9 +644,9 @@
       image: 'assets/images/hero-ella.webp',
       summary: 'Take in Ella’s most iconic mountain panoramas, emerald tea slopes, and dramatic stone viaduct in comfort.',
       highlights: [
-        'Nine Arch Bridge photography & scenic tea-estate walk',
+        'Nine Arch Bridge photography and scenic tea-estate walk',
         'Gentle hike to Little Adam’s Peak panoramic ridge',
-        'Ravana Waterfall & Ella Gap viewpoint'
+        'Ravana Waterfall and Ella Gap viewpoint'
       ]
     },
     'day-galle': {
@@ -656,8 +656,8 @@
       image: 'assets/images/dest-galle.webp',
       summary: 'Stroll cobblestone streets, colonial ramparts, boutique cafes, and sunset ocean views along UNESCO-listed Galle Fort.',
       highlights: [
-        'Guided walk along historic Galle Dutch Fort ramparts & Lighthouse',
-        'Southern coast scenic stops & sunset viewpoints',
+        'Guided walk along historic Galle Dutch Fort ramparts and Lighthouse',
+        'Southern coast scenic stops and sunset viewpoints',
         'Private round-trip chauffeur service'
       ]
     },
@@ -668,7 +668,7 @@
       image: 'assets/images/service-transfers.webp',
       summary: 'Explore Sri Lanka’s vibrant coastal capital blending colonial architecture, sacred temples, modern skyline, and oceanfront promenade.',
       highlights: [
-        'Gangaramaya Temple, Independence Square & Pettah heritage',
+        'Gangaramaya Temple, Independence Square and Pettah heritage',
         'Galle Face Green sunset oceanfront walk',
         'Flexible private chauffeur vehicle throughout the day'
       ]
@@ -744,7 +744,7 @@
       image: 'assets/images/hero-sigiriya.webp',
       summary: 'Our most requested one-week private route uniting Sri Lanka’s ancient kingdoms, sacred temples, misty tea estates, wildlife safaris, and southern coast.',
       highlights: [
-        'Private airport pickup & comfortable air-conditioned vehicle throughout',
+        'Private airport pickup and comfortable air-conditioned vehicle throughout',
         'Climb Sigiriya Lion Rock Fortress and walk the ancient water gardens',
         'Visit the Temple of the Sacred Tooth Relic in Kandy',
         'Scenic drive across Nuwara Eliya tea plantations and waterfalls',
@@ -752,7 +752,7 @@
       ]
     },
     'round-wildlife': {
-      title: 'Yala Safari & Southern Coast Escape',
+      title: 'Yala Safari and Southern Coast Escape',
       duration: '6 Days / 5 Nights • Request a Quote',
       route: 'Ella • Yala National Park • Mirissa • Galle Fort',
       image: 'assets/images/service-wildlife.webp',
@@ -771,7 +771,7 @@
       image: 'assets/images/service-private-tours.webp',
       summary: 'Our comprehensive island-wide voyage crafted for travellers seeking heritage, misty highlands, wildlife safaris, and beaches in one seamless trip.',
       highlights: [
-        'Ancient Cultural Triangle wonders including Sigiriya & Kandy',
+        'Ancient Cultural Triangle wonders including Sigiriya and Kandy',
         'Emerald hill country across Nuwara Eliya and Ella',
         'Yala wildlife safari and southern Indian Ocean relaxation',
         'Fully customizable around your travel dates and hotel style'
@@ -785,24 +785,24 @@
       summary: 'A smart, high-value short break covering Sri Lanka’s must-see heritage landmarks with comfortable private transport.',
       highlights: [
         'Airport pickup directly to the Cultural Triangle',
-        'Sigiriya Rock Fortress & Dambulla Cave Temple visits',
+        'Sigiriya Rock Fortress and Dambulla Cave Temple visits',
         'Kandy Sacred Tooth Temple and serene lake walk'
       ]
     },
     'budget-5day': {
-      title: 'Highlands & Tea Country Value Tour',
+      title: 'Highlands and Tea Country Value Tour',
       duration: '5 Days / 4 Nights • Request a Quote',
       route: 'Kandy • Nuwara Eliya • Ella',
       image: 'assets/images/dest-nuwara-eliya.webp',
       summary: 'Cool mountain breezes, emerald Ceylon tea plantations, waterfalls, and Ella’s iconic viewpoints at great value.',
       highlights: [
-        'Visit Kandy heritage sites & scenic highland waterfalls',
+        'Visit Kandy heritage sites and scenic highland waterfalls',
         'Nuwara Eliya tea estate experience',
-        'Nine Arch Bridge & Little Adam’s Peak in Ella'
+        'Nine Arch Bridge and Little Adam’s Peak in Ella'
       ]
     },
     'budget-6day': {
-      title: 'Hill Country & Southern Beach Value',
+      title: 'Hill Country and Southern Beach Value',
       duration: '6 Days / 5 Nights • Request a Quote',
       route: 'Kandy • Ella • Mirissa • Galle',
       image: 'assets/images/dest-mirissa.webp',
@@ -838,7 +838,7 @@
       ]
     },
     'east-arugam': {
-      title: 'Arugam Bay Surf & Coastal Discovery',
+      title: 'Arugam Bay Surf and Coastal Discovery',
       duration: 'East Coast Tour • Request a Quote',
       route: 'Arugam Bay • Pottuvil Lagoon • Kumana',
       image: 'assets/images/hero-beach.webp',
@@ -900,7 +900,7 @@
     'wild-yala': {
       title: 'Yala Leopard Safari Adventure',
       duration: 'Wildlife Safari • Request a Quote',
-      route: 'Yala National Park • Block 1 & Coastal Wilderness',
+      route: 'Yala National Park • Block 1 and Coastal Wilderness',
       image: 'assets/images/service-wildlife.webp',
       summary: 'Track Sri Lankan leopards, sloth bears, elephants, and peacocks across Yala’s dramatic dry-zone bush and lagoons.',
       highlights: [
@@ -946,7 +946,7 @@
       ]
     },
     'blog-wildlife': {
-      title: 'Choosing Between Yala, Udawalawe & Minneriya Safaris',
+      title: 'Choosing Between Yala, Udawalawe and Minneriya Safaris',
       duration: 'Travel Story • Wildlife Tips',
       route: 'Yala • Udawalawe • Minneriya',
       image: 'assets/images/service-wildlife.webp',
@@ -962,10 +962,10 @@
       duration: 'Travel Story • Beach Seasons',
       route: 'Trincomalee • Pasikudah • Arugam Bay • Mirissa • Galle',
       image: 'assets/images/dest-trincomalee.webp',
-      summary: 'Thanks to two gentle monsoon systems, Sri Lanka always has a sunny coast waiting for you. From November to April, the South & West coasts (Mirissa, Galle) enjoy calm seas. From May to September, the East Coast (Trincomalee, Pasikudah, Arugam Bay) shines with crystal-clear turquoise water and golden sunshine.',
+      summary: 'Thanks to two gentle monsoon systems, Sri Lanka always has a sunny coast waiting for you. From November to April, the South and West coasts (Mirissa, Galle) enjoy calm seas. From May to September, the East Coast (Trincomalee, Pasikudah, Arugam Bay) shines with crystal-clear turquoise water and golden sunshine.',
       highlights: [
-        'Nov – Apr: Ideal for Mirissa, Galle & Southern Coast relaxation',
-        'May – Sep: Ideal for Trincomalee, Pasikudah & Arugam Bay surf',
+        'Nov – Apr: Ideal for Mirissa, Galle and Southern Coast relaxation',
+        'May – Sep: Ideal for Trincomalee, Pasikudah and Arugam Bay surf',
         'Private transfers make combining highlands and beaches effortless'
       ]
     },
@@ -996,7 +996,7 @@
     'news-anz-roadshow': {
       title: 'Strengthening Trade Partnerships in Australia and New Zealand',
       duration: 'Tourism News • Oct 1, 2026',
-      route: 'Australia & New Zealand • Source: srilanka.travel/tourism-news',
+      route: 'Australia and New Zealand • Source: srilanka.travel/tourism-news',
       image: 'assets/images/news/news-3.webp',
       summary: 'Sri Lankan tourism delegates engaged over 250 Australian and New Zealand travel agents across a landmark five-city B2B roadshow showcasing private tours, coastal holidays, and cultural routes.',
       highlights: [
