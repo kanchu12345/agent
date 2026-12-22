@@ -4037,7 +4037,7 @@ section[id] {
 }
 
 /* ==========================================================================
-   Left-Aligned Ramayana Rama vs Ravana Cutout Divider
+   Left-Aligned Ramayana Rama vs Ravana Cutout Divider (Bright + Live Wind/Dust)
    ========================================================================== */
 .panorama-divider--ramayana-battle {
   position: relative;
@@ -4049,7 +4049,7 @@ section[id] {
   margin: 1.5rem 0 0 0;
   padding: 0 0 0 clamp(0rem, 2.5vw, 2rem);
   background: transparent !important;
-  overflow: visible;
+  overflow: hidden;
 }
 
 .panorama-divider--ramayana-battle::before,
@@ -4058,20 +4058,146 @@ section[id] {
   content: none !important;
 }
 
-.panorama-divider--ramayana-battle img {
+.ramayana-live-wrap {
+  position: relative;
+  display: inline-block;
+  width: min(100%, 780px);
+  line-height: 0;
+}
+
+.panorama-divider--ramayana-battle .ramayana-live-img {
   display: block;
-  width: min(100%, 760px) !important;
+  width: 100% !important;
   height: auto !important;
   object-fit: contain !important;
   object-position: left bottom !important;
   margin: 0 !important;
+  position: relative;
+  z-index: 2;
+  filter: brightness(1.2) contrast(0.94) saturate(1.18);
+  transform-origin: bottom center;
+  animation: ramaWindSway 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Soft pulsing golden glow on Rama's arrow tip */
+.rama-arrow-glow {
+  position: absolute;
+  left: 44.5%;
+  top: 39%;
+  width: 68px;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 224, 102, 0.72) 0%, rgba(255, 193, 61, 0.28) 45%, rgba(255, 193, 61, 0) 75%);
+  filter: blur(4px);
+  z-index: 3;
+  pointer-events: none;
+  animation: arrowGlowPulse 2.6s ease-in-out infinite;
+}
+
+/* Swirling warm dust puffs behind both warriors' feet */
+.rama-dust {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  background: radial-gradient(circle, rgba(196, 168, 128, 0.44) 0%, rgba(196, 168, 128, 0.16) 50%, rgba(196, 168, 128, 0) 76%);
+  filter: blur(6px);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: ramaDustDrift 4.2s ease-out infinite;
+}
+
+.rama-dust--1 { left: 10%; bottom: 8%;  width: 96px;  height: 46px; animation-delay: 0s;   animation-duration: 3.9s; }
+.rama-dust--2 { left: 26%; bottom: 6%;  width: 110px; height: 50px; animation-delay: 1.2s; animation-duration: 4.5s; }
+.rama-dust--3 { left: 45%; bottom: 8%;  width: 118px; height: 54px; animation-delay: 0.6s; animation-duration: 4.1s; }
+.rama-dust--4 { left: 62%; bottom: 6%;  width: 104px; height: 48px; animation-delay: 2.0s; animation-duration: 4.6s; }
+.rama-dust--5 { left: 78%; bottom: 7%;  width: 90px;  height: 44px; animation-delay: 2.8s; animation-duration: 3.8s; }
+
+/* Subtle sweeping wind wisps */
+.rama-wind {
+  position: absolute;
+  height: 2px;
+  border-radius: 999px;
+  pointer-events: none;
+  z-index: 3;
+  background: linear-gradient(90deg, rgba(255, 245, 215, 0) 0%, rgba(255, 232, 175, 0.55) 50%, rgba(255, 245, 215, 0) 100%);
+  opacity: 0;
+  animation: windSweep 4.8s ease-in-out infinite;
+}
+
+.rama-wind--1 { left: 6%;  top: 66%; width: 120px; animation-delay: 0.3s; }
+.rama-wind--2 { left: 52%; top: 58%; width: 140px; animation-delay: 2.1s; }
+
+@keyframes ramaWindSway {
+  0%, 100% {
+    transform: skewX(0deg) translateX(0) translateY(0);
+  }
+  35% {
+    transform: skewX(-0.7deg) translateX(2px) translateY(-1px);
+  }
+  70% {
+    transform: skewX(0.55deg) translateX(-1px) translateY(0);
+  }
+}
+
+@keyframes arrowGlowPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.22);
+  }
+}
+
+@keyframes ramaDustDrift {
+  0% {
+    opacity: 0;
+    transform: translate(0, 6px) scale(0.6);
+  }
+  28% {
+    opacity: 0.78;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-52px, -30px) scale(1.75);
+  }
+}
+
+@keyframes windSweep {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  30% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(90px);
+  }
 }
 
 @media (max-width: 768px) {
   .panorama-divider--ramayana-battle {
     padding-left: 0;
   }
-  .panorama-divider--ramayana-battle img {
-    width: 100% !important;
+  .ramayana-live-wrap {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ramayana-live-img,
+  .rama-arrow-glow,
+  .rama-dust,
+  .rama-wind {
+    animation: none !important;
+  }
+  .rama-dust,
+  .rama-wind {
+    display: none;
   }
 }
