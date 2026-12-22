@@ -1333,3 +1333,29 @@ document.addEventListener('click', (e) => {
     }
   });
 })();
+
+/* Smart active header tab highlighter for tours.html & tour-package.html */
+window.addEventListener('DOMContentLoaded', () => {
+  const path = window.location.pathname.toLowerCase();
+  if (!path.includes('tours.html') && !path.includes('tour-package.html')) return;
+
+  const params = new URLSearchParams(window.location.search);
+  const cat = (params.get('category') || '').toLowerCase();
+  const type = (params.get('type') || '').toLowerCase();
+  const slug = (params.get('slug') || '').toLowerCase();
+
+  let target = 'round';
+  if (cat.includes('ramayana') || slug.includes('ramayana')) {
+    target = 'ramayana';
+  } else if (type === 'day' || cat.includes('day') || slug.includes('day-tour') || slug.startsWith('kandy-to-') || slug === 'kandy-city-tour') {
+    target = 'day';
+  }
+
+  document.querySelectorAll('.nav-desktop .nav-link').forEach((el) => {
+    el.classList.remove('is-active');
+    const txt = el.textContent.trim().toLowerCase();
+    if (target === 'ramayana' && txt.includes('ramayana')) el.classList.add('is-active');
+    else if (target === 'day' && txt.includes('day tours')) el.classList.add('is-active');
+    else if (target === 'round' && txt.includes('round tours')) el.classList.add('is-active');
+  });
+});
