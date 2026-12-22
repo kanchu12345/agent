@@ -52,6 +52,18 @@
   setTxt('pkg-glance-season', pkg.bestSeason);
   setTxt('pkg-glance-pace', pkg.pace);
 
+  // Populate dynamic Polaroid preview cards in the hero
+  const rawPol = (pkg.gallery && pkg.gallery.length ? pkg.gallery : [pkg.heroImage]);
+  const getSrc = (it) => (typeof it === 'string' ? it : (it && it.src) || pkg.heroImage);
+  const pImg1 = document.getElementById('pkg-pol-img-1');
+  const pImg2 = document.getElementById('pkg-pol-img-2');
+  const pLbl1 = document.getElementById('pkg-pol-lbl-1');
+  const pLbl2 = document.getElementById('pkg-pol-lbl-2');
+  if (pImg1) pImg1.src = getSrc(rawPol[0]);
+  if (pImg2) pImg2.src = getSrc(rawPol[1] || rawPol[0]);
+  if (pLbl1) pLbl1.textContent = (pkg.routeStops && pkg.routeStops[0]) ? cleanAmp(typeof pkg.routeStops[0] === 'string' ? pkg.routeStops[0] : pkg.routeStops[0].name) : 'Start';
+  if (pLbl2) pLbl2.textContent = (pkg.routeStops && pkg.routeStops[1]) ? cleanAmp(typeof pkg.routeStops[1] === 'string' ? pkg.routeStops[1] : pkg.routeStops[1].name) : ((pkg.routeStops && pkg.routeStops[0]) ? cleanAmp(typeof pkg.routeStops[0] === 'string' ? pkg.routeStops[0] : pkg.routeStops[0].name) : 'Highlights');
+
   // Visual Photo Strip (handles string paths & { src, alt } objects)
   const galleryEl = document.getElementById('pkg-gallery');
   if (galleryEl) {

@@ -26,6 +26,7 @@
     }
   }
   </script>
+  <link rel="stylesheet" href="css/sl-hero.css?v=1">
 </head>
 <body class="tours-page tours-page--detail" data-tours-view="detail">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -371,25 +372,46 @@
   </div>
 
   <main id="main-content">
-    <section class="tour-hero" aria-labelledby="pkg-title">
+    <section class="sl-hero" aria-labelledby="pkg-title">
       <img class="tour-hero__bg" id="pkg-hero-img" src="assets/images/hero-sigiriya.webp" alt="Sri Lanka Tour Package" width="1600" height="900" fetchpriority="high">
-      <div class="tour-hero__overlay" aria-hidden="true"></div>
-      <div class="tour-hero__inner">
-        <nav class="tour-breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="tours.html">Tours</a>
-          <span aria-hidden="true">/</span>
-          <a id="pkg-breadcrumb-cat" href="tours.html">Category</a>
-          <span aria-hidden="true">/</span>
-          <span id="pkg-breadcrumb-title" aria-current="page">Tour Package</span>
-        </nav>
-        <div class="tour-hero__badges">
-          <span class="tour-hero__badge" id="pkg-badge-cat">Private Tour</span>
-          <span class="tour-hero__badge tour-hero__badge--light" id="pkg-badge-duration">Duration</span>
+      <div class="sl-hero__scrim" aria-hidden="true"></div>
+      <div class="sl-hero__grid">
+        <div>
+          <nav class="tour-breadcrumb" aria-label="Breadcrumb" style="margin-bottom:0.85rem;">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="tours.html">Tours</a>
+            <span aria-hidden="true">/</span>
+            <a id="pkg-breadcrumb-cat" href="tours.html">Category</a>
+            <span aria-hidden="true">/</span>
+            <span id="pkg-breadcrumb-title" aria-current="page">Tour Package</span>
+          </nav>
+          <span class="sl-hero__eyebrow"><span id="pkg-badge-cat">Private Tour</span> &middot; <span id="pkg-badge-duration">Duration</span></span>
+          <h1 class="sl-hero__display" id="pkg-title" style="font-size:clamp(2.1rem,4.5vw,3.75rem);">Private Sri Lanka Journey</h1>
+          <div class="tour-hero__route" id="pkg-route-strip" aria-label="Route stops" style="margin-top:1.35rem;text-shadow:0 2px 10px rgba(0,0,0,0.45);"></div>
         </div>
-        <h1 class="tour-hero__title" id="pkg-title">Private Sri Lanka Journey</h1>
-        <div class="tour-hero__route" id="pkg-route-strip" aria-label="Route stops"></div>
+        <div class="sl-hero__polaroids" id="pkg-hero-polaroids" aria-hidden="false">
+          <div class="sl-polaroid sl-polaroid--1">
+            <div class="sl-polaroid__img-wrap">
+              <img id="pkg-pol-img-1" src="assets/images/hero-sigiriya.webp" alt="Tour highlight 1" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">STOP 01</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">01</span>
+              <span id="pkg-pol-lbl-1">Sri Lanka</span>
+            </div>
+          </div>
+          <div class="sl-polaroid sl-polaroid--2">
+            <div class="sl-polaroid__img-wrap">
+              <img id="pkg-pol-img-2" src="assets/images/hero-ella.webp" alt="Tour highlight 2" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">HIGHLIGHT</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">02</span>
+              <span id="pkg-pol-lbl-2">Island Journey</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -687,7 +709,7 @@
   <script src="js/main.js?v=30" defer></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="js/tours-data.js?v=1" defer></script>
-  <script src="js/tour-package.js?v=10" defer></script>
+  <script src="js/tour-package.js?v=11" defer></script>
   <script src="js/translator.js?v=1" defer></script>
 </body>
 </html>
