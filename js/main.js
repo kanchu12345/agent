@@ -1272,3 +1272,14 @@
     }, intervalMs);
   });
 })();
+
+/* Make entire homepage tour package card clickable to its dedicated page */
+document.addEventListener('click', (e) => {
+  const card = e.target.closest('.stagger-card');
+  if (!card) return;
+  if (e.target.closest('a, button')) return;
+  const link = card.querySelector('a.stagger-card__link[href]');
+  if (link) {
+    window.location.href = link.getAttribute('href');
+  }
+});
