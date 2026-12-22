@@ -4005,3 +4005,59 @@
   background: #C89B3C !important;
   color: #0F2C23 !important;
 }
+
+/* ==========================================================================
+   v11 Floating Package-Matched Cutout Sidebar (Replaces Dark Quote Box)
+   ========================================================================== */
+.pkg-sidebar--visual {
+  position: sticky;
+  top: 96px;
+}
+
+.pkg-cutout-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.35rem;
+  padding: 0.5rem 0 1rem;
+  background: transparent;
+}
+
+.pkg-cutout-img {
+  display: block;
+  width: min(100%, 340px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 34px rgba(15, 44, 35, 0.2));
+  animation: pkgCutoutFloat 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes pkgCutoutFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.pkg-cutout-cta {
+  width: min(100%, 280px);
+  padding: 0.92rem 1.4rem !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, #D4AA4C 0%, #C09132 100%) !important;
+  color: #0F2C23 !important;
+  font-size: 0.84rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  box-shadow: 0 12px 26px rgba(200, 155, 60, 0.34) !important;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pkg-cutout-img {
+    animation: none !important;
+  }
+}

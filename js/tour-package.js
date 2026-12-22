@@ -388,59 +388,43 @@
     window.addEventListener('load', initRouteMap);
   }
 
-  // Comfort Tier Selector + Live Indicative Estimate + Auto-Preselected Inquiry Links
-  const tierKeyMap = {
-    'Chauffeur-Only': 'chauffeur-only',
-    '3-Star Comfort': '3-star',
-    '4-Star Boutique': '4-star',
-    '5-Star Luxury': '5-star'
-  };
-  let selectedTierName = '4-Star Boutique';
-  const tierWrap = document.getElementById('pkg-tiers');
-  const priceBox = document.getElementById('pkg-tier-price');
-  const quoteBtn = document.getElementById('pkg-quote-btn');
-  const waBtn = document.getElementById('pkg-wa-btn');
-  const mobileBtn = document.getElementById('pkg-mobile-btn');
+  // Package-Matched Floating Cutout Image in Sidebar + Direct Auto-Fill Quote Link
+  const cutoutImg = document.getElementById('pkg-cutout-img');
+  if (cutoutImg) {
+    const key = `${pkg.category} ${pkg.slug}`.toLowerCase();
+    let src = 'assets/images/sidebar-diver.png?v=1';
+    let alt = 'Sri Lanka coastal and adventure experience';
 
-  function updateInquiryLinks() {
-    const firstStop = (pkg.routeStops && pkg.routeStops.length)
-      ? cleanAmp(typeof pkg.routeStops[0] === 'string' ? pkg.routeStops[0] : pkg.routeStops[0].name)
-      : '';
-    const tourLabel = `${cleanAmp(pkg.title)} (${selectedTierName})`;
-    const q = new URLSearchParams({ tour: tourLabel });
-    if (firstStop) q.set('dest', firstStop);
-    const url = `index.html?${q.toString()}#book-now`;
-    if (quoteBtn) quoteBtn.href = url;
-    if (waBtn) waBtn.href = url;
-    if (mobileBtn) mobileBtn.href = url;
-  }
-
-  function updatePrice(tierName) {
-    selectedTierName = tierName || '4-Star Boutique';
-    updateInquiryLinks();
-    if (!priceBox) return;
-    const key = tierKeyMap[selectedTierName] || '4-star';
-    const usd = pkg.indicativeUsd && pkg.indicativeUsd[key];
-    if (usd) {
-      priceBox.innerHTML = `<span class="pkg-price-label">From approx.</span> <strong class="pkg-price-num">$${usd}</strong> <span class="pkg-price-unit">/ person</span>`;
-      priceBox.hidden = false;
+    if (key.includes('ramayana') || key.includes('cultural')) {
+      src = 'assets/images/ramayana-rama-ravana.png?v=1';
+      alt = 'Lord Rama and King Ravana Ramayana heritage illustration';
+    } else if (key.includes('wildlife') || key.includes('safari') || key.includes('yala') || key.includes('minneriya') || key.includes('pinnawala')) {
+      src = 'assets/images/wildlife-chase-live.png?v=1';
+      alt = 'Sri Lanka wildlife safari illustration';
+    } else if (key.includes('east') || key.includes('beach') || key.includes('surf') || key.includes('galle') || key.includes('south')) {
+      src = 'assets/images/sidebar-diver.png?v=1';
+      alt = 'Scuba diving and coastal adventure in Sri Lanka';
+    } else if (key.includes('honeymoon')) {
+      src = 'assets/images/booking-turtles.webp?v=4';
+      alt = 'Serene Sri Lanka sea turtle ocean escape';
     } else {
-      priceBox.hidden = true;
+      src = 'assets/images/booking-parrot.webp?v=3';
+      alt = 'Vibrant tropical bird of Sri Lanka';
     }
+    cutoutImg.src = src;
+    cutoutImg.alt = alt;
   }
 
-  updatePrice('4-Star Boutique');
-
-  if (tierWrap) {
-    tierWrap.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-tier]');
-      if (!btn) return;
-      tierWrap.querySelectorAll('.pkg-tier-btn').forEach((b) => {
-        b.classList.toggle('is-active', b === btn);
-      });
-      updatePrice(btn.getAttribute('data-tier'));
-    });
-  }
+  const quoteBtn = document.getElementById('pkg-quote-btn');
+  const mobileBtn = document.getElementById('pkg-mobile-btn');
+  const firstStop = (pkg.routeStops && pkg.routeStops.length)
+    ? cleanAmp(typeof pkg.routeStops[0] === 'string' ? pkg.routeStops[0] : pkg.routeStops[0].name)
+    : '';
+  const q = new URLSearchParams({ tour: cleanAmp(pkg.title) });
+  if (firstStop) q.set('dest', firstStop);
+  const inquiryUrl = `index.html?${q.toString()}#book-now`;
+  if (quoteBtn) quoteBtn.href = inquiryUrl;
+  if (mobileBtn) mobileBtn.href = inquiryUrl;
 
   // Related Tours
   const relatedEl = document.getElementById('pkg-related-grid');
