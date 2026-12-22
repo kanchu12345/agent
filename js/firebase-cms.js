@@ -48,8 +48,16 @@ isAnalyticsSupported()
   .then((supported) => { if (supported) getAnalytics(app); })
   .catch(() => {});
 
-const CMS_DOC_REF = doc(db, 'site_content', 'homepage');
-const LOCAL_STORAGE_KEY = 'ceylon_voyage_cms_v1';
+const CMS_PAGE_KEY = (() => {
+  const path = (window.location.pathname || '').toLowerCase();
+  if (path.includes('destinations')) return 'destinations';
+  if (path.includes('things-to-do')) return 'things_to_do';
+  if (path.includes('blog')) return 'blog';
+  return 'homepage';
+})();
+
+const CMS_DOC_REF = doc(db, 'site_content', CMS_PAGE_KEY);
+const LOCAL_STORAGE_KEY = `ceylon_voyage_cms_${CMS_PAGE_KEY}_v1`;
 
 /* --------------------------------------------------------------------------
    2. Auto-Index Every Text & Image Element Deterministically
@@ -63,6 +71,16 @@ const TEXT_SELECTOR = [
   'main .eyebrow',
   'main .hero-tagline',
   'main .hero-sub',
+  'main .dest-intro__eyebrow',
+  'main .dest-intro__title',
+  'main .dest-intro__lead',
+  'main .dest-card__title',
+  'main .dest-card__tagline',
+  'main .dest-card__desc',
+  'main .exp-group__title',
+  'main .exp-photo-card__title',
+  'main .exp-photo-card__tagline',
+  'main .exp-photo-card__desc',
   'main .tour-card__tag',
   'main .tour-card__meta',
   'main .about-cert-card__title',
