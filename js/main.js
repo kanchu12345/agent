@@ -1283,3 +1283,53 @@ document.addEventListener('click', (e) => {
     window.location.href = link.getAttribute('href');
   }
 });
+
+/* Auto-preselect main #book-now inquiry form from ?tour=...&dest=... URL params */
+(() => {
+  function applyBookingPrefill(tourVal, destVal, scrollToForm) {
+    const tourSelect = document.getElementById('booking-tour-type');
+    const destSelect = document.getElementById('booking-destination');
+    const setOrAdd = (sel, val) => {
+      if (!sel || !val) return;
+      const clean = String(val).trim();
+      const match = Array.from(sel.options).find(
+        (opt) => opt.value.toLowerCase() === clean.toLowerCase() || opt.textContent.trim().toLowerCase() === clean.toLowerCase()
+      );
+      if (match) {
+        sel.value = match.value;
+      } else {
+        const opt = document.createElement('option');
+        opt.value = clean;
+        opt.textContent = clean;
+        sel.appendChild(opt);
+        sel.value = clean;
+      }
+      sel.dispatchEvent(new Event('change', { bubbles: true }));
+    };
+    setOrAdd(tourSelect, tourVal);
+    setOrAdd(destSelect, destVal);
+    if (scrollToForm && (tourSelect || destSelect)) {
+      const target = document.getElementById('book-now');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  // On page load (coming from any tour page / destination / transfers / accommodations)
+  window.addEventListener('DOMContentLoaded', () => {
+    const params = new URLSearchParams(window.location.search);
+    const tour = params.get('tour');
+    const dest = params.get('dest');
+    if (tour || dest) {
+      applyBookingPrefill(tour, dest, window.location.hash === '#book-now');
+    }
+  });
+
+  // Same-page clicks with data-booking-tour or ?tour=
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[data-booking-tour], a[href*="?tour="]');
+    if (!a) return;
+    if (a.getAttribute('data-booking-tour') && document.getElementById('booking-tour-type')) {
+      applyBookingPrefill(a.getAttribute('data-booking-tour'), a.getAttribute('data-booking-dest') || '', false);
+    }
+  });
+})();

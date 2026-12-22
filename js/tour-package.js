@@ -290,19 +290,36 @@
     window.addEventListener('load', initRouteMap);
   }
 
-  // Comfort Tier Selector + Live Indicative Estimate
+  // Comfort Tier Selector + Live Indicative Estimate + Auto-Preselected Inquiry Links
   const tierKeyMap = {
     'Chauffeur-Only': 'chauffeur-only',
     '3-Star Comfort': '3-star',
     '4-Star Boutique': '4-star',
     '5-Star Luxury': '5-star'
   };
+  let selectedTierName = '4-Star Boutique';
   const tierWrap = document.getElementById('pkg-tiers');
   const priceBox = document.getElementById('pkg-tier-price');
+  const quoteBtn = document.getElementById('pkg-quote-btn');
+  const waBtn = document.getElementById('pkg-wa-btn');
+  const mobileBtn = document.getElementById('pkg-mobile-btn');
+
+  function updateInquiryLinks() {
+    const firstStop = routeStops.length ? cleanAmp(typeof routeStops[0] === 'string' ? routeStops[0] : routeStops[0].name) : '';
+    const tourLabel = `${cleanAmp(pkg.title)} (${selectedTierName})`;
+    const q = new URLSearchParams({ tour: tourLabel });
+    if (firstStop) q.set('dest', firstStop);
+    const url = `index.html?${q.toString()}#book-now`;
+    if (quoteBtn) quoteBtn.href = url;
+    if (waBtn) waBtn.href = url;
+    if (mobileBtn) mobileBtn.href = url;
+  }
 
   function updatePrice(tierName) {
+    selectedTierName = tierName || '4-Star Boutique';
+    updateInquiryLinks();
     if (!priceBox) return;
-    const key = tierKeyMap[tierName] || '4-star';
+    const key = tierKeyMap[selectedTierName] || '4-star';
     const usd = pkg.indicativeUsd && pkg.indicativeUsd[key];
     if (usd) {
       priceBox.innerHTML = `<span class="pkg-price-label">From approx.</span> <strong class="pkg-price-num">$${usd}</strong> <span class="pkg-price-unit">/ person</span>`;
