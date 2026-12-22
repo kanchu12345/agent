@@ -685,12 +685,64 @@
         'Door-to-door private hotel transfers'
       ]
     },
-    'round-cultural': {
-      title: 'Cultural Triangle & Hill Country',
+    'round-3day': {
+      title: 'Southern Coast and Heritage Escape',
+      duration: '3 Days / 2 Nights • Request a Quote',
+      route: 'Colombo • Negombo • Galle • Mirissa • Weligama',
+      image: 'assets/images/dest-galle.webp',
+      summary: 'A compact private coastal escape uniting Colombo’s oceanfront character, UNESCO-listed Galle Dutch Fort, and the golden surf bays of Weligama and Mirissa.',
+      highlights: [
+        'Private airport pickup from Colombo or Negombo',
+        'Guided sunset walk along the 17th-century Galle Fort ramparts',
+        'Relaxed beach stay in Mirissa or Weligama with optional whale watching',
+        'Flexible pacing for couples, solo travellers, or short stopovers'
+      ]
+    },
+    'round-14day': {
+      title: 'Grand Sri Lanka Expedition',
+      duration: '14 Days / 13 Nights • Request a Quote',
+      route: 'Colombo • Jaffna • Trincomalee • Sigiriya • Kandy • Ella • Yala • Galle',
+      image: 'assets/images/dest-kandy.webp',
+      summary: 'Our flagship two-week private circuit spanning the entire island — from northern Tamil heritage in Jaffna and eastern lagoons to misty tea ridges, wildlife parks, and southern bays.',
+      highlights: [
+        'Explore Jaffna’s vibrant northern culture and coastal islands',
+        'Trincomalee beaches, Cultural Triangle kingdoms, and Kandy temples',
+        'Scenic hill country route through Nuwara Eliya, Haputale, and Ella',
+        'Private 4x4 safari in Yala and coastal finale in Galle and Mirissa'
+      ]
+    },
+    'round-honeymoon': {
+      title: 'Honeymoon and Boutique Stays',
+      duration: '8 Days / 7 Nights • Request a Quote',
+      route: 'Kandy • Nuwara Eliya • Haputale • Tangalle • Mirissa',
+      image: 'assets/images/dest-mirissa.webp',
+      summary: 'An intimate private itinerary pairing serene tea-estate bungalows, misty mountain viewpoints, secluded southern coves, and candlelit oceanfront dinners.',
+      highlights: [
+        'Hand-picked boutique villas and heritage hill-country bungalows',
+        'Scenic private drives through Kandy, Nuwara Eliya, and Haputale',
+        'Secluded beach days in Tangalle and sunset cruises in Mirissa',
+        'Unrushed daily schedule tailored exclusively for two'
+      ]
+    },
+    'round-surf-beach': {
+      title: 'Surf, Beach and East Coast Discovery',
       duration: '7 Days / 6 Nights • Request a Quote',
-      route: 'Sigiriya • Kandy • Nuwara Eliya • Ella',
+      route: 'Weligama • Hiriketiya • Arugam Bay • Pasikudah • Trincomalee',
+      image: 'assets/images/dest-trincomalee.webp',
+      summary: 'Built for ocean lovers and surfers — connecting gentle beginner breaks on the south coast with Arugam Bay’s famous point breaks and the calm turquoise bays of the east.',
+      highlights: [
+        'Surf sessions suited for beginners or seasoned riders',
+        'Golden horseshoe bay vibes in Hiriketiya and Weligama',
+        'East coast turquoise waters at Pasikudah and Trincomalee',
+        'Private vehicle with comfortable board-friendly luggage space'
+      ]
+    },
+    'round-cultural': {
+      title: 'Private Sri Lanka Classics',
+      duration: '7 Days / 6 Nights • Request a Quote',
+      route: 'Sigiriya • Dambulla • Kandy • Ella • Yala • Galle',
       image: 'assets/images/hero-sigiriya.webp',
-      summary: 'A signature private round tour uniting Sri Lanka’s ancient kingdoms, sacred temples, misty tea estates, and the scenic highlands of Ella.',
+      summary: 'Our most requested one-week private route uniting Sri Lanka’s ancient kingdoms, sacred temples, misty tea estates, wildlife safaris, and southern coast.',
       highlights: [
         'Private airport pickup & comfortable air-conditioned vehicle throughout',
         'Climb Sigiriya Lion Rock Fortress and walk the ancient water gardens',
@@ -933,7 +985,7 @@
     document.getElementById('modal-pkg-summary').textContent = item.summary;
     document.getElementById('modal-pkg-highlights').innerHTML = item.highlights.map((h) => `<li>${h}</li>`).join('');
     document.getElementById('modal-pkg-enquire').href = buildWhatsAppUrl(
-      `Hello Ceylon Voyage Sri Lanka, I would like to enquire about "${item.title}".`
+      `Hello Ceylon Voyage Sri Lanka, I would like to book / enquire about:\nTour: ${item.title}\nDuration: ${item.duration}\nRoute: ${item.route}`
     );
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
@@ -958,7 +1010,7 @@
     if (e.key === 'Escape') {
       if (modal && modal.classList.contains('is-open')) closeModal();
       if (mobileDrawer && mobileDrawer.classList.contains('is-open')) setDrawerOpen(false);
-      setToursDropdown(false);
+      closeAllDesktopDropdowns();
     }
   });
 

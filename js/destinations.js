@@ -442,6 +442,158 @@
         // , 'assets/images/YOUR-IMAGE-4.webp'
       ],
       highlights: ['Elusive Sri Lankan leopards and sloth bears', 'Uncrowded natural willu lake landscapes', 'Private morning and afternoon 4x4 safaris']
+    },
+    {
+      id: 'negombo',
+      name: 'Negombo',
+      category: 'beaches',
+      categoryLabel: 'Beaches and Coast',
+      province: 'Western Province',
+      unesco: false,
+      tagline: 'Golden Lagoon Town Minutes from the Airport',
+      description: 'An atmospheric coastal fishing town just north of Colombo International Airport, known for its palm-lined lagoon, Dutch-era canals, sunrise fish markets, and relaxed arrival or departure stays.',
+      bestTime: 'November to April',
+      idealStay: '1 Day',
+      images: [
+        'assets/images/hero-beach.webp'
+        // , 'assets/images/YOUR-IMAGE-2.webp'
+        // , 'assets/images/YOUR-IMAGE-3.webp'
+        // , 'assets/images/YOUR-IMAGE-4.webp'
+      ],
+      highlights: ['Muthurajawela Lagoon boat safaris', 'Historic Dutch Canal and lively morning fish market', 'Convenient 20-minute transfer from CMB airport']
+    },
+    {
+      id: 'haputale',
+      name: 'Haputale',
+      category: 'hills',
+      categoryLabel: 'Hill Country',
+      province: 'Uva Province',
+      unesco: false,
+      tagline: 'Cloud-Swept Ridge Views Across Five Provinces',
+      description: 'Perched along the dramatic southern edge of the central highlands, Haputale offers misty tea-estate trails, sunrise views from Lipton’s Seat, and the historic Dambatenne Tea Factory.',
+      bestTime: 'January to March',
+      idealStay: '1–2 Days',
+      images: [
+        'assets/images/dest-nuwara-eliya.webp'
+        // , 'assets/images/YOUR-IMAGE-2.webp'
+        // , 'assets/images/YOUR-IMAGE-3.webp'
+        // , 'assets/images/YOUR-IMAGE-4.webp'
+      ],
+      highlights: ["Sunrise hike to Lipton's Seat viewpoint", 'Historic Dambatenne Tea Factory tour', 'Quiet hill-country ridge alternative to Ella']
+    },
+    {
+      id: 'hiriketiya',
+      name: 'Hiriketiya',
+      category: 'beaches',
+      categoryLabel: 'Beaches and Coast',
+      province: 'Southern Province',
+      unesco: false,
+      tagline: 'Sheltered Horseshoe Surf Bay and Tropical Cafes',
+      description: 'Tucked along the deep south coast near Dikwella, this lush palm-ringed horseshoe bay draws surfers, families, and creative travellers seeking warm waves and relaxed boutique stays.',
+      bestTime: 'November to April',
+      idealStay: '2–3 Days',
+      images: [
+        'assets/images/service-beach.webp'
+        // , 'assets/images/YOUR-IMAGE-2.webp'
+        // , 'assets/images/YOUR-IMAGE-3.webp'
+        // , 'assets/images/YOUR-IMAGE-4.webp'
+      ],
+      highlights: ['Consistent beginner and intermediate reef waves', 'Calm crescent swimming cove framed by jungle hills', 'Independent coffee roasters and boutique villas']
+    },
+    {
+      id: 'yala',
+      name: 'Yala National Park',
+      category: 'wildlife',
+      categoryLabel: 'Wildlife and Nature',
+      province: 'Southern Province',
+      unesco: false,
+      tagline: 'Leopard Trails Between Scrubland and Indian Ocean',
+      description: 'Sri Lanka’s most celebrated wildlife sanctuary pairs dry coastal forest and golden lagoons with some of the highest wild leopard densities on earth, alongside elephants, crocodiles, and peacocks.',
+      bestTime: 'February to July',
+      idealStay: '1–2 Days',
+      images: [
+        'assets/images/service-wildlife.webp'
+        // , 'assets/images/YOUR-IMAGE-2.webp'
+        // , 'assets/images/YOUR-IMAGE-3.webp'
+        // , 'assets/images/YOUR-IMAGE-4.webp'
+      ],
+      highlights: ['Private morning and afternoon 4x4 leopard safaris', 'Scenic coastal lagoons and wild elephants', 'Tented safari lodges bordering the park']
+    },
+    {
+      id: 'udawalawe',
+      name: 'Udawalawe National Park',
+      category: 'wildlife',
+      categoryLabel: 'Wildlife and Nature',
+      province: 'Sabaragamuwa Province',
+      unesco: false,
+      tagline: 'Wide Savanna Plains Alive with Wild Elephants',
+      description: 'Set against dramatic mountain ridges around the vast Udawalawe Reservoir, this open grassland park offers year-round close encounters with roaming herds of wild Asian elephants and abundant birdlife.',
+      bestTime: 'Year-round',
+      idealStay: '1 Day',
+      images: [
+        'assets/images/dest-yala.webp'
+        // , 'assets/images/YOUR-IMAGE-2.webp'
+        // , 'assets/images/YOUR-IMAGE-3.webp'
+        // , 'assets/images/YOUR-IMAGE-4.webp'
+      ],
+      highlights: ['Guaranteed sightings of wild elephant herds', 'Scenic open plains ideal for wildlife photography', 'Easy transfer link between Ella and the south coast']
+    },
+    {
+      id: 'trincomalee',
+      name: 'Trincomalee',
+      category: 'beaches',
+      categoryLabel: 'Beaches and Coast',
+      province: 'Eastern Province',
+      unesco: false,
+      tagline: 'Deep Natural Harbours, Coral Islands and Cliffside Temples',
+      description: 'On Sri Lanka’s sunlit northeast coast, Trincomalee pairs calm turquoise swimming beaches at Nilaveli and Uppuveli with Pigeon Island reef snorkeling and the clifftop Koneswaram Temple.',
+      bestTime: 'May to September',
+      idealStay: '2–3 Days',
+      images: [
+        'assets/images/dest-trincomalee.webp'
+        // , 'assets/images/YOUR-IMAGE-2.webp'
+        // , 'assets/images/YOUR-IMAGE-3.webp'
+        // , 'assets/images/YOUR-IMAGE-4.webp'
+      ],
+      highlights: ['Snorkeling at Pigeon Island Marine National Park', 'Seasonal blue whale watching off Trincomalee', 'Historic Koneswaram Temple above Swami Rock']
+    },
+    {
+      id: 'pasikudah',
+      name: 'Pasikudah',
+      category: 'beaches',
+      categoryLabel: 'Beaches and Coast',
+      province: 'Eastern Province',
+      unesco: false,
+      tagline: 'Glass-Calm Shallow Turquoise Waters on the East Coast',
+      description: 'Renowned for one of the longest stretches of shallow reef-protected shoreline in the world, Pasikudah is ideal for relaxed family beach holidays, calm morning swims, and serene oceanfront resorts.',
+      bestTime: 'May to September',
+      idealStay: '2–3 Days',
+      images: [
+        'assets/images/service-hotels.webp'
+        // , 'assets/images/YOUR-IMAGE-2.webp'
+        // , 'assets/images/YOUR-IMAGE-3.webp'
+        // , 'assets/images/YOUR-IMAGE-4.webp'
+      ],
+      highlights: ['Shallow, calm reef-protected bay ideal for families', 'Sunrise walks along spotless white-gold sands', 'Easy side trip from Polonnaruwa and Sigiriya']
+    },
+    {
+      id: 'jaffna',
+      name: 'Jaffna and Northern Sri Lanka',
+      category: 'culture',
+      categoryLabel: 'Culture and Heritage',
+      province: 'Northern Province',
+      unesco: false,
+      tagline: 'Vibrant Tamil Culture, Island Causeways and Coastal Heritage',
+      description: 'Sri Lanka’s northern peninsula offers a wonderfully distinct cultural world — vibrant Dravidian temple architecture, historic Jaffna Fort, palmyra-lined island roads, and bold northern cuisine.',
+      bestTime: 'January to September',
+      idealStay: '2–3 Days',
+      images: [
+        'assets/images/exp-culture.webp'
+        // , 'assets/images/YOUR-IMAGE-2.webp'
+        // , 'assets/images/YOUR-IMAGE-3.webp'
+        // , 'assets/images/YOUR-IMAGE-4.webp'
+      ],
+      highlights: ['Nallur Kandaswamy Kovil and historic Jaffna Fort', 'Scenic boat excursion to Delft or Nainativu Island', 'Authentic Jaffna crab curry and palmyra treats']
     }
   ];
 
