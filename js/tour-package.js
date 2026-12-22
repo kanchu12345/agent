@@ -1,5 +1,6 @@
 /* ==========================================================================
-   CEYLON VOYAGE SRI LANKA — Dedicated Tour Package Page Logic
+   CEYLON VOYAGE SRI LANKA — Minimal Visual Tour Package Page Logic
+   Inspired by srilanka.travel/plan-your-trip: scannable, visual, low-text
    ========================================================================== */
 
 (() => {
@@ -19,21 +20,22 @@
     if (el) el.textContent = text;
   };
 
+  // Hero (minimal — no heavy paragraph)
   const heroImg = document.getElementById('pkg-hero-img');
   if (heroImg) {
     heroImg.src = pkg.heroImage;
     heroImg.alt = pkg.title;
   }
 
-  setTxt('pkg-breadcrumb-cat', pkg.categoryLabel);
   const catLink = document.getElementById('pkg-breadcrumb-cat');
-  if (catLink) catLink.href = `tours.html?category=${encodeURIComponent(pkg.category)}`;
+  if (catLink) {
+    catLink.textContent = pkg.categoryLabel;
+    catLink.href = `tours.html?category=${encodeURIComponent(pkg.category)}`;
+  }
   setTxt('pkg-breadcrumb-title', pkg.title);
-
   setTxt('pkg-badge-cat', pkg.categoryLabel);
   setTxt('pkg-badge-duration', pkg.duration);
   setTxt('pkg-title', pkg.title);
-  setTxt('pkg-summary', pkg.summary);
   setTxt('pkg-mobile-label', `${pkg.title} · ${pkg.duration}`);
 
   const routeStrip = document.getElementById('pkg-route-strip');
@@ -43,42 +45,45 @@
       .join('<span class="sep" aria-hidden="true">&rarr;</span>');
   }
 
+  // 4-Tile Snapshot Bar
   setTxt('pkg-glance-duration', pkg.duration);
   setTxt('pkg-glance-start', pkg.startEnd);
   setTxt('pkg-glance-season', pkg.bestSeason);
   setTxt('pkg-glance-pace', pkg.pace);
 
-  setTxt('pkg-overview-text', pkg.summary);
+  // Visual Photo Strip (2–4 crisp images, zero clutter)
+  const galleryEl = document.getElementById('pkg-gallery');
+  if (galleryEl) {
+    const photos = (pkg.gallery && pkg.gallery.length ? pkg.gallery : [pkg.heroImage]).slice(0, 4);
+    galleryEl.innerHTML = photos.map((src, i) => `
+      <figure class="pkg-gallery__item">
+        <img src="${src}" alt="${pkg.title} highlight ${i + 1}" width="800" height="600" loading="lazy">
+      </figure>
+    `).join('');
+  }
 
+  // Compact Visual Timeline Cards (short scannable 1-line descriptions)
+  const timelineEl = document.getElementById('pkg-timeline');
+  if (timelineEl) {
+    timelineEl.innerHTML = pkg.itinerary.map((step) => `
+      <article class="pkg-step-card">
+        <div class="pkg-step-card__head">
+          <span class="pkg-day__badge">${step.day}</span>
+          <span class="pkg-step-card__drive">${step.drive}</span>
+        </div>
+        <h3 class="pkg-step-card__title">${step.title}</h3>
+        <p class="pkg-step-card__desc">${step.desc.split('.')[0]}.</p>
+      </article>
+    `).join('');
+  }
+
+  // Highlights (concise chips/pills)
   const highlightsEl = document.getElementById('pkg-highlights');
   if (highlightsEl) {
     highlightsEl.innerHTML = pkg.highlights.map((h) => `<li>${h}</li>`).join('');
   }
 
-  const timelineEl = document.getElementById('pkg-timeline');
-  if (timelineEl) {
-    timelineEl.innerHTML = pkg.itinerary.map((step, i) => `
-      <div class="pkg-day${i === 0 ? ' is-open' : ''}">
-        <button type="button" class="pkg-day__trigger" aria-expanded="${i === 0}">
-          <span class="pkg-day__left">
-            <span class="pkg-day__badge">${step.day}</span>
-            <span class="pkg-day__title">${step.title}</span>
-          </span>
-          <span class="pkg-day__drive">${step.drive}</span>
-        </button>
-        <div class="pkg-day__body">${step.desc}</div>
-      </div>
-    `).join('');
-
-    timelineEl.addEventListener('click', (e) => {
-      const btn = e.target.closest('.pkg-day__trigger');
-      if (!btn) return;
-      const item = btn.closest('.pkg-day');
-      const isOpen = item.classList.toggle('is-open');
-      btn.setAttribute('aria-expanded', String(isOpen));
-    });
-  }
-
+  // Route Stop Pills linking to destinations.html
   const stopsEl = document.getElementById('pkg-stops');
   if (stopsEl) {
     stopsEl.innerHTML = pkg.routeStops.map((s) => `
@@ -89,65 +94,32 @@
     `).join('');
   }
 
-  /* Included / Not Included Tabs */
-  let activeIncTab = 'yes';
-  const incList = document.getElementById('pkg-inc-list');
-  const incTabs = document.getElementById('pkg-inc-tabs');
+  // Side-by-side Included / Not Included Cards (instant scan, zero clicks)
+  const incYes = document.getElementById('pkg-inc-yes');
+  const incNo = document.getElementById('pkg-inc-no');
+  if (incYes) incYes.innerHTML = pkg.included.map((i) => `<li>${i}</li>`).join('');
+  if (incNo) incNo.innerHTML = pkg.notIncluded.map((i) => `<li>${i}</li>`).join('');
 
-  function renderInc() {
-    if (!incList) return;
-    const arr = activeIncTab === 'yes' ? pkg.included : pkg.notIncluded;
-    incList.className = `pkg-inc-list ${activeIncTab === 'yes' ? 'pkg-inc-list--yes' : 'pkg-inc-list--no'}`;
-    incList.innerHTML = arr.map((item) => `<li>${item}</li>`).join('');
-  }
-
-  if (incTabs) {
-    incTabs.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-inc]');
-      if (!btn) return;
-      activeIncTab = btn.getAttribute('data-inc') || 'yes';
-      incTabs.querySelectorAll('.pkg-inc-tab').forEach((b) => {
-        b.classList.toggle('is-active', b === btn);
-      });
-      renderInc();
-    });
-  }
-  renderInc();
-
-  /* Hotel Comfort Tier selector -> updates quote message */
-  let selectedTier = '4-Star Boutique';
+  // Comfort Tier Selector
   const tierWrap = document.getElementById('pkg-tiers');
-  const quoteBtn = document.getElementById('pkg-quote-btn');
-  const waBtn = document.getElementById('pkg-wa-btn');
-  const mobileBtn = document.getElementById('pkg-mobile-btn');
-
-  function updateQuoteLinks() {
-    const href = `index.html#book-now`;
-    if (quoteBtn) quoteBtn.href = href;
-    if (waBtn) waBtn.href = href;
-    if (mobileBtn) mobileBtn.href = href;
-  }
-
   if (tierWrap) {
     tierWrap.addEventListener('click', (e) => {
       const btn = e.target.closest('[data-tier]');
       if (!btn) return;
-      selectedTier = btn.getAttribute('data-tier') || '4-Star Boutique';
       tierWrap.querySelectorAll('.pkg-tier-btn').forEach((b) => {
         b.classList.toggle('is-active', b === btn);
       });
-      updateQuoteLinks();
     });
   }
-  updateQuoteLinks();
 
-  /* Related Packages (same category first, fallback same type) */
+  // Related Tours (3-column visual grid)
   const relatedEl = document.getElementById('pkg-related-grid');
   if (relatedEl) {
     let related = tours.filter((t) => t.slug !== pkg.slug && t.category === pkg.category);
     if (related.length < 3) {
-      const extra = tours.filter((t) => t.slug !== pkg.slug && t.category !== pkg.category && t.type === pkg.type);
-      related = related.concat(extra);
+      related = related.concat(
+        tours.filter((t) => t.slug !== pkg.slug && t.category !== pkg.category && t.type === pkg.type)
+      );
     }
     related = related.slice(0, 3);
 
@@ -163,7 +135,7 @@
           <p class="tour-card__route">${t.routeStops.map((s) => s.name).join(' · ')}</p>
           <div class="tour-card__footer">
             <span>${t.bestSeason}</span>
-            <span class="tour-card__cta">View Itinerary &rarr;</span>
+            <span class="tour-card__cta">View &rarr;</span>
           </div>
         </div>
       </a>

@@ -3,17 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tour Package Details | Ceylon Voyage Sri Lanka</title>
-  <meta name="description" content="Private tailor-made Sri Lanka tour itinerary with dedicated AC vehicle, licensed chauffeur-guide, flexible daily pacing, and direct local quote.">
+  <title>Private Sri Lanka Tour Package | Ceylon Voyage Sri Lanka</title>
+  <meta name="description" content="Private tailor-made Sri Lanka tour itinerary with dedicated AC vehicle, licensed chauffeur-guide, flexible daily pacing, and zero forced tourist-shop detours.">
+  <meta name="theme-color" content="#0F2C23">
+  <link rel="canonical" id="pkg-canonical" href="https://kanchu12345.github.io/agent/tour-package.html">
   <link rel="icon" href="assets/brand/ceylon-voyage-logo.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=73">
+  <link rel="stylesheet" href="css/styles.css?v=78">
   <link rel="stylesheet" href="css/destinations.css?v=8">
-  <link rel="stylesheet" href="css/tours.css?v=1">
+  <link rel="stylesheet" href="css/tours.css?v=4">
+  <script type="application/ld+json" id="pkg-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@type": "TouristTrip",
+    "name": "Private Sri Lanka Tour Package",
+    "provider": {
+      "@type": "TravelAgency",
+      "name": "Ceylon Voyage Sri Lanka"
+    }
+  }
+  </script>
 </head>
-<body class="tours-page">
+<body class="tours-page tours-page--detail" data-tours-view="detail">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -28,17 +41,9 @@
           <li><a class="nav-link" href="index.html#home">Home</a></li>
 
           <li class="nav-dropdown" data-nav-dropdown>
-            <button
-              class="nav-link nav-dropdown__trigger"
-              type="button"
-              aria-expanded="false"
-              aria-haspopup="true"
-              aria-controls="explore-dropdown-menu"
-            >
+            <button class="nav-link nav-dropdown__trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="explore-dropdown-menu">
               <span>Explore Sri Lanka</span>
-              <svg class="nav-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9"/>
-              </svg>
+              <svg class="nav-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <ul class="dropdown-menu" id="explore-dropdown-menu" role="menu">
               <li role="none"><a class="dropdown-link" role="menuitem" href="destinations.html">Destinations</a></li>
@@ -47,35 +52,28 @@
           </li>
 
           <li class="nav-dropdown" data-nav-dropdown>
-            <button
-              class="nav-link nav-dropdown__trigger"
-              type="button"
-              aria-expanded="false"
-              aria-haspopup="true"
-              aria-controls="day-tours-dropdown-menu"
-            >
+            <button class="nav-link nav-dropdown__trigger" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="day-tours-dropdown-menu">
               <span>Day Tours</span>
-              <svg class="nav-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9"/>
-              </svg>
+              <svg class="nav-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <ul class="dropdown-menu" id="day-tours-dropdown-menu" role="menu">
               <li class="dropdown-submenu" data-nav-submenu role="none">
                 <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
                   <span>Colombo Day Tour</span>
-                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
                 </button>
                 <ul class="dropdown-submenu__menu" role="menu">
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=colombo-city-day-tour">Colombo City Day Tour</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=colombo-to-yala-day-tour">Colombo to Yala Day Tour</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=colombo-to-dambulla-and-sigiriya-day-tour-with-village-safari">Colombo to Dambulla and Sigiriya Day Tour with Village Safari</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=colombo-to-galle-day-tour">Colombo to Galle Day Tour</a></li>
+                  <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?category=colombo-day">All Colombo Day Tours</a></li>
                 </ul>
               </li>
               <li class="dropdown-submenu" data-nav-submenu role="none">
                 <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
                   <span>Kandy Day Tours</span>
-                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
                 </button>
                 <ul class="dropdown-submenu__menu" role="menu">
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=kandy-city-tour">Kandy City Tour</a></li>
@@ -83,6 +81,7 @@
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=kandy-to-pinnawala">Kandy to Pinnawala</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=kandy-to-sigiriya-day-tour">Kandy to Sigiriya Day Tour</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=kandy-to-minneriya-tour">Kandy to Minneriya Tour</a></li>
+                  <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?category=kandy-day">All Kandy Day Tours</a></li>
                 </ul>
               </li>
               <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?type=day">All Day Tours</a></li>
@@ -90,33 +89,26 @@
           </li>
 
           <li class="nav-dropdown" data-nav-dropdown>
-            <button
-              class="nav-link nav-dropdown__trigger"
-              type="button"
-              aria-expanded="false"
-              aria-haspopup="true"
-              aria-controls="round-tours-dropdown-menu"
-            >
+            <button class="nav-link nav-dropdown__trigger is-active" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="round-tours-dropdown-menu">
               <span>Round Tours</span>
-              <svg class="nav-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9"/>
-              </svg>
+              <svg class="nav-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <ul class="dropdown-menu" id="round-tours-dropdown-menu" role="menu">
               <li class="dropdown-submenu" data-nav-submenu role="none">
                 <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
                   <span>Honeymoon Tour Packages</span>
-                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
                 </button>
                 <ul class="dropdown-submenu__menu" role="menu">
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=07-days-honeymoon-package">07 Days Honeymoon Package</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=12-days-sri-lanka-honeymoon-tour">12 Days Sri Lanka Honeymoon Tour</a></li>
+                  <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?category=honeymoon">All Honeymoon Tours</a></li>
                 </ul>
               </li>
               <li class="dropdown-submenu" data-nav-submenu role="none">
                 <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
                   <span>Budget Tour Packages</span>
-                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
                 </button>
                 <ul class="dropdown-submenu__menu" role="menu">
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-4-days-budget-tour">Sri Lanka 4 Days Budget Tour</a></li>
@@ -125,12 +117,13 @@
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=3-days-budget-tour">3 Days Budget Tour</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=5-days-south-and-city-budget-tour">5 Days South and City Budget Tour</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-6-days-budget-tour">Sri Lanka 6 Days Budget Tour</a></li>
+                  <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?category=budget">All Budget Tours</a></li>
                 </ul>
               </li>
               <li class="dropdown-submenu" data-nav-submenu role="none">
                 <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
                   <span>Cultural Tour Packages</span>
-                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
                 </button>
                 <ul class="dropdown-submenu__menu" role="menu">
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=5-days-ramayana-tour">5 Days Ramayana Tour</a></li>
@@ -139,35 +132,38 @@
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=11-days-ramayana-tour">11 Days Ramayana Tour</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=5-days-cultural-tour">5 Days Cultural Tour</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=12-days-cultural-tour">12 Days Cultural Tour</a></li>
+                  <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?category=cultural">All Cultural &amp; Ramayana</a></li>
                 </ul>
               </li>
               <li class="dropdown-submenu" data-nav-submenu role="none">
                 <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
                   <span>East Coast Tour Packages</span>
-                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
                 </button>
                 <ul class="dropdown-submenu__menu" role="menu">
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-east-coast-tour-package-8-days-7-nights">Sri Lanka East Coast Tour Package – 8 Days (7 Nights)</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-east-coast-tour-package-10-days">Sri Lanka East Coast Tour Package – 10 Days</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-east-coast-tour-package-12-days">Sri Lanka East Coast Tour Package – 12 Days</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-east-coast-tour-package-14-days-13-nights">Sri Lanka East Coast Tour Package – 14 Days (13 Nights)</a></li>
+                  <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?category=east-coast">All East Coast Tours</a></li>
                 </ul>
               </li>
               <li class="dropdown-submenu" data-nav-submenu role="none">
                 <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
                   <span>Other Tour Packages</span>
-                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
                 </button>
                 <ul class="dropdown-submenu__menu" role="menu">
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-8-days-beach-tour-package">Sri Lanka 8 Days Beach Tour Package</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-10-days-beach-tour-package">Sri Lanka 10 Days Beach Tour Package</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-15-days-wildlife-tour-package">Sri Lanka 15 Days Wildlife Tour Package</a></li>
+                  <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?category=beach-wildlife">All Beach &amp; Wildlife</a></li>
                 </ul>
               </li>
               <li class="dropdown-submenu" data-nav-submenu role="none">
                 <button class="dropdown-link dropdown-submenu__trigger" type="button" aria-expanded="false" aria-haspopup="true">
                   <span>Sightseeing Tour Packages</span>
-                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+                  <svg class="submenu-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
                 </button>
                 <ul class="dropdown-submenu__menu dropdown-submenu__menu--tall" role="menu">
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=08-days-sightseeing-tour-package">08 Days Sightseeing Tour Package</a></li>
@@ -186,35 +182,43 @@
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-18-days-heritage-and-coastal-odyssey-17-nights">Sri Lanka 18 Days Heritage and Coastal Odyssey (17 Nights)</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-11-days-tour-package-10-nights">Sri Lanka 11 Days Tour Package (10 Nights)</a></li>
                   <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=sri-lanka-13-days-surf-and-heritage-tour-package-12-nights">Sri Lanka 13 Days Surf and Heritage Tour Package (12 Nights)</a></li>
+                  <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?category=sightseeing">All Sightseeing Tours</a></li>
                 </ul>
               </li>
               <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?type=round">All Round Tours</a></li>
             </ul>
           </li>
 
-          <li><a class="nav-link" href="index.html#ramayana-tours">Ramayana Tours</a></li>
+          <li><a class="nav-link" href="tours.html?category=ramayana">Ramayana Tours</a></li>
           <li><a class="nav-link" href="index.html#book-now">Transfers</a></li>
-          <li><a class="nav-link" href="index.html#book-now">Accommodations</a></li>
-          <li><a class="nav-link" href="index.html#contact">Services</a></li>
           <li><a class="nav-link" href="blog.html">Blog</a></li>
           <li><a class="nav-link" href="index.html#about">About</a></li>
         </ul>
       </nav>
 
+      <div class="tours-header-actions">
+        <div class="tours-header-currency">
+          <label class="sr-only" for="header-currency-select">Display currency</label>
+          <select class="tours-header-currency__select" id="header-currency-select" data-currency-select aria-label="Display currency">
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="AUD">AUD</option>
+          </select>
+        </div>
+        <button class="dest-wishlist-trigger" id="tours-wishlist-trigger" type="button" aria-haspopup="dialog" aria-controls="tours-wishlist-drawer" aria-expanded="false">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span>My Trip</span>
+          <span class="dest-wishlist-badge" data-wishlist-count>0</span>
+        </button>
+      </div>
+
       <div class="header-mobile-actions">
-        <a class="header-phone-mobile" href="index.html#contact" aria-label="Call Ceylon Voyage Sri Lanka">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
-        </a>
-        <button
-          class="nav-toggle"
-          id="nav-toggle"
-          type="button"
-          aria-label="Open navigation menu"
-          aria-expanded="false"
-          aria-controls="mobile-drawer"
-        >
+        <button class="tours-mobile-wishlist-btn" id="tours-wishlist-mobile" type="button" aria-label="Open My Trip shortlist" aria-haspopup="dialog" aria-controls="tours-wishlist-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="dest-mobile-wishlist__count" data-wishlist-count hidden>0</span>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
           <span class="nav-toggle__bar"></span>
           <span class="nav-toggle__bar"></span>
           <span class="nav-toggle__bar"></span>
@@ -223,19 +227,17 @@
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
+  <!-- Mobile Drawer (Complete 46-Tour Parity) -->
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <div class="mobile-drawer__backdrop" id="mobile-drawer-backdrop"></div>
     <nav class="mobile-drawer__panel" aria-label="Mobile Navigation">
       <ul>
         <li><a class="mobile-nav-link" href="index.html#home">Home</a></li>
 
-        <li class="mobile-dropdown is-open" data-mobile-dropdown>
-          <button class="mobile-nav-link mobile-dropdown__trigger" type="button" aria-expanded="true">
+        <li class="mobile-dropdown" data-mobile-dropdown>
+          <button class="mobile-nav-link mobile-dropdown__trigger" type="button" aria-expanded="false">
             <span>Explore Sri Lanka</span>
-            <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-              <polyline points="6 9 12 15 18 9"/>
-            </svg>
+            <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <ul class="mobile-dropdown__list">
             <li><a class="mobile-sub-link" href="destinations.html">Destinations</a></li>
@@ -243,27 +245,152 @@
           </ul>
         </li>
 
-        <li><a class="mobile-nav-link" href="index.html#day-tours">Day Tours</a></li>
-        <li><a class="mobile-nav-link" href="index.html#round-tours">Round Tours</a></li>
-        <li><a class="mobile-nav-link" href="index.html#ramayana-tours">Ramayana Tours</a></li>
+        <li class="mobile-dropdown" data-mobile-dropdown>
+          <button class="mobile-nav-link mobile-dropdown__trigger" type="button" aria-expanded="false">
+            <span>Day Tours</span>
+            <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="mobile-dropdown__list">
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Colombo Day Tour</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=colombo-city-day-tour">Colombo City Day Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=colombo-to-yala-day-tour">Colombo to Yala Day Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=colombo-to-dambulla-and-sigiriya-day-tour-with-village-safari">Colombo to Dambulla and Sigiriya Day Tour with Village Safari</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=colombo-to-galle-day-tour">Colombo to Galle Day Tour</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Kandy Day Tours</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=kandy-city-tour">Kandy City Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=kandy-to-nuwara-eliya">Kandy to Nuwara Eliya</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=kandy-to-pinnawala">Kandy to Pinnawala</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=kandy-to-sigiriya-day-tour">Kandy to Sigiriya Day Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=kandy-to-minneriya-tour">Kandy to Minneriya Tour</a></li>
+              </ul>
+            </li>
+            <li><a class="mobile-sub-link" href="tours.html?type=day">All Day Tours</a></li>
+          </ul>
+        </li>
+
+        <li class="mobile-dropdown" data-mobile-dropdown>
+          <button class="mobile-nav-link mobile-dropdown__trigger" type="button" aria-expanded="false">
+            <span>Round Tours</span>
+            <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="mobile-dropdown__list">
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Honeymoon Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=07-days-honeymoon-package">07 Days Honeymoon Package</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=12-days-sri-lanka-honeymoon-tour">12 Days Sri Lanka Honeymoon Tour</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Budget Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-4-days-budget-tour">Sri Lanka 4 Days Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=5-days-budget-tour">5 Days Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=4-days-city-budget-tour">4 Days City Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=3-days-budget-tour">3 Days Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=5-days-south-and-city-budget-tour">5 Days South and City Budget Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-6-days-budget-tour">Sri Lanka 6 Days Budget Tour</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Cultural Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=5-days-ramayana-tour">5 Days Ramayana Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=7-days-ramayana-tour">7 Days Ramayana Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=8-days-ramayana-tour">8 Days Ramayana Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=11-days-ramayana-tour">11 Days Ramayana Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=5-days-cultural-tour">5 Days Cultural Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=12-days-cultural-tour">12 Days Cultural Tour</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>East Coast Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-east-coast-tour-package-8-days-7-nights">Sri Lanka East Coast Tour Package – 8 Days (7 Nights)</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-east-coast-tour-package-10-days">Sri Lanka East Coast Tour Package – 10 Days</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-east-coast-tour-package-12-days">Sri Lanka East Coast Tour Package – 12 Days</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-east-coast-tour-package-14-days-13-nights">Sri Lanka East Coast Tour Package – 14 Days (13 Nights)</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Other Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-8-days-beach-tour-package">Sri Lanka 8 Days Beach Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-10-days-beach-tour-package">Sri Lanka 10 Days Beach Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-15-days-wildlife-tour-package">Sri Lanka 15 Days Wildlife Tour Package</a></li>
+              </ul>
+            </li>
+            <li class="mobile-sub-group" data-mobile-subgroup>
+              <button class="mobile-sub-link mobile-sub-group__trigger" type="button" aria-expanded="false">
+                <span>Sightseeing Tour Packages</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <ul class="mobile-sub-group__list">
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=08-days-sightseeing-tour-package">08 Days Sightseeing Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=10-days-sri-lanka-tour">10 Days Sri Lanka Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=07-days-sightseeing-tour-package">07 Days Sightseeing Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-8-days-classic-tour">Sri Lanka 8 Days Classic Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=7-days-holidays-to-sri-lanka-06-nights">7 Days Holidays to Sri Lanka (06 Nights)</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=14-days-sightseeing-tour">14 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-3-days-south-tour">Sri Lanka 3 Days South Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-10-days-sightseeing-tour">Sri Lanka 10 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-12-days-sightseeing-tour">Sri Lanka 12 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-13-days-sightseeing-tour">Sri Lanka 13 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-8-days-sightseeing-tour">Sri Lanka 8 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-9-days-sightseeing-tour">Sri Lanka 9 Days Sightseeing Tour</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-one-week-holiday-tour-package">Sri Lanka One Week Holiday Tour Package</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-18-days-heritage-and-coastal-odyssey-17-nights">Sri Lanka 18 Days Heritage and Coastal Odyssey (17 Nights)</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-11-days-tour-package-10-nights">Sri Lanka 11 Days Tour Package (10 Nights)</a></li>
+                <li><a class="mobile-sub-link" href="tour-package.html?slug=sri-lanka-13-days-surf-and-heritage-tour-package-12-nights">Sri Lanka 13 Days Surf and Heritage Tour Package (12 Nights)</a></li>
+              </ul>
+            </li>
+            <li><a class="mobile-sub-link" href="tours.html?type=round">All Round Tours</a></li>
+          </ul>
+        </li>
+
+        <li><a class="mobile-nav-link" href="tours.html?category=ramayana">Ramayana Tours</a></li>
         <li><a class="mobile-nav-link" href="index.html#book-now">Transfers</a></li>
         <li><a class="mobile-nav-link" href="index.html#book-now">Accommodations</a></li>
-        <li><a class="mobile-nav-link" href="index.html#contact">Services</a></li>
         <li><a class="mobile-nav-link" href="blog.html">Blog</a></li>
         <li><a class="mobile-nav-link" href="index.html#about">About</a></li>
       </ul>
 
       <div class="mobile-drawer__footer">
-        <a class="pill-btn pill-btn--ceylon-gold" href="index.html#book-now">Plan Your Trip</a>
-        <div>
-          Direct Phone and WhatsApp:<br>
-          <a class="phone-highlight" href="index.html#contact">[+94 XX XXX XXXX]</a>
+        <a class="pkg-btn pkg-btn--gold" href="#pkg-quote-form">Request Custom Quote</a>
+        <div class="dest-drawer-contact">
+          <span class="dest-drawer-contact__label">Colombo Desk</span><br>
+          <a class="phone-highlight" href="index.html#book-now" data-site-phone>Callback via Online Planner</a>
         </div>
       </div>
     </nav>
   </div>
-
-  
 
   <main id="main-content">
     <section class="tour-hero" aria-labelledby="pkg-title">
@@ -283,14 +410,14 @@
           <span class="tour-hero__badge" id="pkg-badge-cat">Private Tour</span>
           <span class="tour-hero__badge tour-hero__badge--light" id="pkg-badge-duration">Duration</span>
         </div>
-        <h1 class="tour-hero__title" id="pkg-title">Loading Tour Package...</h1>
-        <p class="tour-hero__subtitle" id="pkg-summary"></p>
-        <div class="tour-hero__route" id="pkg-route-strip"></div>
+        <h1 class="tour-hero__title" id="pkg-title">Private Sri Lanka Journey</h1>
+        <div class="tour-hero__route" id="pkg-route-strip" aria-label="Route stops"></div>
       </div>
     </section>
 
     <section class="tour-sheet">
       <div class="container">
+        <!-- 4-Tile Snapshot Bar (No heavy text) -->
         <dl class="pkg-glance" aria-label="Tour at a glance">
           <div class="pkg-glance__item">
             <dt>Duration</dt>
@@ -310,44 +437,55 @@
           </div>
         </dl>
 
+        <!-- Visual Photo Strip -->
+        <div class="pkg-gallery" id="pkg-gallery" aria-label="Tour highlights gallery"></div>
+
         <div class="pkg-layout">
           <div>
+            <!-- Compact Step-by-Step Visual Plan (Short 1-line cards) -->
             <div class="pkg-section">
-              <span class="pkg-section__eyebrow">Overview</span>
-              <h2 class="pkg-section__title">About This Journey</h2>
-              <p class="pkg-lead" id="pkg-overview-text"></p>
-              <ul class="pkg-highlights" id="pkg-highlights"></ul>
+              <span class="pkg-section__eyebrow">At a Glance</span>
+              <h2 class="pkg-section__title">Your Journey Plan</h2>
+              <div class="pkg-steps-grid" id="pkg-timeline"></div>
             </div>
 
+            <!-- Route Stop Pills -->
             <div class="pkg-section">
-              <span class="pkg-section__eyebrow">Day-by-Day Flow</span>
-              <h2 class="pkg-section__title">Suggested Itinerary</h2>
-              <div class="pkg-timeline" id="pkg-timeline"></div>
-            </div>
-
-            <div class="pkg-section">
-              <span class="pkg-section__eyebrow">Route Stops</span>
-              <h2 class="pkg-section__title">Places Covered on This Route</h2>
+              <span class="pkg-section__eyebrow">Stops</span>
+              <h2 class="pkg-section__title">Places on This Route</h2>
               <div class="pkg-stops" id="pkg-stops"></div>
             </div>
 
+            <!-- Concise Highlights -->
+            <div class="pkg-section">
+              <span class="pkg-section__eyebrow">Quick Snapshot</span>
+              <h2 class="pkg-section__title">Key Highlights</h2>
+              <ul class="pkg-highlights" id="pkg-highlights"></ul>
+            </div>
+
+            <!-- Clean Side-by-Side Included / Not Included -->
             <div class="pkg-section">
               <span class="pkg-section__eyebrow">Clarity First</span>
-              <h2 class="pkg-section__title">What Is Included</h2>
-              <div class="pkg-inc-tabs" id="pkg-inc-tabs" role="tablist">
-                <button type="button" class="pkg-inc-tab is-active" data-inc="yes" role="tab">Included</button>
-                <button type="button" class="pkg-inc-tab" data-inc="no" role="tab">Not Included</button>
+              <h2 class="pkg-section__title">Included and Optional</h2>
+              <div class="pkg-inc-grid">
+                <div class="pkg-inc-card">
+                  <h3 class="pkg-inc-card__title">Included</h3>
+                  <ul class="pkg-inc-list pkg-inc-list--yes" id="pkg-inc-yes"></ul>
+                </div>
+                <div class="pkg-inc-card">
+                  <h3 class="pkg-inc-card__title">Not Included</h3>
+                  <ul class="pkg-inc-list pkg-inc-list--no" id="pkg-inc-no"></ul>
+                </div>
               </div>
-              <ul class="pkg-inc-list pkg-inc-list--yes" id="pkg-inc-list"></ul>
             </div>
           </div>
 
           <aside class="pkg-sidebar" aria-label="Request a private quote">
             <div class="pkg-quote-card">
               <span class="pkg-quote-card__eyebrow">100% Private Tour</span>
-              <h2 class="pkg-quote-card__title">Tailored Quote on Request</h2>
+              <h2 class="pkg-quote-card__title">Plan This Trip</h2>
               <p class="pkg-quote-card__note">
-                Choose your preferred comfort tier below. Our local team will reply with an exact, itemized quote and flexible schedule — no deposit required to plan.
+                Pick a comfort tier and get a tailored quote with zero deposit required.
               </p>
 
               <div class="pkg-tiers" id="pkg-tiers" role="group" aria-label="Hotel comfort tier">
@@ -385,7 +523,93 @@
     <a class="pkg-btn pkg-btn--gold" id="pkg-mobile-btn" href="index.html#book-now" style="padding:0.55rem 1rem;font-size:0.78rem;">Get Quote &rarr;</a>
   </div>
 
-  <footer class="site-footer">
+  <!-- Auto-Hiding Sticky Mobile Bottom Bar (<768px only) -->
+  <div class="pkg-mobile-bar" id="pkg-mobile-bar" aria-label="Quick booking bar">
+    <div class="pkg-mobile-bar__meta">
+      <span class="pkg-mobile-bar__price" id="pkg-mobile-price">From $0 pp</span>
+      <span class="pkg-mobile-bar__sub" id="pkg-mobile-sub">Private Tour</span>
+    </div>
+    <div class="pkg-mobile-bar__actions">
+      <button type="button" class="pkg-mobile-bar__btn pkg-mobile-bar__btn--wa" id="pkg-mobile-wa" aria-label="Customize via WhatsApp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.94 11.94 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.36 11.96-11.96a11.9 11.9 0 0 0-3.51-8.4z"/></svg>
+        <span id="pkg-mobile-wa-label">WhatsApp</span>
+      </button>
+      <button type="button" class="pkg-mobile-bar__btn pkg-mobile-bar__btn--enquire" id="pkg-mobile-enquire">Enquire</button>
+    </div>
+  </div>
+
+  <!-- WhatsApp Message Preview Modal (Smart Fallback When Direct Line Is Unset) -->
+  <div class="pkg-wa-modal" id="pkg-wa-modal" role="dialog" aria-modal="true" aria-labelledby="pkg-wa-modal-title" aria-hidden="true">
+    <div class="pkg-wa-modal__backdrop" data-wa-modal-close></div>
+    <div class="pkg-wa-modal__dialog">
+      <div class="pkg-wa-modal__head">
+        <div>
+          <span class="dest-eyebrow-sm">AUTO-COMPILED WHATSAPP BRIEF</span>
+          <h2 class="pkg-wa-modal__title" id="pkg-wa-modal-title">Your Complete Trip Inquiry Message</h2>
+        </div>
+        <button type="button" class="pkg-wa-modal__close" data-wa-modal-close aria-label="Close message preview">&times;</button>
+      </div>
+      <div class="pkg-wa-modal__body">
+        <p class="pkg-wa-modal__note">Review your pre-filled inquiry below. Open WhatsApp directly with this message, copy it, or continue with our Colombo Online Desk.</p>
+        <pre class="pkg-wa-modal__preview" id="pkg-wa-modal-preview"></pre>
+      </div>
+      <div class="pkg-wa-modal__actions">
+        <a class="pkg-btn pkg-btn--whatsapp" id="pkg-wa-modal-open" href="https://api.whatsapp.com/send" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.94 11.94 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.36 11.96-11.96a11.9 11.9 0 0 0-3.51-8.4z"/></svg>
+          <span>Open WhatsApp with This Message</span>
+        </a>
+        <button type="button" class="pkg-btn pkg-btn--gold" id="pkg-wa-modal-copy">Copy Full Message</button>
+        <button type="button" class="pkg-btn pkg-btn--outline-dark" id="pkg-wa-modal-desk">Continue via Online Desk</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="pkg-lightbox" id="pkg-lightbox" role="dialog" aria-modal="true" aria-label="Package photo gallery" aria-hidden="true">
+    <div class="pkg-lightbox__dialog">
+      <div class="pkg-lightbox__top">
+        <span class="pkg-lightbox__counter" id="pkg-lightbox-counter">1 / 4</span>
+        <button type="button" class="pkg-lightbox__close" id="pkg-lightbox-close" aria-label="Close photo gallery">&times;</button>
+      </div>
+      <div class="pkg-lightbox__stage">
+        <button type="button" class="pkg-lightbox__nav pkg-lightbox__nav--prev" id="pkg-lightbox-prev" aria-label="Previous photo">&lsaquo;</button>
+        <img class="pkg-lightbox__img" id="pkg-lightbox-img" src="assets/images/tours/sigiriya-lion-rock.webp" alt="">
+        <button type="button" class="pkg-lightbox__nav pkg-lightbox__nav--next" id="pkg-lightbox-next" aria-label="Next photo">&rsaquo;</button>
+      </div>
+      <p class="pkg-lightbox__caption" id="pkg-lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Slide-Over My Trip Wishlist Drawer -->
+  <div class="wishlist-drawer" id="tours-wishlist-drawer" role="dialog" aria-modal="true" aria-labelledby="wishlist-drawer-title" aria-hidden="true">
+    <div class="wishlist-drawer__backdrop" data-wishlist-close></div>
+    <div class="wishlist-drawer__panel">
+      <div class="wishlist-drawer__header">
+        <div>
+          <span class="dest-eyebrow-sm">PERSONAL SHORTLIST</span>
+          <h2 class="wishlist-drawer__title" id="wishlist-drawer-title">Your Sri Lanka Shortlist</h2>
+        </div>
+        <button class="wishlist-drawer__close" type="button" data-wishlist-close aria-label="Close shortlist">&times;</button>
+      </div>
+      <div class="wishlist-drawer__body">
+        <div class="wishlist-tabs" role="tablist" aria-label="Saved trip items">
+          <button type="button" class="wishlist-tab is-active" data-wishlist-tab="tours" role="tab" aria-selected="true">Saved Tours (<span data-wl-tours-count>0</span>)</button>
+          <button type="button" class="wishlist-tab" data-wishlist-tab="places" role="tab" aria-selected="false">Saved Places (<span data-wl-places-count>0</span>)</button>
+        </div>
+        <div id="wishlist-items-wrap"></div>
+      </div>
+      <div class="wishlist-drawer__footer">
+        <a class="pkg-btn pkg-btn--gold" id="wishlist-quote-cta" href="index.html#book-now">Request Quote for My Shortlist</a>
+        <button class="pkg-btn pkg-btn--whatsapp" id="wishlist-wa-cta" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.94 11.94 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.36 11.96-11.96a11.9 11.9 0 0 0-3.51-8.4z"/></svg>
+          <span id="wishlist-wa-label">Send Shortlist via WhatsApp</span>
+        </button>
+        <button class="wishlist-clear-btn" id="wishlist-clear-btn" type="button">Clear shortlist</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
@@ -397,16 +621,16 @@
           </p>
           <div class="footer-socials" aria-label="Follow Ceylon Voyage Sri Lanka">
             <a class="footer-social-btn" href="index.html#contact" aria-label="Instagram" title="Instagram">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
             </a>
             <a class="footer-social-btn" href="index.html#contact" aria-label="Facebook" title="Facebook">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
             </a>
             <a class="footer-social-btn" href="index.html#contact" aria-label="Tripadvisor" title="Tripadvisor">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="7.5" cy="13.5" r="3.5"/><circle cx="16.5" cy="13.5" r="3.5"/><circle cx="7.5" cy="13.5" r="1" fill="currentColor"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/><path d="M2 10c2.5-2 6-3 10-3s7.5 1 10 3"/></svg>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7.5" cy="13.5" r="3.5"/><circle cx="16.5" cy="13.5" r="3.5"/><circle cx="7.5" cy="13.5" r="1" fill="currentColor"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/><path d="M2 10c2.5-2 6-3 10-3s7.5 1 10 3"/></svg>
             </a>
             <a class="footer-social-btn" href="index.html#contact" aria-label="YouTube" title="YouTube">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg>
             </a>
           </div>
         </div>
@@ -425,11 +649,11 @@
         <div>
           <h3 class="footer-heading">Tour Categories</h3>
           <ul class="footer-links">
-            <li><a href="index.html#round-tours">Sri Lanka Round Tours</a></li>
-            <li><a href="index.html#day-tours">Sri Lanka Day Tours</a></li>
-            <li><a href="index.html#ramayana-tours">Ramayana Tour Packages</a></li>
-            <li><a href="index.html#book-now">Tailor-Made Journeys</a></li>
-            <li><a href="#destinations-faq">Destination FAQs</a></li>
+            <li><a href="tours.html?type=round">Sri Lanka Round Tours</a></li>
+            <li><a href="tours.html?type=day">Sri Lanka Day Tours</a></li>
+            <li><a href="tours.html?category=ramayana">Ramayana Tour Packages</a></li>
+            <li><a href="tours.html?category=east-coast">East Coast Tours</a></li>
+            <li><a href="destinations.html">Explore 39 Destinations</a></li>
           </ul>
         </div>
 
@@ -504,8 +728,11 @@
     </div>
   </footer>
 
+  <div class="tours-toast" id="tours-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/site-config.js?v=1" defer></script>
   <script src="js/main.js?v=30" defer></script>
   <script src="js/tours-data.js?v=1" defer></script>
-  <script src="js/tour-package.js?v=1" defer></script>
+  <script src="js/tour-package.js?v=2" defer></script>
 </body>
 </html>
