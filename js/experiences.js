@@ -144,7 +144,233 @@
       duration: 'Half – full day',
       bestTime: 'May to early September',
       image: 'assets/images/dest-yala.webp',
-      highlights: ['Private 4x4 safari with experienced tracker', 'Iconic sand-rimmed natural willu lakes', 'Prime habitat for leopards, sloth bears & elephants']
+      highlights: ['Private 4x4 safari with experienced tracker', 'Iconic sand-rimmed natural willu lakes', 'Prime habitat for leopards, sloth bears and elephants']
+    },
+    /* --- Official Sri Lanka Travel (srilanka.travel/what-to-do) Experiences --- */
+    {
+      id: 'sun-and-beach',
+      official: true,
+      destination: 'South and East Coast',
+      province: 'Coastal Sri Lanka',
+      title: 'Sun and Beach',
+      type: 'Beaches',
+      tagline: 'Pristine coastlines, golden sands and turquoise waters',
+      cardDesc: 'Follow the calm season from Bentota, Mirissa, and Unawatuna to Nilaveli, Pasikudah, and Arugam Bay.',
+      fullDesc: 'With two alternating monsoon seasons, Sri Lanka offers calm swimming beaches and warm Indian Ocean swells somewhere along its coast every month of the year.',
+      duration: '2–5 days',
+      bestTime: 'Year-round',
+      image: 'assets/images/hero-beach.webp',
+      highlights: ['South coast bays (Nov – Apr): Mirissa, Galle, Bentota', 'East coast coves (May – Sep): Trincomalee, Pasikudah', 'Boutique beachfront villas and sunset dining']
+    },
+    {
+      id: 'sri-lankan-heritage',
+      official: true,
+      destination: 'Cultural Triangle',
+      province: 'Central and North Central',
+      title: 'Sri Lankan Heritage',
+      type: 'Culture and Heritage',
+      tagline: 'Ancient cities, majestic forts and rich history',
+      cardDesc: 'Walk through 2,500 years of stupas, royal gardens, rock caves, and colonial sea ramparts.',
+      fullDesc: 'Connect UNESCO ancient capitals like Anuradhapura, Polonnaruwa, and Sigiriya with Kandy’s royal shrines and Dutch-era Galle Fort in one seamless cultural journey.',
+      duration: '3–5 days',
+      bestTime: 'Year-round',
+      image: 'assets/images/exp-culture.webp',
+      highlights: ['Ancient kingdoms of Anuradhapura and Polonnaruwa', 'Sigiriya Lion Rock and Dambulla Cave Temple', 'Guided heritage walks in Kandy and Galle Fort']
+    },
+    {
+      id: 'adventure-and-sports',
+      official: true,
+      destination: 'Highlands and Coast',
+      province: 'Island-Wide',
+      title: 'Adventure and Sports',
+      type: 'Adventure',
+      tagline: 'Thrilling experiences from white-water rafting to hiking',
+      cardDesc: 'Trek Knuckles mountain ridges, surf east and south coast waves, or raft Kelani River rapids.',
+      fullDesc: 'Swap quiet sightseeing for active days out — from dawn climbs up Adam’s Peak and Horton Plains to kitesurfing in Kalpitiya and white-water rafting in Kitulgala.',
+      duration: 'Half – full day',
+      bestTime: 'Jan – Apr / May – Sep',
+      image: 'assets/images/service-adventure.webp',
+      highlights: ['Knuckles Range, Ella Rock and Adam’s Peak treks', 'Kelani River rafting and canyoning in Kitulgala', 'Surfing, kitesurfing and reef snorkeling']
+    },
+    {
+      id: 'scenic-railways',
+      official: true,
+      destination: 'Kandy to Ella',
+      province: 'Central and Uva Highlands',
+      title: 'Scenic Railways',
+      type: 'Nature',
+      tagline: 'Misty mountain tunnels, stone viaducts and emerald tea slopes',
+      cardDesc: 'Ride one of the world’s most memorable highland train journeys past waterfalls and cloud forests.',
+      fullDesc: 'Step aboard the highland railway from Kandy through Nanu Oya and Haputale to Ella, crossing the Nine Arch Bridge while your private driver meets you with your luggage at the station.',
+      duration: '3–7 hours',
+      bestTime: 'January to April',
+      image: 'assets/images/hero-ella.webp',
+      highlights: ['Reserved scenic train seats arranged in advance', 'Private driver handles luggage between stations', 'Iconic viaducts, tea valleys and misty mountain gaps']
+    },
+    {
+      id: 'river-adventures',
+      official: true,
+      destination: 'Kitulgala and Bentota',
+      province: 'Wet Zone and South Coast',
+      title: 'River Adventures',
+      type: 'Water Sports',
+      tagline: 'Rainforest white-water rapids and tranquil mangrove safaris',
+      cardDesc: 'Choose adrenaline on the Kelani River or a serene morning boat glide along Bentota and Madu rivers.',
+      fullDesc: 'Explore Sri Lanka’s waterways — from Grade 2–3 rafting through Kitulgala’s lush rainforest gorge to peaceful mangrove estuary cruises spotting kingfishers and monitor lizards.',
+      duration: '2–4 hours',
+      bestTime: 'November to April',
+      image: 'assets/images/service-beach.webp',
+      highlights: ['Guided Kelani River white-water rafting', 'Calm Madu and Bentota River mangrove cruises', 'All safety equipment and local guides included']
+    },
+    {
+      id: 'pilgrimage',
+      official: true,
+      destination: 'Sacred Trails',
+      province: 'Island-Wide',
+      title: 'Pilgrimage',
+      type: 'Culture and Heritage',
+      tagline: 'Sacred sites and spiritual journeys across living traditions',
+      cardDesc: 'Experience Buddhist temples, Hindu kovils, mosques, churches, and the revered Ramayana trail.',
+      fullDesc: 'Travel respectfully among Sri Lanka’s living places of worship — from the Sacred Tooth Relic in Kandy and Jaya Sri Maha Bodhi in Anuradhapura to Nallur Kovil and Adam’s Peak.',
+      duration: '1–11 days',
+      bestTime: 'Year-round',
+      image: 'assets/images/dest-kandy.webp',
+      highlights: ['Temple of the Tooth and Anuradhapura sacred tree', 'Respectful Ramayana heritage itineraries', 'Guidance on temple etiquette and ceremony timings']
+    },
+    {
+      id: 'ayurveda',
+      official: true,
+      destination: 'Beruwala and Central Hills',
+      province: 'Island-Wide',
+      title: 'Ayurveda',
+      type: 'Wellness',
+      tagline: 'Ancient healing for body and mind',
+      cardDesc: 'Unwind with authentic herbal therapies, doctor-guided retreats, and restorative natural oils.',
+      fullDesc: 'Rooted in millennia of island tradition, Sri Lankan Ayurveda pairs personal consultations with herbal steam baths, warm oil massages, and balanced tropical cuisine in peaceful retreats.',
+      duration: 'Half day – 7 days',
+      bestTime: 'Year-round',
+      image: 'assets/images/service-hotels.webp',
+      highlights: ['Authentic herbal therapies and oil treatments', 'Certified Ayurveda retreat recommendations', 'Peaceful coastal and highland sanctuary stays']
+    },
+    {
+      id: 'spa-and-wellness',
+      official: true,
+      destination: 'Coastal and Hill Retreats',
+      province: 'Island-Wide',
+      title: 'Spa and Wellness',
+      type: 'Wellness',
+      tagline: 'Rejuvenate at tranquil boutique wellness sanctuaries',
+      cardDesc: 'Balance active island touring with sunrise yoga, sound healing, and serene spa afternoons.',
+      fullDesc: 'Pause between heritage climbs and safaris with curated yoga pavilions, mineral hydrotherapy, and quiet garden spas tucked along the southern coast and misty central hills.',
+      duration: '2 hours – full day',
+      bestTime: 'Year-round',
+      image: 'assets/images/dest-nuwara-eliya.webp',
+      highlights: ['Boutique resort spas and private yoga sessions', 'Restorative recovery after hiking or safaris', 'Calm garden and oceanfront settings']
+    },
+    {
+      id: 'eco-tourism',
+      official: true,
+      destination: 'Sinharaja and Knuckles',
+      province: 'Protected Reserves',
+      title: 'Eco Tourism',
+      type: 'Nature',
+      tagline: 'Sustainable travel through primary rainforests and lagoons',
+      cardDesc: 'Walk with local naturalists in UNESCO biosphere reserves, bird sanctuaries, and village farms.',
+      fullDesc: 'Experience Sri Lanka responsibly — supporting community-led village walks, conservation-minded eco-lodges, and guided wildlife outings that protect fragile island ecosystems.',
+      duration: 'Half day – 2 days',
+      bestTime: 'January to April',
+      image: 'assets/images/dest-yala.webp',
+      highlights: ['Sinharaja Rainforest and Knuckles eco-treks', 'Community-led village and organic farm visits', 'Responsible low-impact wildlife tracking']
+    },
+    {
+      id: 'shopping',
+      official: true,
+      destination: 'Colombo, Kandy and Galle',
+      province: 'Urban and Heritage Centres',
+      title: 'Shopping',
+      type: 'Culture and Heritage',
+      tagline: 'Vibrant markets, contemporary boutiques and local treasures',
+      cardDesc: 'Browse handloom textiles, design-led boutiques in Galle Fort, and bustling spice bazaars.',
+      fullDesc: 'From Colombo’s contemporary fashion houses and Odel/Barefoot galleries to Kandy’s lively central market and Galle Fort’s independent ateliers, bring home authentic island craftsmanship.',
+      duration: '2–4 hours',
+      bestTime: 'Year-round',
+      image: 'assets/images/service-transfers.webp',
+      highlights: ['Curated stops with zero pressure commissions', 'Handloom textiles, art and Ceylon tea boutiques', 'Historic Pettah and Kandy market walks']
+    },
+    {
+      id: 'night-life',
+      official: true,
+      destination: 'Colombo and South Coast',
+      province: 'Western and Southern Coast',
+      title: 'Night Life',
+      type: 'Culture and Heritage',
+      tagline: 'Festivals, live music and vibrant oceanfront evenings',
+      cardDesc: 'Enjoy Colombo rooftop lounges, sunset beach bars in Mirissa and Hiriketiya, and cultural shows.',
+      fullDesc: 'Unwind after sunset with ocean-breeze cocktails along the southern bays, live acoustic music in Weligama and Arugam Bay, or skyline lounges and fine dining in Colombo.',
+      duration: 'Evening',
+      bestTime: 'Year-round',
+      image: 'assets/images/dest-mirissa.webp',
+      highlights: ['Colombo rooftop bars and harbourfront dining', 'Laid-back beach sunsets in Mirissa and Hiriketiya', 'Traditional Kandyan cultural evening performances']
+    },
+    {
+      id: 'buy-gemstone',
+      official: true,
+      destination: 'Ratnapura and Galle',
+      province: 'Sabaragamuwa and South',
+      title: 'Ceylon Gemstones',
+      type: 'Culture and Heritage',
+      tagline: 'Island of gems — blue sapphires and fine lapidary craft',
+      cardDesc: 'Learn how authentic Ceylon sapphires are mined, cut, and certified with trusted local experts.',
+      fullDesc: 'Discover Sri Lanka’s centuries-old gem heritage in Ratnapura’s river valleys and certified Galle boutiques, observing traditional cutting workshops and official gemological grading.',
+      duration: '1–3 hours',
+      bestTime: 'Year-round',
+      image: 'assets/images/dest-galle.webp',
+      highlights: ['Authentic Ceylon sapphire heritage tours', 'Traditional gem-cutting demonstrations', 'Guidance on certified, reputable gem dealers']
+    },
+    {
+      id: 'dining',
+      official: true,
+      destination: 'Island-Wide',
+      province: 'Culinary Sri Lanka',
+      title: 'Dining and Local Cuisine',
+      type: 'Culture and Heritage',
+      tagline: 'Flavours of authentic Sri Lankan home cooking and coastal fare',
+      cardDesc: 'Savour wood-fired curries, crispy hoppers, fresh lagoon crab, and fragrant spice-laden feasts.',
+      fullDesc: 'Taste the island region by region — from Jaffna crab curry and Kandy rice-and-curry spreads to southern coastal seafood grills and hands-on village cooking classes.',
+      duration: '1–3 hours',
+      bestTime: 'Year-round',
+      image: 'assets/images/exp-food.webp',
+      highlights: ['Private home-hosted rice and curry experiences', 'Hoppers, kottu roti and coastal seafood dining', 'Optional hands-on spice and cooking workshops']
+    },
+    {
+      id: 'tourist-shops',
+      official: true,
+      destination: 'Kandy, Galle and Colombo',
+      province: 'Craft Centres',
+      title: 'Tourist Shops and Crafts',
+      type: 'Culture and Heritage',
+      tagline: 'Curated souvenirs, batik, masks and handmade local crafts',
+      cardDesc: 'Find hand-painted Ambalangoda masks, vibrant batik silks, brassware, and single-origin teas.',
+      fullDesc: 'Visit authentic artisan studios crafting traditional wooden Raksha masks, hand-dyed batik fabrics, lacquered woodware, and finely packaged Ceylon teas direct from highland estates.',
+      duration: '1–2 hours',
+      bestTime: 'Year-round',
+      image: 'assets/images/raksha-mask-gold.webp',
+      highlights: ['Traditional Ambalangoda mask-carving workshops', 'Hand-painted batik and woven dumbara textiles', 'Direct-from-estate Ceylon tea tins and spices']
+    },
+    {
+      id: 'spice-gardens',
+      official: true,
+      destination: 'Matale and Southern Coast',
+      province: 'Central and Southern Sri Lanka',
+      title: 'Spice Gardens',
+      type: 'Wellness',
+      tagline: 'Fragrant trails through cinnamon, cardamom and nutmeg',
+      cardDesc: 'Walk shaded gardens learning how Ceylon’s famed spices are grown, harvested, and used.',
+      fullDesc: 'Stroll beneath towering pepper vines, true Ceylon cinnamon trees, cloves, and vanilla orchids with knowledgeable growers sharing traditional culinary and herbal uses.',
+      duration: '1–2 hours',
+      bestTime: 'Year-round',
+      image: 'assets/images/service-private-tours.webp',
+      highlights: ['True Ceylon cinnamon peeling demonstrations', 'Guided walk among cardamom, clove and nutmeg', 'Relaxed stop along the Kandy–Sigiriya route']
     }
   ];
 
@@ -163,7 +389,10 @@
 
   function renderGroups() {
     if (!container) return;
-    container.innerHTML = EXPERIENCES.map((exp) => `
+    const destExps = EXPERIENCES.filter((exp) => !exp.official);
+    const officialExps = EXPERIENCES.filter((exp) => exp.official);
+
+    const destHtml = destExps.map((exp) => `
       <div class="exp-group" id="${exp.id}">
         <div class="exp-group__header">
           <div>
@@ -210,6 +439,58 @@
         </div>
       </div>
     `).join('');
+
+    const officialHtml = `
+      <div class="exp-group" id="official-experiences">
+        <div class="exp-group__header">
+          <div>
+            <div class="exp-group__province">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>Official Sri Lanka Experiences</span>
+            </div>
+            <h2 class="exp-group__title">Every Way to Experience Sri Lanka</h2>
+          </div>
+          <a class="exp-group__guide" href="index.html#book-now">
+            <span>Build a Custom Route</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="exp-group__grid">
+          ${officialExps.map((exp) => `
+            <article class="exp-photo-card" id="${exp.id}" data-exp-id="${exp.id}" tabindex="0" role="button" aria-label="View details for ${exp.title}">
+              <img class="exp-photo-card__img" src="${exp.image}" alt="${exp.title} in Sri Lanka" width="640" height="780" loading="lazy">
+              <div class="exp-photo-card__scrim" aria-hidden="true"></div>
+
+              <div class="exp-photo-card__top">
+                <span class="exp-type-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>${exp.type}</span>
+                </span>
+              </div>
+
+              <div class="exp-photo-card__bottom">
+                <h3 class="exp-photo-card__title">${exp.title}</h3>
+                <p class="exp-photo-card__tagline">${exp.tagline}</p>
+                ${exp.cardDesc ? `<p class="exp-photo-card__desc">${exp.cardDesc}</p>` : ''}
+                <dl class="exp-photo-card__meta">
+                  <div>
+                    <dt>Duration</dt>
+                    <dd>${exp.duration}</dd>
+                  </div>
+                  <div>
+                    <dt>Best Time</dt>
+                    <dd>${exp.bestTime}</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      </div>
+    `;
+
+    container.innerHTML = destHtml + officialHtml;
   }
 
   function openModal(id) {
