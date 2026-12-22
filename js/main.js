@@ -968,6 +968,78 @@
         'May – Sep: Ideal for Trincomalee, Pasikudah & Arugam Bay surf',
         'Private transfers make combining highlands and beaches effortless'
       ]
+    },
+    'news-digital-innovation': {
+      title: 'Empowering Sri Lanka’s Tourism Industry Through Digital Innovation',
+      duration: 'Tourism News • Nov 16, 2026',
+      route: 'Source: srilanka.travel/tourism-news',
+      image: 'assets/images/service-transfers.webp',
+      summary: 'The Sri Lanka Tourism Promotion Bureau (SLTPB) and Aleph strengthened their partnership to drive Sri Lanka’s global tourism growth through Google’s digital platforms, helping international travellers discover the island more easily.',
+      highlights: [
+        'Published by Sri Lanka Tourism Promotion Bureau',
+        'Focused on digital innovation and international travel reach',
+        'Read the full release on srilanka.travel/tourism-news'
+      ]
+    },
+    'news-jata-tokyo': {
+      title: 'Sri Lanka Showcases Diverse Experiences at JATA Tourism Expo 2026',
+      duration: 'Tourism News • Oct 6, 2026',
+      route: 'Tokyo, Japan • Source: srilanka.travel/tourism-news',
+      image: 'assets/images/hero-sigiriya.webp',
+      summary: 'Sri Lanka Tourism showcased the island’s heritage sites, hill-country railways, wildlife parks, Ayurveda wellness, and golden beaches at JATA Tourism Expo 2026 in Tokyo.',
+      highlights: [
+        'Featured Sri Lanka’s cultural, nature, and coastal diversity',
+        'Strengthened travel-trade ties with Japanese visitors',
+        'Read the full release on srilanka.travel/tourism-news'
+      ]
+    },
+    'news-anz-roadshow': {
+      title: 'Strengthening Trade Partnerships in Australia and New Zealand',
+      duration: 'Tourism News • Oct 1, 2026',
+      route: 'Australia & New Zealand • Source: srilanka.travel/tourism-news',
+      image: 'assets/images/hero-beach.webp',
+      summary: 'Sri Lankan tourism delegates engaged over 250 Australian and New Zealand travel agents across a landmark five-city B2B roadshow showcasing private tours, coastal holidays, and cultural routes.',
+      highlights: [
+        'Five-city networking series across Australia and New Zealand',
+        'Connected local Sri Lankan operators with 250+ travel agents',
+        'Read the full release on srilanka.travel/tourism-news'
+      ]
+    },
+    'news-sichuan': {
+      title: 'Deputy Tourism Minister Joins Sichuan University 130th Anniversary',
+      duration: 'Tourism News • Sep 30, 2026',
+      route: 'Source: srilanka.travel/tourism-news',
+      image: 'assets/images/dest-kandy.webp',
+      summary: 'Deputy Tourism Minister Prof. Ruwan Ranasinghe participated as a key special guest at the 130th anniversary celebrations of Sichuan University, highlighting educational and cultural tourism cooperation.',
+      highlights: [
+        'Official representation by Sri Lanka’s Deputy Tourism Minister',
+        'Deepened tourism and cultural exchange initiatives',
+        'Read the full release on srilanka.travel/tourism-news'
+      ]
+    },
+    'news-iftm-paris': {
+      title: 'Sri Lanka Showcases Its Tourism Potential at IFTM Paris 2026',
+      duration: 'Tourism News • Sep 30, 2026',
+      route: 'Paris, France • Source: srilanka.travel/tourism-news',
+      image: 'assets/images/dest-galle.webp',
+      summary: 'Sri Lanka made a strong impression at the International French Travel Market (IFTM) in Paris, presenting diverse holiday experiences alongside 36 prominent Sri Lankan tourism companies.',
+      highlights: [
+        '36 Sri Lankan tourism companies represented in Paris',
+        'Highlighted sustainable, cultural, and boutique travel',
+        'Read the full release on srilanka.travel/tourism-news'
+      ]
+    },
+    'news-wtd-2026': {
+      title: 'World Tourism Day 2026: Digital Transformation and AI in Tourism',
+      duration: 'Tourism News • Sep 28, 2026',
+      route: 'Colombo, Sri Lanka • Source: srilanka.travel/tourism-news',
+      image: 'assets/images/dest-nuwara-eliya.webp',
+      summary: 'The Sri Lanka Tourism Development Authority (SLTDA) hosted the National Celebration of World Tourism Day 2026 at the Taj Samudra, Colombo, under the theme “Digital Agenda and Artificial Intelligence to Redesign Tourism.”',
+      highlights: [
+        'Hosted nationally by SLTDA in Colombo',
+        'Explored smart travel, AI, and digital guest experiences',
+        'Read the full release on srilanka.travel/tourism-news'
+      ]
     }
   };
 
