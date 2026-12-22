@@ -3948,3 +3948,74 @@ section[id] {
     transform: none !important;
   }
 }
+
+/* ==========================================================================
+   Authentic Payment Brand Cards (Footer We Accept Bar)
+   ========================================================================== */
+.footer-payments {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+}
+
+.footer-payments__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
+.footer-payments__note {
+  font-size: 0.78rem;
+  color: rgba(250, 248, 245, 0.68);
+  letter-spacing: 0.02em;
+}
+
+.footer-payments__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pay-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  min-width: 56px;
+  padding: 0 0.65rem;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pay-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.24);
+}
+
+.pay-card--amex {
+  background: #006FCF;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.pay-card--apple {
+  background: #000000;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.pay-card--bank {
+  gap: 0.4rem;
+  padding: 0 0.8rem;
+  background: rgba(200, 155, 60, 0.14);
+  border: 1px solid rgba(200, 155, 60, 0.45);
+  color: #f3d792;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
