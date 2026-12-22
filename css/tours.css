@@ -4063,3 +4063,22 @@
     animation: none !important;
   }
 }
+
+/* Dual-Dancer Layered Showcase (Naga Raksha + Kandyan Ves Dancer) */
+.pkg-cutout-pair {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+}
+
+.pkg-cutout-pair.is-dual .pkg-cutout-img {
+  width: 58% !important;
+  max-width: 240px !important;
+  margin-inline: -16px;
+}
+
+.pkg-cutout-pair.is-dual .pkg-cutout-img--second {
+  animation-delay: -2.2s;
+  z-index: 2;
+}

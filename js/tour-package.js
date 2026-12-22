@@ -429,6 +429,13 @@
     } else {
       src = 'assets/images/cutout-raksha-dancer.png?v=1';
       alt = 'Traditional Sri Lankan Naga Raksha dancer';
+      const img2 = document.getElementById('pkg-cutout-img-2');
+      const pair = document.getElementById('pkg-cutout-pair');
+      if (img2 && pair) {
+        img2.src = 'assets/images/cutout-ves-dancer.png?v=1';
+        img2.hidden = false;
+        pair.classList.add('is-dual');
+      }
     }
     cutoutImg.src = src;
     cutoutImg.alt = alt;
