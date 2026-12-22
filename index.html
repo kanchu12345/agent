@@ -66,7 +66,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="preload" as="image" href="assets/images/hero-sigiriya.webp" type="image/webp">
-  <link rel="stylesheet" href="css/styles.css?v=66">
+  <link rel="stylesheet" href="css/styles.css?v=67">
   <link rel="stylesheet" href="css/cms-editor.css?v=1">
 </head>
 <body>
@@ -465,16 +465,17 @@
          HERO SECTION (Verified & Locked)
          =================================================================== -->
     <section class="hero" id="home" aria-label="Welcome to Ceylon Voyage Sri Lanka">
-      <div class="hero-slides" aria-live="polite">
-        <div class="hero-slide is-active" aria-hidden="false">
-          <img src="assets/images/hero-sigiriya.webp" alt="Sigiriya Rock Fortress rising above tropical jungle at golden sunrise" width="1600" height="900" fetchpriority="high">
-        </div>
-        <div class="hero-slide" aria-hidden="true">
-          <img src="assets/images/hero-ella.webp" alt="Nine Arch Bridge in Ella surrounded by emerald tea estates" width="1600" height="900" loading="lazy">
-        </div>
-        <div class="hero-slide" aria-hidden="true">
-          <img src="assets/images/hero-beach.webp" alt="Pristine southern Sri Lankan tropical beach with coconut palms at sunset" width="1600" height="900" loading="lazy">
-        </div>
+      <div class="hero-slides" aria-hidden="true">
+        <video
+          class="hero-video-bg"
+          src="https://www.srilanka.travel/videos/hero.mp4"
+          poster="assets/images/hero-sigiriya.webp"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+        ></video>
       </div>
       <div class="hero-overlay" aria-hidden="true"></div>
 
@@ -497,14 +498,6 @@
             <span>Plan Tailor-Made Tour</span>
             <span class="pill-btn__icon" aria-hidden="true">&rarr;</span>
           </a>
-        </div>
-
-        <div class="hero-bottom-controls">
-          <div class="hero-dots" role="tablist" aria-label="Hero showcase slides">
-            <button class="hero-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Sigiriya slide"></button>
-            <button class="hero-dot" type="button" role="tab" aria-selected="false" aria-label="Ella slide"></button>
-            <button class="hero-dot" type="button" role="tab" aria-selected="false" aria-label="Beach slide"></button>
-          </div>
         </div>
       </div>
 
