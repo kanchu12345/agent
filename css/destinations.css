@@ -2123,3 +2123,30 @@
     order: 1;
   }
 }
+
+/* FAQ Aside Travel Planner Portrait */
+.dest-faq-advisor {
+  margin-top: 1.75rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+.dest-faq-advisor img {
+  display: block;
+  width: min(100%, 330px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 28px rgba(15, 44, 35, 0.12));
+}
+
+@media (max-width: 900px) {
+  .dest-faq-advisor {
+    justify-content: center;
+    margin-top: 1.25rem;
+  }
+
+  .dest-faq-advisor img {
+    width: min(100%, 260px);
+  }
+}
