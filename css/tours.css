@@ -3603,3 +3603,239 @@
   color: #f3d792;
   line-height: 1;
 }
+
+/* ==========================================================================
+   v7 Luxury Card Refinement: Journey Plan Cards & Sticky Emerald Quote Card
+   ========================================================================== */
+.pkg-step-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem 1.55rem 1.55rem;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%) !important;
+  border-radius: 1.15rem !important;
+  border: 1px solid rgba(200, 155, 60, 0.24) !important;
+  box-shadow: 0 12px 30px rgba(15, 44, 35, 0.05), 0 2px 6px rgba(15, 44, 35, 0.03) !important;
+  overflow: hidden;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.pkg-step-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #0F2C23 0%, #C89B3C 100%);
+  opacity: 0.78;
+}
+
+.pkg-step-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(200, 155, 60, 0.62) !important;
+  box-shadow: 0 20px 44px rgba(15, 44, 35, 0.1) !important;
+}
+
+.pkg-step-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.pkg-step-card .pkg-day__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.34rem 0.85rem;
+  border-radius: 999px !important;
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: #0F2C23 !important;
+  color: #f3d792 !important;
+  flex-shrink: 0;
+}
+
+.pkg-step-card__drive {
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 68%;
+}
+
+.pkg-step-card__title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.24rem;
+  font-weight: 600;
+  line-height: 1.28;
+  color: #0F2C23;
+}
+
+.pkg-step-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.pkg-step-chips span {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px !important;
+  font-size: 0.71rem;
+  font-weight: 600;
+  background: #F6F1E6 !important;
+  border: 1px solid rgba(200, 155, 60, 0.28) !important;
+  color: #0F2C23 !important;
+}
+
+.pkg-step-card__desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: #46525e;
+}
+
+/* Sticky Emerald Luxury Quote Card */
+.pkg-quote-card {
+  position: relative;
+  background: radial-gradient(circle at top right, rgba(200, 155, 60, 0.18) 0%, rgba(15, 44, 35, 0) 58%), #0F2C23 !important;
+  color: #FAF8F5 !important;
+  border-radius: 1.4rem !important;
+  border: 1px solid rgba(200, 155, 60, 0.48) !important;
+  padding: 2rem 1.8rem !important;
+  box-shadow: 0 24px 54px rgba(15, 44, 35, 0.26) !important;
+}
+
+.pkg-quote-card__eyebrow {
+  display: inline-block;
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e7c97e !important;
+  margin-bottom: 0.45rem;
+}
+
+.pkg-quote-card__title {
+  margin: 0 0 0.55rem !important;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.72rem !important;
+  font-weight: 600;
+  color: #FFFFFF !important;
+}
+
+.pkg-quote-card__note {
+  margin: 0 0 1.25rem !important;
+  font-size: 0.87rem;
+  line-height: 1.6;
+  color: rgba(250, 248, 245, 0.8) !important;
+}
+
+.pkg-tier-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.42rem;
+  padding: 1rem 1.15rem !important;
+  margin-bottom: 1.25rem !important;
+  border-radius: 0.95rem !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(200, 155, 60, 0.45) !important;
+}
+
+.pkg-price-num {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2rem !important;
+  font-weight: 600;
+  color: #f3d792 !important;
+  line-height: 1;
+}
+
+.pkg-tiers {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 0.58rem !important;
+  margin-bottom: 1.35rem !important;
+}
+
+.pkg-tier-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.68rem 0.75rem !important;
+  border-radius: 0.75rem !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 0.78rem !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  transition: all 0.22s ease !important;
+}
+
+.pkg-tier-btn:hover {
+  border-color: rgba(200, 155, 60, 0.75) !important;
+  background: rgba(200, 155, 60, 0.16) !important;
+}
+
+.pkg-tier-btn.is-active {
+  background: linear-gradient(135deg, #D4AA4C 0%, #B98B2E 100%) !important;
+  border-color: #D4AA4C !important;
+  color: #0F2C23 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 6px 16px rgba(200, 155, 60, 0.32) !important;
+}
+
+.pkg-quote-actions {
+  display: grid !important;
+  gap: 0.72rem !important;
+}
+
+.pkg-quote-actions .pkg-btn {
+  width: 100% !important;
+  padding: 0.92rem 1.25rem !important;
+  border-radius: 999px !important;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease !important;
+}
+
+.pkg-quote-actions .pkg-btn--gold {
+  background: linear-gradient(135deg, #D4AA4C 0%, #C09132 100%) !important;
+  color: #0F2C23 !important;
+  box-shadow: 0 10px 24px rgba(200, 155, 60, 0.34) !important;
+}
+
+.pkg-quote-actions .pkg-btn--ghost {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.36) !important;
+  color: #FFFFFF !important;
+}
+
+.pkg-quote-actions .pkg-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border-color: #e7c97e !important;
+}
+
+.pkg-sidebar-trust {
+  margin: 1.15rem 0 0 !important;
+  padding-top: 0.95rem !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+  font-size: 0.75rem !important;
+  color: rgba(250, 248, 245, 0.76) !important;
+  text-align: center;
+  line-height: 1.55;
+}
