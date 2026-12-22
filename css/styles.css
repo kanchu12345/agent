@@ -4201,3 +4201,94 @@ section[id] {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Header Language Translator Pill & Clean Google Translate Banner Suppression
+   ========================================================================== */
+.cv-lang-nav-item {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.35rem;
+}
+
+.cv-lang-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.36rem 0.68rem;
+  border-radius: 999px;
+  border: 1px solid rgba(200, 155, 60, 0.55);
+  background: rgba(15, 44, 35, 0.52);
+  color: #f3d792;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.cv-lang-pill:hover {
+  background: rgba(200, 155, 60, 0.18);
+  border-color: #f3d792;
+}
+
+.cv-lang-icon {
+  flex-shrink: 0;
+  color: #f3d792;
+}
+
+.cv-lang-select {
+  background: transparent;
+  border: none;
+  color: #FFFFFF;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  max-width: 78px;
+  cursor: pointer;
+  outline: none;
+}
+
+.cv-lang-select option {
+  background: #0F2C23;
+  color: #FFFFFF;
+}
+
+.cv-lang-mobile-wrap {
+  margin-bottom: 0.85rem;
+}
+
+.cv-lang-pill--mobile {
+  width: 100%;
+  justify-content: center;
+  padding: 0.65rem 1rem;
+}
+
+.cv-lang-pill--mobile .cv-lang-select {
+  max-width: none;
+  font-size: 0.82rem;
+}
+
+/* Hide Google Translate top banner bar cleanly */
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+body > .skiptranslate,
+iframe.skiptranslate {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+}
+
+body {
+  top: 0 !important;
+  position: static !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover,
+#goog-gt-tt {
+  display: none !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
