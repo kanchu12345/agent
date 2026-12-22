@@ -741,18 +741,26 @@
 /* Single restrained tag on photo — photography breathes */
 .tour-card__tag {
   position: absolute;
-  bottom: 0.75rem;
-  left: 0.75rem;
-  padding: 0.28rem 0.65rem;
-  border-radius: var(--cv-radius-xs);
+  top: 0.85rem;
+  bottom: auto !important;
+  left: 0.85rem;
+  right: auto !important;
+  width: fit-content;
+  height: auto;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.72rem;
+  border-radius: 999px;
   font-size: 0.69rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   background: rgba(15, 44, 35, 0.9);
-  color: var(--cv-ivory);
+  color: #f3d792;
   font-variant-numeric: tabular-nums;
+  line-height: 1.2;
   pointer-events: none;
+  z-index: 2;
 }
 
 .tour-card__body {
