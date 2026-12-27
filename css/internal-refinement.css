@@ -1,0 +1,93 @@
+/* ==========================================================================
+   CEYLON VOYAGE SRI LANKA — Phase F.3 Internal Pages Design Refinement
+   Loaded ONLY on the 7 internal pages (never on index.html).
+   Preserves 100% of existing layouts, section order, images, SEO & CMS:
+   Emerald #0F2C23 | Ivory #FAF7F2 | Gold #C89B3C
+   ========================================================================== */
+
+/* 1. Editorial Typography Harmony (Playfair Display + Plus Jakarta Sans) */
+main h1 {
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+main h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  letter-spacing: -0.012em;
+  line-height: 1.16;
+  text-wrap: balance;
+}
+
+main p {
+  line-height: 1.7;
+}
+
+main .dest-intro__lead,
+main .topic-parallel__lead,
+main .about-copy,
+main .ct-lead {
+  max-width: 64ch;
+  line-height: 1.72;
+}
+
+/* 2. Fixed-Header Anchor Clearance & Section Rhythm */
+main > section {
+  scroll-margin-top: 84px;
+}
+
+/* 3. Card Consistency & Image Framing */
+main .tour-card,
+main .dest-card,
+main .exp-photo-card {
+  display: flex;
+  flex-direction: column;
+}
+
+main .tour-card__media img,
+main .dest-card img,
+main .exp-photo-card img,
+main .blog-card img {
+  object-fit: cover;
+  object-position: center;
+}
+
+main .tour-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+main .tour-card__footer {
+  margin-top: auto;
+}
+
+/* 4. Accessible Gold Focus Polish for Forms & Buttons */
+main input:focus-visible,
+main select:focus-visible,
+main textarea:focus-visible,
+main button:focus-visible,
+main a:focus-visible {
+  outline: 2px solid #C89B3C;
+  outline-offset: 2px;
+}
+
+/* 5. Mobile Safety (1440 / 1366 / 768 / 390 / 360px) */
+html, body {
+  overflow-x: clip;
+}
+
+@media (max-width: 768px) {
+  main p {
+    line-height: 1.66;
+  }
+
+  main .topic-sub-pills {
+    gap: 0.42rem;
+  }
+}
+
+@media (max-width: 390px) {
+  main .sl-hero__polaroids {
+    max-width: 100%;
+  }
+}

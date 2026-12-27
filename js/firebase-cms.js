@@ -49,11 +49,30 @@ isAnalyticsSupported()
   .catch(() => {});
 
 const CMS_PAGE_KEY = (() => {
-  const path = (window.location.pathname || '').toLowerCase();
-  if (path.includes('destinations')) return 'destinations';
-  if (path.includes('things-to-do')) return 'things_to_do';
-  if (path.includes('blog')) return 'blog';
-  return 'homepage';
+  const rawPath = (window.location.pathname || '/').toLowerCase();
+  const fileName = rawPath.split('/').pop() || '';
+  if (fileName === '' || fileName === 'index.html' || fileName === 'index') return 'homepage';
+  if (fileName.includes('destinations')) return 'destinations';
+  if (fileName.includes('things-to-do')) return 'things_to_do';
+  if (fileName.includes('blog')) return 'blog';
+  if (fileName.includes('about')) return 'about';
+  if (fileName.includes('contact')) return 'contact';
+  if (fileName.includes('tour-package')) {
+    const params = new URLSearchParams(window.location.search || '');
+    const slug = (params.get('slug') || 'default')
+      .toLowerCase()
+      .replace(/[^a-z0-9_-]/g, '_')
+      .slice(0, 80);
+    return `tour_package__${slug}`;
+  }
+  if (fileName.includes('tours')) return 'tours';
+  // Safe isolated key for any future page — never overwrite 'homepage'
+  const safeKey = fileName
+    .replace(/\.html?$/i, '')
+    .replace(/[^a-z0-9_-]/g, '_')
+    .replace(/_+/g, '_')
+    .replace(/^_|_$/g, '') || 'unknown_page';
+  return `page__${safeKey}`;
 })();
 
 const CMS_DOC_REF = doc(db, 'site_content', CMS_PAGE_KEY);
@@ -108,31 +127,61 @@ let currentUser = null;
 let firebaseConnected = false;
 let activeImageKey = null;
 
+function computeStableCmsKey(el, prefix, fallbackIndex) {
+  const explicit = el.getAttribute('data-cms-id');
+  if (explicit && explicit.trim()) {
+    return `${prefix}_id_${explicit.trim().replace(/[^a-zA-Z0-9_-]/g, '_')}`;
+  }
+  if (el.id && el.id.trim()) {
+    return `${prefix}_el_${el.id.trim().replace(/[^a-zA-Z0-9_-]/g, '_')}`;
+  }
+  const section = el.closest('section[id], header, footer, main');
+  const scope = section
+    ? (section.id ? section.id : section.tagName.toLowerCase())
+    : 'doc';
+  const tag = el.tagName.toLowerCase();
+  const safeScope = scope.replace(/[^a-zA-Z0-9_-]/g, '_');
+  const scopedSiblings = section
+    ? Array.from(section.querySelectorAll(tag)).indexOf(el) + 1
+    : fallbackIndex;
+  return `${prefix}_${safeScope}_${tag}_${scopedSiblings}`;
+}
+
 function indexEditableElements() {
   const seenText = new Set();
+  const usedTextKeys = new Set();
   let tIdx = 0;
   document.querySelectorAll(TEXT_SELECTOR).forEach((el) => {
     if (seenText.has(el)) return;
     if (el.closest('#package-modal, .cms-toolbar, .cms-modal, .mobile-drawer')) return;
     seenText.add(el);
     tIdx += 1;
-    const key = `text_${tIdx}`;
+    const legacyKey = `text_${tIdx}`;
+    let key = computeStableCmsKey(el, 'text', tIdx);
+    if (usedTextKeys.has(key)) key = `${key}_${tIdx}`;
+    usedTextKeys.add(key);
     el.setAttribute('data-cms-text', key);
+    el.setAttribute('data-cms-legacy-key', legacyKey);
     defaultSnapshot.texts[key] = el.innerHTML;
-    editableTextNodes.push({ key, el });
+    editableTextNodes.push({ key, legacyKey, el });
   });
 
+  const usedImgKeys = new Set();
   let iIdx = 0;
   document.querySelectorAll('img').forEach((img) => {
     if (img.closest('#package-modal, .cms-modal')) return;
     iIdx += 1;
-    const key = `img_${iIdx}`;
+    const legacyKey = `img_${iIdx}`;
+    let key = computeStableCmsKey(img, 'img', iIdx);
+    if (usedImgKeys.has(key)) key = `${key}_${iIdx}`;
+    usedImgKeys.add(key);
     img.setAttribute('data-cms-img', key);
+    img.setAttribute('data-cms-legacy-img-key', legacyKey);
     defaultSnapshot.images[key] = {
       src: img.getAttribute('src') || '',
       alt: img.getAttribute('alt') || `Image ${iIdx}`
     };
-    editableImgNodes.push({ key, el: img });
+    editableImgNodes.push({ key, legacyKey, el: img });
   });
 }
 
@@ -144,19 +193,21 @@ function applyDataToDOM(data) {
   const texts = data.texts || {};
   const images = data.images || {};
 
-  editableTextNodes.forEach(({ key, el }) => {
-    if (Object.prototype.hasOwnProperty.call(texts, key) && typeof texts[key] === 'string') {
-      if (document.activeElement !== el) {
-        el.innerHTML = texts[key];
-      }
+  editableTextNodes.forEach(({ key, legacyKey, el }) => {
+    const val = Object.prototype.hasOwnProperty.call(texts, key)
+      ? texts[key]
+      : (Object.prototype.hasOwnProperty.call(texts, legacyKey) ? texts[legacyKey] : undefined);
+    if (typeof val === 'string' && document.activeElement !== el) {
+      el.innerHTML = val;
     }
   });
 
-  editableImgNodes.forEach(({ key, el }) => {
-    if (images[key] && images[key].src) {
-      el.setAttribute('src', images[key].src);
-      if (typeof images[key].alt === 'string') {
-        el.setAttribute('alt', images[key].alt);
+  editableImgNodes.forEach(({ key, legacyKey, el }) => {
+    const imgData = images[key] || images[legacyKey];
+    if (imgData && imgData.src) {
+      el.setAttribute('src', imgData.src);
+      if (typeof imgData.alt === 'string') {
+        el.setAttribute('alt', imgData.alt);
       }
     }
   });
@@ -249,8 +300,8 @@ function injectEditorUI() {
         <img class="cms-preview-img" id="cms-img-preview" src="" alt="Selected image preview">
 
         <div class="cms-field">
-          <label class="cms-label" for="cms-img-file">Upload New Image (Device / Firebase Storage)</label>
-          <input class="cms-input" type="file" id="cms-img-file" accept="image/*">
+          <label class="cms-label" for="cms-img-file">Upload New Image (WebP, JPEG, or PNG — max 5 MB)</label>
+          <input class="cms-input" type="file" id="cms-img-file" accept="image/webp,image/jpeg,image/png">
         </div>
 
         <div class="cms-field">
@@ -388,6 +439,15 @@ function openImageModal(imgKey) {
   if (modal) modal.classList.add('is-open');
 }
 
+function escapeHtmlAttr(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 function populateAllImagesGrid() {
   const grid = document.getElementById('cms-images-grid');
   if (!grid) return;
@@ -399,9 +459,9 @@ function populateAllImagesGrid() {
     const card = document.createElement('div');
     card.className = 'cms-img-card';
     card.innerHTML = `
-      <img src="${src}" alt="${alt}">
+      <img src="${escapeHtmlAttr(src)}" alt="${escapeHtmlAttr(alt)}">
       <div class="cms-img-card__meta">
-        <span class="cms-img-card__name" title="${alt}">${alt || key}</span>
+        <span class="cms-img-card__name" title="${escapeHtmlAttr(alt)}">${escapeHtmlAttr(alt || key)}</span>
         <button class="cms-btn cms-btn--ocean" type="button" style="min-height:30px; font-size:0.68rem;">Replace</button>
       </div>
     `;

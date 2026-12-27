@@ -9,12 +9,85 @@
   const tours = window.CV_TOURS || [];
   const params = new URLSearchParams(window.location.search);
   const slug = params.get('slug') || '';
-  const pkg = tours.find((t) => t.slug === slug) || tours[0];
+  const detail = window.CV_TOUR_DETAIL;
+  const pkg = (detail && (!slug || detail.slug === slug))
+    ? detail
+    : (tours.find((t) => t.slug === slug) || tours[0]);
 
   if (!pkg) return;
 
   const cleanAmp = (str) => String(str || '').replace(/\s+&\s+/g, ' and ');
-  document.title = `${cleanAmp(pkg.title)} | Ceylon Voyage Sri Lanka`;
+  const SITE_BASE = 'https://kanchu12345.github.io/agent/';
+  const pkgTitle = `${cleanAmp(pkg.title)} | Ceylon Voyage Sri Lanka`;
+  const pkgUrl = `${SITE_BASE}tour-package.html?slug=${encodeURIComponent(pkg.slug)}`;
+  const rawRoute = (pkg.routeStops || [])
+    .map((s) => cleanAmp(typeof s === 'string' ? s : s.name))
+    .filter(Boolean);
+  const pkgDescSource = pkg.summary || pkg.tagline || pkg.description
+    || `${cleanAmp(pkg.title)} (${cleanAmp(pkg.duration)}) — private chauffeur-guided Sri Lanka tour${rawRoute.length ? ' covering ' + rawRoute.slice(0, 4).join(', ') : ''}.`;
+  const pkgDesc = cleanAmp(pkgDescSource).slice(0, 160);
+  const rawHero = pkg.heroImage || 'assets/images/heroes/hero-tours.webp';
+  const pkgImgUrl = /^https?:\/\//i.test(rawHero)
+    ? rawHero
+    : `${SITE_BASE}${rawHero.replace(/^\/+/, '')}`;
+
+  document.title = pkgTitle;
+  const setMeta = (selector, attr, val) => {
+    const el = document.querySelector(selector);
+    if (el && val) el.setAttribute(attr, val);
+  };
+  setMeta('meta[name="description"]', 'content', pkgDesc);
+  setMeta('#pkg-canonical', 'href', pkgUrl);
+  setMeta('#pkg-og-title', 'content', pkgTitle);
+  setMeta('#pkg-og-description', 'content', pkgDesc);
+  setMeta('#pkg-og-url', 'content', pkgUrl);
+  setMeta('#pkg-og-image', 'content', pkgImgUrl);
+  setMeta('#pkg-tw-title', 'content', pkgTitle);
+  setMeta('#pkg-tw-description', 'content', pkgDesc);
+  setMeta('#pkg-tw-image', 'content', pkgImgUrl);
+
+  const jsonLdEl = document.getElementById('pkg-jsonld');
+  if (jsonLdEl) {
+    const schema = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'TouristTrip',
+          name: cleanAmp(pkg.title),
+          description: pkgDesc,
+          url: pkgUrl,
+          image: pkgImgUrl,
+          touristType: cleanAmp(pkg.categoryLabel || 'Private Tour'),
+          provider: {
+            '@type': 'TravelAgency',
+            name: 'Ceylon Voyage Sri Lanka',
+            url: SITE_BASE,
+            logo: `${SITE_BASE}assets/brand/ceylon-voyage-logo.webp`
+          },
+          itinerary: rawRoute.map((stopName, i) => ({
+            '@type': 'TouristAttraction',
+            name: stopName,
+            position: i + 1
+          }))
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_BASE },
+            { '@type': 'ListItem', position: 2, name: 'Tours', item: `${SITE_BASE}tours.html` },
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: cleanAmp(pkg.categoryLabel || 'Tour Package'),
+              item: `${SITE_BASE}tours.html?category=${encodeURIComponent(pkg.category || 'all')}`
+            },
+            { '@type': 'ListItem', position: 4, name: cleanAmp(pkg.title), item: pkgUrl }
+          ]
+        }
+      ]
+    };
+    jsonLdEl.textContent = JSON.stringify(schema, null, 2);
+  }
 
   const setTxt = (id, text) => {
     const el = document.getElementById(id);
@@ -400,45 +473,89 @@
     window.addEventListener('load', initRouteMap);
   }
 
-  // Strict per-tab cutout mapping so every tour under the same tab shares its signature visual
-  const cutoutImg = document.getElementById('pkg-cutout-img');
-  if (cutoutImg) {
-    const cat = String(pkg.category || '').toLowerCase();
-    const sl = String(pkg.slug || '').toLowerCase();
-    let src = 'assets/images/cutout-raksha-dancer.png?v=1';
-    let alt = 'Traditional Sri Lankan Naga Raksha dancer';
+  // Right-Aligned Parallel Blurred Sri Lanka Visual Rail + Smooth Scroll Parallax
+  const FALLBACK_REAL_IMAGES = {
+    'colombo-day': [
+      'assets/images/sltda/colombo.webp',
+      'assets/images/tours/galle-dutch-fort-lighthouse.webp',
+      'assets/images/tours/yala-leopard.webp',
+      'assets/images/tours/sigiriya-lion-rock.webp'
+    ],
+    'kandy-day': [
+      'assets/images/tours/kandy-temple-of-tooth.webp',
+      'assets/images/tours/nuwara-eliya-tea-estates.webp',
+      'assets/images/tours/pinnawala-elephants-river.webp',
+      'assets/images/tours/sigiriya-pidurangala-view.webp'
+    ],
+    ramayana: [
+      'assets/images/tours/seetha-amman-temple.webp',
+      'assets/images/tours/ravana-falls-ella.webp',
+      'assets/images/tours/koneswaram-temple-trincomalee.webp',
+      'assets/images/tours/munneswaram-temple.webp'
+    ],
+    honeymoon: [
+      'assets/images/tours/ceylon-tea-bungalow-villa.webp',
+      'assets/images/tours/nine-arch-bridge-train.webp',
+      'assets/images/tours/mirissa-coconut-tree-hill.webp',
+      'assets/images/tours/galle-dutch-fort-lighthouse.webp'
+    ],
+    'east-coast': [
+      'assets/images/tours/trincomalee-nilaveli-beach.webp',
+      'assets/images/tours/koneswaram-temple-trincomalee.webp',
+      'assets/images/sltda/arugambay.webp',
+      'assets/images/tours/sigiriya-lion-rock.webp'
+    ],
+    wildlife: [
+      'assets/images/tours/yala-leopard.webp',
+      'assets/images/tours/udawalawe-elephants.webp',
+      'assets/images/tours/wilpattu-national-park.webp',
+      'assets/images/sltda/minneriya.webp'
+    ],
+    default: [
+      'assets/images/tours/nine-arch-bridge-train.webp',
+      'assets/images/tours/sigiriya-pidurangala-view.webp',
+      'assets/images/tours/galle-dutch-fort-lighthouse.webp',
+      'assets/images/tours/mirissa-coconut-tree-hill.webp'
+    ]
+  };
 
-    if (cat.includes('ramayana') || sl.includes('ramayana')) {
-      src = 'assets/images/ramayana-rama-ravana.png?v=1';
-      alt = 'Lord Rama and King Ravana Ramayana heritage illustration';
-    } else if (cat === 'kandy-day' || (cat.includes('cultural') && !sl.includes('ramayana'))) {
-      src = 'assets/images/cutout-perahera-nilame.png?v=1';
-      alt = 'Kandy Esala Perahera Nilame and ceremonial elephant';
-    } else if (cat === 'colombo-day' || pkg.type === 'day') {
-      src = 'assets/images/cutout-kandyan-drummer.png?v=1';
-      alt = 'Traditional Sri Lankan Kandyan Geta Bera drummer';
-    } else if (cat === 'honeymoon' || cat === 'budget') {
-      src = 'assets/images/cutout-family.png?v=1';
-      alt = 'Happy family enjoying a Sri Lanka holiday';
-    } else if (sl.includes('wildlife') || sl.includes('safari')) {
-      src = 'assets/images/wildlife-chase-live.png?v=1';
-      alt = 'Sri Lanka wildlife safari illustration';
-    } else if (cat === 'east-coast' || cat === 'beach-wildlife' || sl.includes('beach') || sl.includes('surf')) {
-      src = 'assets/images/sidebar-diver.png?v=1';
-      alt = 'Scuba diving and coastal adventure in Sri Lanka';
-    } else {
-      src = 'assets/images/cutout-raksha-dancer.png?v=1';
-      alt = 'Traditional Sri Lankan Naga Raksha dancer';
-      const img2 = document.getElementById('pkg-cutout-img-2');
-      const pair = document.getElementById('pkg-cutout-pair');
-      if (img2 && pair) {
-        img2.src = 'assets/images/cutout-ves-dancer.png?v=1';
-        img2.hidden = false;
-        pair.classList.add('is-dual');
+  function initParallelParallax() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const frames = Array.from(document.querySelectorAll('.cv-parallax-frame'));
+    if (!frames.length) return;
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const vh = window.innerHeight || 800;
+      frames.forEach((frame) => {
+        const rect = frame.getBoundingClientRect();
+        const speed = Number(frame.getAttribute('data-parallax-speed') || '0.08');
+        const centerDelta = (rect.top + rect.height * 0.5) - vh * 0.5;
+        const shift = Math.max(-36, Math.min(36, centerDelta * speed));
+        frame.style.setProperty('--cv-parallax-y', `${shift.toFixed(1)}px`);
+      });
+    };
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
       }
-    }
-    cutoutImg.src = src;
-    cutoutImg.alt = alt;
+    };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+  }
+
+  const railEl = document.getElementById('pkg-visual-rail');
+  if (railEl) {
+    // Render ONE clean, right-aligned, softly faded scenic background image (never stacked boxes)
+    const primarySrc = pkg.heroImage || 'assets/images/tours/nine-arch-bridge-train.webp';
+    railEl.innerHTML = `
+      <figure class="cv-parallax-frame cv-parallax-frame--single" data-parallax-speed="0.04">
+        <img class="cv-parallax-frame__img" src="${primarySrc}" alt="" loading="lazy">
+      </figure>
+    `;
+    initParallelParallax();
   }
 
   const quoteBtn = document.getElementById('pkg-quote-btn');

@@ -1,0 +1,226 @@
+/* ==========================================================================
+   CEYLON VOYAGE SRI LANKA — Phase F.2 Homepage Design Refinement
+   Loaded ONLY on index.html — preserves 100% of existing layout, section
+   order, navigation, footer, images, CMS hooks & brand identity:
+   Emerald #0F2C23 | Ivory #FAF7F2 | Gold #C89B3C
+   ========================================================================== */
+
+/* 1. Editorial Typography Hierarchy & Comfortable Reading Measure */
+main h1 {
+  letter-spacing: -0.022em;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+main section > .container > h2,
+main .section-title,
+main .section-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.95rem, 3.4vw, 3rem);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -0.015em;
+  margin-bottom: clamp(0.75rem, 1.4vw, 1.1rem);
+  text-wrap: balance;
+}
+
+main .eyebrow {
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin-bottom: 0.55rem;
+}
+
+main .section-lead,
+main .section-sub,
+main section > .container > p {
+  max-width: 64ch;
+  line-height: 1.72;
+}
+
+main p {
+  line-height: 1.68;
+}
+
+/* 2. Hero Readability Over Motion Video / Background Imagery */
+.hero-content h1,
+.hero-tagline {
+  text-shadow: 0 2px 18px rgba(9, 29, 23, 0.42);
+}
+
+.hero-sub {
+  max-width: 58ch;
+  line-height: 1.65;
+  text-shadow: 0 1px 12px rgba(9, 29, 23, 0.36);
+}
+
+/* 3. Balanced Section Vertical Rhythm (Layout & Order Strictly Preserved) */
+main > section {
+  scroll-margin-top: 84px;
+}
+
+main > section:not(.hero-section):not(#home) {
+  padding-block: clamp(3.25rem, 6vw, 5.5rem);
+}
+
+/* 4. Image Proportion & Subtle Visual Polish */
+main .tour-card img,
+main .stagger-card img,
+main .news-card img,
+main .dest-card img {
+  object-fit: cover;
+  object-position: center;
+}
+
+/* 5. Consistent Button Focus & Transition Polish */
+main .pill-btn,
+main a.btn,
+main button.btn {
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+}
+
+main .pill-btn:focus-visible,
+main a.btn:focus-visible,
+main button.btn:focus-visible {
+  outline: 2.5px solid #C89B3C;
+  outline-offset: 3px;
+}
+
+/* 6. Responsive Safety (1440 / 1366 / 768 / 390 / 360px) */
+html, body {
+  overflow-x: clip;
+}
+
+@media (max-width: 768px) {
+  main > section:not(.hero-section):not(#home) {
+    padding-block: clamp(2.5rem, 7vw, 3.5rem);
+  }
+
+  main section > .container > h2,
+  main .section-title,
+  main .section-heading {
+    font-size: clamp(1.65rem, 6.2vw, 2.2rem);
+    line-height: 1.18;
+  }
+
+  main .section-lead,
+  main .section-sub,
+  main p {
+    line-height: 1.66;
+  }
+}
+
+@media (max-width: 390px) {
+  main .eyebrow {
+    font-size: 0.67rem;
+    letter-spacing: 0.13em;
+  }
+
+  main .pill-btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* ==========================================================================
+   Why Choose Us — 6-Card Section (Replaces 4-Item Trust Bar)
+   ========================================================================== */
+.why-choose-section {
+  background: #ffffff;
+  padding-block: clamp(3rem, 5.5vw, 4.75rem);
+  position: relative;
+  z-index: 4;
+}
+
+.why-choose-header {
+  text-align: center;
+  margin-bottom: clamp(1.9rem, 3.2vw, 2.75rem);
+}
+
+.why-choose-eyebrow {
+  margin: 0 auto 0.35rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #3f4b46;
+  max-width: none;
+}
+
+.why-choose-title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 3.8vw, 3.15rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: #0F2C23;
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.why-choose-card {
+  background: #ffffff;
+  border: 1px solid rgba(15, 44, 35, 0.08);
+  border-radius: 16px;
+  padding: clamp(1.5rem, 2.4vw, 2.1rem) clamp(1.2rem, 1.8vw, 1.65rem);
+  text-align: center;
+  box-shadow: 0 8px 28px rgba(15, 44, 35, 0.045);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+}
+
+.why-choose-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(15, 44, 35, 0.08);
+  border-color: rgba(200, 155, 60, 0.45);
+}
+
+.why-choose-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #0F2C23;
+  margin-bottom: 0.9rem;
+}
+
+.why-choose-card__title {
+  margin: 0 0 0.55rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #0F2C23;
+}
+
+.why-choose-card__desc {
+  margin: 0 auto;
+  max-width: 34ch;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: #4a5551;
+}
+
+@media (max-width: 960px) {
+  .why-choose-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .why-choose-grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .why-choose-card {
+    padding: 1.4rem 1.15rem;
+  }
+}

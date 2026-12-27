@@ -4394,9 +4394,9 @@ body {
    ========================================================================== */
 .site-header,
 .site-header.is-scrolled {
-  background: rgba(15, 44, 35, 0.72) !important;
+  background: rgba(15, 44, 35, 0.94) !important;
   backdrop-filter: blur(12px) saturate(1.15) !important;
   -webkit-backdrop-filter: blur(12px) saturate(1.15) !important;
-  border-bottom: 1px solid rgba(200, 155, 60, 0.18) !important;
-  box-shadow: 0 6px 24px rgba(10, 26, 20, 0.18) !important;
+  border-bottom: 1px solid rgba(200, 155, 60, 0.24) !important;
+  box-shadow: 0 6px 24px rgba(10, 26, 20, 0.22) !important;
 }

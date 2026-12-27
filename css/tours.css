@@ -4084,16 +4084,353 @@
 }
 
 /* ==========================================================================
-   v14 Clean Full-Width Layout (No Overlapping Sidebar Cutouts)
+   v15 Left-Aligned Compact Journey Plan + Right-Aligned Parallel Soft-Blurred
+   Parallax Scenic Photography (Topics & All 46 Sub-Topic Packages)
    ========================================================================== */
 .pkg-layout {
+  display: grid !important;
   grid-template-columns: 1fr !important;
-  gap: 2rem !important;
+  gap: 2.25rem !important;
+  align-items: start !important;
 }
 
-.pkg-sidebar--clean {
-  position: static !important;
-  display: flex !important;
-  justify-content: center !important;
-  padding: 0.75rem 0 0 !important;
+.pkg-main-col {
+  min-width: 0;
+  text-align: left;
+}
+
+/* Keep Journey Plan cards compact, slim & left-aligned (never oversized 2-col blocks) */
+.pkg-steps-grid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 0.72rem !important;
+  max-width: 100%;
+}
+
+.pkg-step-card {
+  gap: 0.38rem !important;
+  padding: 0.92rem 1.15rem !important;
+  border-radius: 4px !important;
+  background: var(--cv-white) !important;
+  border: 1px solid rgba(15, 44, 35, 0.11) !important;
+  border-left: 2.5px solid var(--cv-gold) !important;
+  box-shadow: 0 3px 12px rgba(15, 44, 35, 0.03) !important;
+  transition: border-color 0.25s ease, transform 0.25s ease !important;
+}
+
+.pkg-step-card::before {
+  display: none !important;
+}
+
+.pkg-step-card:hover {
+  transform: translateX(3px) !important;
+  border-color: rgba(200, 155, 60, 0.55) !important;
+  border-left-color: var(--cv-emerald) !important;
+  box-shadow: 0 6px 18px rgba(15, 44, 35, 0.055) !important;
+}
+
+.pkg-step-card .pkg-day__badge {
+  padding: 0.22rem 0.65rem !important;
+  border-radius: 2px !important;
+  font-size: 0.64rem !important;
+  letter-spacing: 0.12em !important;
+}
+
+.pkg-step-card__drive {
+  font-size: 0.71rem !important;
+  color: var(--cv-ink-muted) !important;
+}
+
+.pkg-step-card__title {
+  font-size: 1.03rem !important;
+  line-height: 1.28 !important;
+  color: var(--cv-emerald) !important;
+}
+
+.pkg-step-chips {
+  gap: 0.32rem !important;
+}
+
+.pkg-step-chips span {
+  padding: 0.18rem 0.52rem !important;
+  border-radius: 2px !important;
+  font-size: 0.68rem !important;
+  background: var(--cv-parchment) !important;
+  border: 1px solid rgba(15, 44, 35, 0.08) !important;
+}
+
+.pkg-step-card__desc {
+  font-size: 0.83rem !important;
+  line-height: 1.5 !important;
+  color: var(--cv-ink-muted) !important;
+}
+
+/* Compact left-aligned highlights inside left column */
+.pkg-highlights {
+  grid-template-columns: 1fr !important;
+  gap: 0.68rem !important;
+}
+
+.pkg-highlights li {
+  padding: 0.85rem 1rem !important;
+  border-radius: 4px !important;
+  border: 1px solid rgba(15, 44, 35, 0.11) !important;
+  background: var(--cv-white) !important;
+  box-shadow: none !important;
+  font-size: 0.86rem !important;
+  line-height: 1.5 !important;
+}
+
+.pkg-highlights li:hover {
+  transform: translateX(3px) !important;
+  border-color: rgba(200, 155, 60, 0.5) !important;
+  box-shadow: none !important;
+}
+
+.pkg-highlights li::before {
+  width: 26px !important;
+  height: 26px !important;
+  font-size: 0.66rem !important;
+}
+
+.pkg-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+/* Right-Aligned Parallel Blurred & Soft-Opacity Scenic Rail */
+.pkg-visual-rail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.5rem;
+  position: relative;
+  pointer-events: none;
+}
+
+@media (min-width: 960px) {
+  .pkg-layout {
+    grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr) !important;
+    gap: clamp(2rem, 4vw, 3.75rem) !important;
+  }
+
+  .pkg-visual-rail {
+    gap: clamp(2rem, 4vw, 3.5rem);
+    padding-top: 2.2rem;
+  }
+}
+
+/* Single Right-Aligned Auto-Blurred Seamless Scenic Background Image (Works for ANY Admin-Uploaded Image) */
+.cv-parallax-frame--single {
+  position: sticky;
+  top: 96px;
+  margin: 0 0 0 auto;
+  width: 100%;
+  max-width: 620px;
+  aspect-ratio: 4 / 5;
+  max-height: 82vh;
+  overflow: hidden;
+  opacity: 0.56;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  transform: translate3d(0, var(--cv-parallax-y, 0px), 0);
+  transition: opacity 0.45s ease;
+  will-change: transform, opacity;
+  /* Zero hard lines on ANY edge — feathers smoothly into Ivory on left, right, top & bottom */
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 28%, #000 76%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 14%, #000 84%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 28%, #000 76%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 14%, #000 84%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.cv-parallax-frame__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  /* Automatic blur + soft scale so Admin Panel uploads blend seamlessly without hard edges */
+  filter: blur(1.6px) saturate(0.92);
+  transform: scale(1.06);
+}
+
+/* Luxury Tour Card Inclusions Micro-Strip & Elevated CTA */
+.tour-card__perks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.55rem 0 0.75rem;
+}
+
+.tour-card__perks span {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #0E7474;
+  background: rgba(14, 116, 116, 0.08);
+  border: 1px solid rgba(14, 116, 116, 0.18);
+  padding: 0.2rem 0.52rem;
+  border-radius: 999px;
+}
+
+.tour-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.34rem 0.78rem;
+  border-radius: 999px;
+  background: #0F2C23;
+  color: #F4DC9A !important;
+  font-size: 0.72rem;
+  font-weight: 700;
+  transition: background-color 0.22s ease, transform 0.22s ease;
+}
+
+.tour-card:hover .tour-card__cta {
+  background: #0E7474;
+  color: #ffffff !important;
+  transform: translateX(2px);
+}
+
+/* Soft Warm Ivory atmospheric edge mist dissolve */
+.cv-parallax-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(250, 248, 245, 0.72) 0%, rgba(250, 248, 245, 0.14) 36%, rgba(250, 248, 245, 0.06) 80%, rgba(250, 248, 245, 0.4) 100%),
+    linear-gradient(180deg, rgba(250, 248, 245, 0.45) 0%, rgba(250, 248, 245, 0) 28%, rgba(250, 248, 245, 0) 72%, rgba(250, 248, 245, 0.52) 100%);
+}
+
+@media (max-width: 959px) {
+  .pkg-visual-rail {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .pkg-visual-rail .cv-parallax-frame,
+  .pkg-visual-rail .cv-parallax-frame--alt,
+  .pkg-visual-rail .cv-parallax-frame--wide {
+    width: 100%;
+    opacity: 0.4;
+  }
+}
+
+/* ==========================================================================
+   tours.html — Left-Aligned Topic & Sub-Topics Overview + Right Parallel Blur
+   ========================================================================== */
+.topic-parallel-band {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: center;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  padding-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  border-bottom: 1px solid var(--cv-rule);
+}
+
+@media (min-width: 960px) {
+  .topic-parallel-band {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: clamp(2rem, 4vw, 3.25rem);
+  }
+}
+
+.topic-parallel__copy {
+  min-width: 0;
+  text-align: left;
+}
+
+.topic-parallel__lead {
+  margin: 0 0 1.2rem;
+  max-width: 54ch;
+  font-size: 0.94rem;
+  line-height: 1.64;
+  color: var(--cv-ink-muted);
+}
+
+.topic-sub-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.topic-sub-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0.38rem 0.85rem;
+  border-radius: 3px;
+  border: 1px solid rgba(15, 44, 35, 0.16);
+  background: var(--cv-white);
+  color: var(--cv-emerald);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.topic-sub-pill:hover {
+  border-color: var(--cv-gold);
+  background: var(--cv-parchment);
+}
+
+.topic-sub-pill.is-active {
+  background: var(--cv-emerald);
+  border-color: var(--cv-emerald);
+  color: var(--cv-gold-bright);
+}
+
+.topic-parallel__visual {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.85rem;
+  pointer-events: none;
+}
+
+.topic-parallel__visual .cv-parallax-frame {
+  width: 86%;
+  aspect-ratio: 16 / 9;
+  opacity: 0.46;
+}
+
+.topic-parallel__visual .cv-parallax-frame--offset {
+  width: 72%;
+  margin-top: -1.6rem;
+  opacity: 0.38;
+}
+
+@media (max-width: 959px) {
+  .topic-parallel__visual {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .topic-parallel__visual .cv-parallax-frame,
+  .topic-parallel__visual .cv-parallax-frame--offset {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cv-parallax-frame {
+    transform: none !important;
+  }
 }

@@ -1,0 +1,906 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generatedAt": "2026-12-22",
+    "sourceCatalog": "js/tours-data.js",
+    "totalPackages": 46,
+    "benchmarks": [
+      "Audley Travel",
+      "Intrepid Travel",
+      "Red Dot Tours",
+      "TourRadar"
+    ],
+    "auditSummary": {
+      "missingStructuredFieldsCount": 9,
+      "missingStructuredFields": [
+        "physicalRating & physicalLabel (0/46)",
+        "approxDistanceKm total route estimate (0/46)",
+        "avgDailyDrive dedicated field (0/46)",
+        "suitability structured traveler & age tags (0/46; 16/16 sightseeing packages shared identical generic idealFor copy)",
+        "mealBasis structured plan (0/46)",
+        "dietaryNote route-specific support (0/46; only 5/46 mentioned vegetarian/halal/vegan anywhere)",
+        "ticketGuidance itemized entry/safari/train transparency (0/46)",
+        "packingNote climate & gear guidance (0/46; only 3/46 mentioned temple dress code)",
+        "hotelExamples indicative regional stay style (0/46)"
+      ],
+      "missingSharedBlocks": [
+        "ETA Visa & CMB Airport Meet-and-Greet (only 3/46 FAQs mentioned ETA)",
+        "4-Tier Private Vehicle & Luggage Matrix (1-2 Sedan / 3-4 SUV / 5-8 KDH Van / 9+ Mini Coach)",
+        "Temple & Cultural Dress Code",
+        "Dietary Support Standards (Vegetarian, Vegan, Pure Veg/Jain, Halal-Friendly, Gluten-Free)",
+        "Tipping & Currency Guidance",
+        "Ticket, Safari & Scenic Train Transparency Policy",
+        "Flexible Customization & Cancellation Policy"
+      ]
+    }
+  },
+  "sharedEssentials": {
+    "etaVisaAndMeetGreet": {
+      "title": "ETA Visa & CMB Airport Meet-and-Greet",
+      "summary": "All foreign visitors (except Sri Lankan citizens and select diplomatic categories) require an Electronic Travel Authorization (ETA) approved online before boarding at the official government portal (eta.gov.lk).",
+      "details": [
+        "Fee Waiver & Standard Tariffs: Citizens of 40 eligible countries (including the UK, USA, EU nations, Australia, Canada, India, China, and Japan) qualify for a fee-free 30-day double-entry tourist ETA, though advance online application remains mandatory. Standard nationalities pay USD 50 online (SAARC nationals outside the waiver list USD 20); children under 12 are free across all nationalities.",
+        "Arrival Logistics: Your licensed chauffeur-guide monitors your flight status and waits inside the Bandaranaike International Airport (CMB) arrivals paging hall holding a personalized Ceylon Voyage signboard.",
+        "First-Hour Support: Complimentary assistance with local tourist SIM/eSIM counters, official bank currency exchange, and ATMs inside the arrivals terminal before departing directly to your hotel."
+      ]
+    },
+    "vehicleMatrix": {
+      "title": "Private Air-Conditioned Vehicle Size Matrix",
+      "summary": "Every journey is 100% private to your party — never a shared bus or seat-in-coach transfer. Vehicles are modern, fully insured, dual-AC equipped, and stocked daily with chilled drinking water.",
+      "tiers": [
+        {
+          "partySize": "1–2 Guests",
+          "vehicle": "Private AC Hybrid Sedan",
+          "examples": "Toyota Prius, Toyota Axio, or Honda Grace",
+          "luggage": "Up to 2 large suitcases + 2 cabin bags"
+        },
+        {
+          "partySize": "3–4 Guests",
+          "vehicle": "Elevated AC SUV or Flat-Roof KDH Van",
+          "examples": "Mitsubishi Outlander, Toyota Prado, or Toyota HiAce Flat-Roof",
+          "luggage": "Up to 4 large suitcases + 4 cabin bags"
+        },
+        {
+          "partySize": "5–8 Guests",
+          "vehicle": "Spacious High-Roof AC Van",
+          "examples": "Toyota HiAce KDH High-Roof with reclining seats & dual rear AC",
+          "luggage": "Up to 6–8 large suitcases + daypacks"
+        },
+        {
+          "partySize": "9+ Guests",
+          "vehicle": "Executive Tourist Mini-Coach",
+          "examples": "Toyota Coaster / Rosa (15–29 seater) with dedicated luggage bay",
+          "luggage": "Full group luggage plus overhead cabin storage"
+        }
+      ],
+      "extras": "Complimentary baby seats or child booster seats are provided on request when confirmed at booking."
+    },
+    "templeAndCulturalDressCode": {
+      "title": "Temple & Cultural Dress Code",
+      "summary": "Modest, respectful attire is required at all Buddhist temples, Hindu kovils, and sacred heritage zones including Kandy, Anuradhapura, Polonnaruwa, and Dambulla.",
+      "guidelines": [
+        "Cover shoulders and knees cleanly for all genders; a lightweight cotton shawl or wrap sarong kept in your daypack works seamlessly over warm-weather clothing.",
+        "Footwear and hats must be removed before entering temple precincts. Pack a pair of dark, washable socks for walking across sun-heated stone courtyards at midday.",
+        "Photography: Never pose with your back turned toward a Buddha statue (a strict cultural courtesy across Sri Lanka), and keep flash switched off inside ancient cave shrines and painted sanctuaries."
+      ]
+    },
+    "dietaryOptions": {
+      "title": "Dietary & Allergen Support",
+      "summary": "Sri Lankan cuisine is naturally rice-and-coconut-milk based, making it one of Asia's easiest destinations for plant-based, religious, and allergen-conscious travelers.",
+      "options": [
+        "Vegetarian & Vegan: Effortless island-wide; traditional lentil dhal, jackfruit curries, hoppers, string hoppers, and tropical fruit plates are dairy-free by default.",
+        "Pure Vegetarian / Jain / Sattvic: Carefully pre-arranged for Ramayana Trail and Indian guests, pairing vetted pure-veg restaurants with advance hotel kitchen briefings (no onion/garlic upon request).",
+        "Halal-Friendly: Widely available in Colombo, Kandy, Galle, Trincomalee, Arugam Bay, and major resort hotels.",
+        "Gluten-Free & Nut Allergies: Rice-flour staples (hoppers, pittu, rice & curry) are naturally gluten-free. Share any severe allergy (cashew, peanut, shellfish, celiac) at booking so your chauffeur-guide and hotel chefs are briefed ahead of every meal."
+      ]
+    },
+    "tippingAndCurrency": {
+      "title": "Currency, Payments & Voluntary Tipping",
+      "summary": "The local currency is the Sri Lankan Rupee (LKR). Major 3-star to 5-star hotels and urban restaurants accept Visa and Mastercard, while LKR cash is handy for local cafés, tuk-tuks, temple kiosks, and rural stops.",
+      "guidance": [
+        "ATMs & Exchange: Reliable bank ATMs (Commercial Bank, Sampath, HNB) operate at CMB Airport and in all regional towns; exchange counters at CMB offer competitive rates.",
+        "Voluntary Tipping Benchmarks: Tipping is never mandatory but warmly appreciated for attentive service. Typical international guidelines: Private chauffeur-guide USD 10–15 per day (per vehicle/party), private safari tracker USD 5–10 per game drive, certified site guide USD 5–10 per visit, hotel porters LKR 300–500 per bag, and restaurants 10% where a service charge is not already added."
+      ]
+    },
+    "ticketAndSafariTransparency": {
+      "title": "Entrance Ticket, Safari & Scenic Train Transparency",
+      "summary": "Ceylon Voyage operates with complete pricing clarity — government entry tickets are never inflated, and every quote states clearly whether permits and safari jeeps are pre-bundled or paid directly at official counters.",
+      "points": [
+        "UNESCO Cultural Triangle (Central Cultural Fund): Indicative foreign adult tariffs are approx. USD 35 for Sigiriya Rock Fortress, USD 30 each for Anuradhapura and Polonnaruwa, USD 10 for Dambulla Cave Temple, USD 10 for Kandy Temple of the Tooth, and USD 12 for Peradeniya Gardens (payable in LKR at official daily exchange rate; SAARC passport holders and children aged 6–12 receive 50% discounts at CCF sites).",
+        "National Parks & Private 4x4 Safaris: Department of Wildlife Conservation (DWC) permits for Yala, Wilpattu, Minneriya, Kaudulla, Udawalawe, and Horton Plains carry a USD 25 base adult fee plus vehicle fee, service charge, and 18% VAT (approx. USD 35–42 per adult for 2 guests sharing), separate from private 4x4 safari jeep hire (approx. USD 45–65 per half-day jeep when not already bundled).",
+        "Highland Scenic Train: Sri Lanka Railways releases reserved observation/1st/2nd-class seats approximately 30 days ahead; we coordinate early bookings while your private vehicle transfers your luggage seamlessly door-to-door.",
+        "Ethical Wildlife Standard: Private 4x4 safaris strictly respect park speed limits and animal spacing, and Ceylon Voyage never promotes elephant riding or intrusive wildlife handling."
+      ]
+    },
+    "customizationAndCancellation": {
+      "title": "Flexible Customization, Deposits & Cancellation",
+      "summary": "Every package serves as a private starting blueprint — adjust nights, mix 3-star, 4-star, and 5-star hotel tiers by region, travel Chauffeur & Vehicle Only, or flip coasts to follow dry sunshine.",
+      "terms": [
+        "Zero Deposit to Plan: Free custom itinerary drafting and unlimited route revisions before you commit.",
+        "Dual-Monsoon Flexibility: South & West Coasts (Bentota, Galle, Mirissa) shine Nov–Apr; East Coast bays (Trincomalee, Pasikudah, Arugam Bay) shine May–Sep. Any multi-day route can swap its beach finale to match your travel month.",
+        "Written Confirmation Terms: Booking deposits, balance schedules, and free date-change or cancellation windows are confirmed transparently in writing on your itemized quote prior to payment."
+      ]
+    }
+  },
+  "bySlug": {
+    "colombo-city-day-tour": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Easy Urban Strolling",
+      "approxDistanceKm": "~40 km city loop",
+      "avgDailyDrive": "15–30 min urban hops (~2 hrs total driving)",
+      "suitability": [
+        "First-Time Visitors",
+        "Cruise & Transit Stopovers",
+        "Seniors & Reduced Mobility",
+        "Families (All Ages)",
+        "Architecture & Food Lovers"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Curated Local Lunch & Tea Stops Flexible (Own Account)",
+      "dietaryNote": "Colombo offers Sri Lanka's broadest dining spectrum — effortless vegetarian, vegan, halal, gluten-free, and specialty seafood or fine-dining lunches.",
+      "ticketGuidance": "No bundled tickets needed; optional interior entries paid directly at cost (Gangaramaya Temple ~USD 2, National Museum ~USD 5, Lotus Tower ~USD 20). Fort, Pettah, Independence Square, and Galle Face Green are free.",
+      "packingNote": "Warm coastal humidity year-round (28–32 C). Wear breathable cotton, comfortable walking sandals, sunglasses, and carry a light scarf or shawl for Gangaramaya Temple plus a compact umbrella during May/Oct rain showers.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (door-to-door pickup and drop-off at your Colombo hotel, cruise port, or CMB Airport)"
+    },
+    "colombo-to-yala-day-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Long Seated Travel & Bumpy 4x4 Tracks",
+      "approxDistanceKm": "~540 km round-trip",
+      "avgDailyDrive": "4–4.5 hrs each way via Southern Expressway + ~4 hrs 4x4 safari",
+      "suitability": [
+        "Wildlife Enthusiasts",
+        "Photographers",
+        "Short-Stay & Business Travelers",
+        "Adults & Older Children (6+)"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Packed Breakfast Box & Tissamaharama Lunch Stop Flexible (Own Account)",
+      "dietaryNote": "Ask your Colombo hotel for a takeaway breakfast box before the pre-dawn departure; vegetarian, vegan, and halal Sri Lankan or Western lunches are easily arranged near Tissamaharama Lake.",
+      "ticketGuidance": "Private 4x4 safari jeep, tracker, and all Southern Expressway tolls are included. Official Yala National Park DWC entry permit (~USD 35–42 per foreign adult including taxes/vehicle fees) is itemized at cost or pre-bundled on request. If Block 1 closes for conservation in Sep–Oct, we seamlessly route via Yala Block 5 or Udawalawe.",
+      "packingNote": "Hot, dry scrubland (30–35 C) with red dust on safari tracks. Wear muted khaki/olive clothing, brimmed sunhat, sunglasses, high-SPF sunscreen, light scarf for dust, and carry binoculars and spare camera batteries.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (early pre-dawn pickup and late-evening return to your Colombo or Negombo hotel)"
+    },
+    "colombo-to-dambulla-and-sigiriya-day-tour-with-village-safari": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Moderate Stair Climbs & Full-Day Excursion",
+      "approxDistanceKm": "~365 km round-trip",
+      "avgDailyDrive": "3.5–4 hrs each way + local village transfers",
+      "suitability": [
+        "Culture & History Lovers",
+        "Active Couples",
+        "Families (8+)",
+        "Short-Stay Visitors"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Traditional Habarana Village Clay-Pot Lunch Arranged (Pre-Bundled or Own Account)",
+      "dietaryNote": "The Habarana village rice-and-curry lunch is naturally plant-based and dairy-free friendly; notify us ahead for strict vegan, mild spice, or allergen needs.",
+      "ticketGuidance": "Official UNESCO entrance tickets are itemized at cost or pre-bundled on request: Sigiriya Rock Fortress (~USD 35 foreign adult; 50% off SAARC & children 6–12) and Dambulla Cave Temple (~USD 10). Habarana catamaran and village lunch (~USD 15–20 pp) can be bundled transparently. Optional licensed Sigiriya site guide available at the gate.",
+      "packingNote": "Dry-zone heat (30–34 C) with ~1,200 steps at Sigiriya and ~360 stone steps at Dambulla. Wear grippy closed-toe trainers, breathable clothes, sunhat, and pack a light shoulder/knee wrap plus dark socks for Dambulla's temple terrace.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (early morning pickup and evening return to your Colombo or Negombo hotel)"
+    },
+    "colombo-to-galle-day-tour": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Easy Coastal Strolling & Boat Ride",
+      "approxDistanceKm": "~260 km round-trip",
+      "avgDailyDrive": "2 hrs southbound coastal / 1.75–2 hrs expressway return",
+      "suitability": [
+        "Couples",
+        "Families (All Ages)",
+        "Seniors",
+        "Heritage & Photography Lovers"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Galle Fort Courtyard Lunch Flexible (Own Account)",
+      "dietaryNote": "Galle Fort boasts boutique cafés serving freshly caught seafood alongside excellent vegetarian, vegan, halal, and gluten-free Mediterranean and Sri Lankan dishes.",
+      "ticketGuidance": "Southern Expressway return tolls are included. Galle Fort ramparts and lanes are free to walk; optional stops paid at cost: Madu/Bentota private mangrove boat (~USD 25–35 per boat), Kosgoda turtle hatchery (~USD 5–8 pp), and Galle Maritime Museum (~USD 3–5 pp).",
+      "packingNote": "Sunny, breezy tropical coast (29–32 C). Pack sunhat, sunglasses, reef-safe sunscreen, light linen or cotton attire, and comfortable flat sandals for Galle Fort's cobbled streets and coral ramparts.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (door-to-door pickup and return to your Colombo or Negombo hotel)"
+    },
+    "kandy-city-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Light Walking & Gentle Hill Steps",
+      "approxDistanceKm": "~30 km hill-town loop",
+      "avgDailyDrive": "15–25 min local hops (~1.5 hrs total driving)",
+      "suitability": [
+        "First-Time Visitors",
+        "Families (All Ages)",
+        "Seniors",
+        "Heritage & Botanical Lovers"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Lakeside Kandy Lunch Flexible (Own Account)",
+      "dietaryNote": "Kandy offers abundant Sri Lankan rice-and-curry, pure vegetarian South Indian dining, halal options, and Western-style hillside cafés.",
+      "ticketGuidance": "Entrance tickets are paid directly at cost or pre-bundled on request: Temple of the Sacred Tooth Relic (~USD 10 foreign adult / ~USD 8 SAARC), Peradeniya Royal Botanical Gardens (~USD 12 adult / ~USD 6 child), and evening Kandyan dance recital (~USD 8–10 pp).",
+      "packingNote": "Pleasant hill climate (22–28 C) with occasional afternoon showers. Dress modestly with shoulders and knees covered for the Temple of the Tooth, bring slip-on shoes plus socks, comfortable walking shoes for Peradeniya Gardens, and a compact umbrella.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (door-to-door pickup and drop-off at your Kandy hotel)"
+    },
+    "kandy-to-nuwara-eliya": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Easy Scenic Highland Drive",
+      "approxDistanceKm": "~165 km round-trip",
+      "avgDailyDrive": "2.5–3 hrs each way on winding mountain roads",
+      "suitability": [
+        "Couples",
+        "Families (All Ages)",
+        "Seniors",
+        "Tea & Landscape Photographers"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Colonial Veranda Lunch or Highland Afternoon Tea Flexible (Own Account)",
+      "dietaryNote": "Hill-country colonial hotels and tea lounges easily accommodate vegetarian, vegan, pure-veg Indian, and gluten-free lunch or high-tea requests.",
+      "ticketGuidance": "Working tea factory tours and tastings are typically complimentary or nominal (~USD 2–5 pp); optional entries paid at cost: Victoria Park (~USD 2–3), Hakgala Botanical Gardens (~USD 12 foreign adult), and Gregory Lake promenade (~USD 2). Ramboda Falls viewpoint and Hanuman Temple are free.",
+      "packingNote": "Noticeably crisp mountain air at 1,868 m elevation (12–20 C, cooler in mist). Pack a light fleece or cardigan, rain jacket or compact umbrella, comfortable walking shoes, and motion-sickness remedy if sensitive to hairpin bends.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (door-to-door pickup and evening return to your Kandy hotel)"
+    },
+    "kandy-to-pinnawala": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Easy & Family-Friendly",
+      "approxDistanceKm": "~105 km round-trip",
+      "avgDailyDrive": "1–1.25 hrs each way via Kadugannawa Pass",
+      "suitability": [
+        "Families with Young Children",
+        "Seniors",
+        "Slow-Paced Travelers",
+        "Craft & Temple Enthusiasts"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Riverside Lunch Flexible (Own Account)",
+      "dietaryNote": "Riverside restaurants overlooking Maha Oya serve family-friendly Sri Lankan and Western dishes with straightforward vegetarian, mild-spice kids' meals, and halal options.",
+      "ticketGuidance": "Pinnawala Elephant Orphanage official ticket is ~USD 18 foreign adult (~USD 9 child 3–12; ~USD 12 SAARC adult) paid at the gate or bundled on request; guests preferring free riverside viewing from cafés can skip interior entry. Optional Ambekke Devalaya & Lankatilaka Temple nominal fees (~USD 2–4 each).",
+      "packingNote": "Warm, humid foothill climate (27–32 C). Wear light cottons, sunhat, sunglasses, comfortable sandals, and carry a light wrap for shoulders/knees if visiting Ambekke and Lankatilaka temples.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (door-to-door pickup and afternoon return to your Kandy hotel)"
+    },
+    "kandy-to-sigiriya-day-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Moderate UNESCO Rock & Cave Climbs",
+      "approxDistanceKm": "~190 km round-trip",
+      "avgDailyDrive": "2.25–2.5 hrs each way",
+      "suitability": [
+        "History & Archaeology Lovers",
+        "Active Couples",
+        "Families (8+)",
+        "Photographers"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Cultural Triangle Rice-and-Curry Lunch Flexible (Own Account)",
+      "dietaryNote": "Sigiriya village kitchens and lakeside restaurants offer authentic clay-pot Sri Lankan curries with effortless vegetarian, vegan, and gluten-free plates.",
+      "ticketGuidance": "Official UNESCO tickets are itemized at cost or pre-bundled on request: Sigiriya Rock Fortress (~USD 35 foreign adult; 50% off SAARC & children 6–12) and Dambulla Royal Cave Temple (~USD 10). Optional licensed Sigiriya fortress guide (~USD 15–20 per party) arranged transparently at the gate if requested.",
+      "packingNote": "Warm dry-zone sun (30–34 C) with ~1,200 steps up Sigiriya and ~360 steps at Dambulla. Wear supportive trainers, moisture-wicking clothes, sunhat, and pack a shoulder/knee shawl and socks for Dambulla's temple terrace.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (early-morning pickup and evening return to your Kandy hotel)"
+    },
+    "kandy-to-minneriya-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Moderate Cave Steps & Bumpy 4x4 Safari",
+      "approxDistanceKm": "~215 km round-trip",
+      "avgDailyDrive": "2.5–2.75 hrs each way + ~3.5 hrs 4x4 safari",
+      "suitability": [
+        "Wildlife Photographers",
+        "Families (5+)",
+        "Ethical Nature Lovers",
+        "Couples"
+      ],
+      "mealBasis": "Private Chauffeur Day Tour · Habarana Local Lunch Flexible (Own Account)",
+      "dietaryNote": "Habarana restaurants and eco-lodges readily serve vegetarian, vegan, halal, and mild family-friendly Sri Lankan or international lunches before the afternoon game drive.",
+      "ticketGuidance": "Private 4x4 safari jeep and ethical local tracker are included, with automatic live routing to Minneriya, Kaudulla, or Hurulu Eco-Park depending on weekly elephant herd locations. Official DWC park permit (~USD 35–42 foreign adult) and Dambulla Cave Temple (~USD 10) are itemized at cost or pre-bundled on request.",
+      "packingNote": "Dry-zone warmth (29–34 C) and breezy open-sided jeep tracks. Pack muted earth-toned clothing, dust scarf, sunglasses, sunhat, modest wrap for Dambulla Temple, and binoculars for elephant and bird viewing.",
+      "hotelExamples": "Day Excursion · No Overnight Stay (door-to-door pickup and evening return to your Kandy hotel)"
+    },
+    "07-days-honeymoon-package": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Unhurried Walking & Easy Highland Trails",
+      "approxDistanceKm": "~640 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs on transfer days (1 scenic rail day)",
+      "suitability": [
+        "Honeymooners",
+        "Anniversary Couples",
+        "Luxury & Boutique Slow-Travelers",
+        "First-Time Visitors"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Romantic Half-Board (HB) or Candlelit Beach Dining Optional",
+      "dietaryNote": "Boutique hillside estates and Bentota coastal resorts tailor menus effortlessly for vegetarian, vegan, halal, gluten-free, and private dietary dining on advance notice.",
+      "ticketGuidance": "Scenic Nanu Oya–Ella train ticket coordination is included (booked early in Sri Lanka Railways' 30-day window while luggage travels by private car). Attraction entries (~USD 10–12 each for Temple of the Tooth and Peradeniya) and optional Bentota river cruise (~USD 30/boat) or spa rituals are itemized cleanly or pre-bundled on request.",
+      "packingNote": "Three microclimates: warm coastal Bentota (30 C), mild Kandy (25 C), and cool misty Nuwara Eliya/Ella evenings (13–18 C). Pack breezy resort wear, modest temple wrap, comfortable trainers for Little Adam's Peak, light sweater, and rain layer.",
+      "hotelExamples": "Indicative stay style: Heritage hillside retreat in Kandy (2n), colonial tea-country bungalow or boutique hotel in Nuwara Eliya (1n), mountain-view sanctuary in Ella (1n), and quiet beachfront boutique resort in Bentota (2n)"
+    },
+    "12-days-sri-lanka-honeymoon-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Balanced Sightseeing, Optional Rock Climb & Safari",
+      "approxDistanceKm": "~890 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs on transfer days (multiple rest & slow days)",
+      "suitability": [
+        "Honeymooners",
+        "Romantic Slow-Travelers",
+        "Couples Seeking Culture + Wildlife + Beach"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) & Private Bush/Beach Dinners Optional",
+      "dietaryNote": "All regional lodges and southern boutique villas cater seamlessly to vegetarian, vegan, pescatarian, halal, and gluten-free preferences when noted at booking.",
+      "ticketGuidance": "Private 4x4 Yala safari jeep with tracker and Nanu Oya–Ella scenic train coordination are included. Government entrance permits — Sigiriya (~USD 35), Temple of the Tooth (~USD 10), Yala DWC permit (~USD 35–42), and optional seasonal Mirissa whale cruise (~USD 45–65 pp) — are itemized at cost or pre-bundled on request.",
+      "packingNote": "Full island elevation sweep from 33 C dry plains and coastal bays to 13 C tea hills. Pack breathable linens, neutral safari wear, warm highland fleece, grippy trainers for Sigiriya and Ella, modest temple cover-up, and reef-safe swimwear.",
+      "hotelExamples": "Indicative stay style: Coastal boutique arrival hotel in Negombo (1n), serene forest lodge in Sigiriya (2n), heritage hill hotel in Kandy (1n), planter-style estate in Nuwara Eliya (1n), valley-view retreat in Ella (2n), atmospheric safari lodge near Yala (1n), beachfront boutique stay in Mirissa (2n), and restored colonial manor in Galle Fort (1n)"
+    },
+    "sri-lanka-4-days-budget-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Active Short Loop with Rock & Cave Climbs",
+      "approxDistanceKm": "~445 km total",
+      "avgDailyDrive": "2.5–3.75 hrs/day",
+      "suitability": [
+        "Short-Break Travelers",
+        "Value-Conscious Couples",
+        "Solo & Duo Explorers",
+        "First-Time Visitors (8+)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Authentic Local Lunch Spots Flexible (Chauffeur-Only Option Available)",
+      "dietaryNote": "Easy vegetarian, vegan, halal, and budget-friendly local rice-and-curry spots across Dambulla, Sigiriya, Kandy, and Colombo.",
+      "ticketGuidance": "All private AC vehicle, fuel, tolls, and chauffeur expenses are included. Official UNESCO site tickets are itemized cleanly at cost or pre-bundled: Sigiriya (~USD 35; budget alternative Pidurangala Rock ~USD 4), Dambulla (~USD 10), Temple of the Tooth (~USD 10), and Peradeniya (~USD 12); SAARC & children 6–12 enjoy 50% CCF discounts.",
+      "packingNote": "Warm cultural dry zone and mild hill evenings (22–34 C). Bring lightweight breathable clothes, sturdy walking shoes for Sigiriya and Dambulla steps, sun protection, and a modest shawl/wrap with socks for temple courtyards.",
+      "hotelExamples": "Indicative stay style: Locally owned boutique guesthouse or 3-star garden lodge in Sigiriya/Habarana (1n), hillside heritage guesthouse in Kandy (1n), and clean central boutique hotel in Colombo (1n)"
+    },
+    "5-days-budget-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Active Heritage Steps & Mountain Drives",
+      "approxDistanceKm": "~545 km total",
+      "avgDailyDrive": "2.5–4.5 hrs on transfer days",
+      "suitability": [
+        "Value-Conscious Couples",
+        "Friends & Small Groups",
+        "First-Time Visitors (8+)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) or Chauffeur-Only Optional",
+      "dietaryNote": "Traditional vegetarian, vegan, pure-veg South Indian, and halal meals are straightforward at every stop from Negombo through Nuwara Eliya.",
+      "ticketGuidance": "Private AC transport, fuel, and highway tolls are included. Official entry fees paid at cost or pre-bundled: Sigiriya (~USD 35; Pidurangala alternative ~USD 4), Dambulla (~USD 10), Temple of the Tooth (~USD 10), and optional Peradeniya (~USD 12). Tea factory tours in Nuwara Eliya are typically complimentary or ~USD 2–5.",
+      "packingNote": "Spans humid coast (31 C), hot dry plains (34 C), and chilly Nuwara Eliya nights (12–18 C). Pack trainers for rock climbs, modest temple attire, a warm fleece or light jacket for the highlands, and a compact rain jacket.",
+      "hotelExamples": "Indicative stay style: Breezy coastal guesthouse in Negombo (1n), peaceful garden eco-lodge in Sigiriya/Habarana (1n), clean hill-view boutique stay in Kandy (1n), and cozy colonial-style inn in Nuwara Eliya (1n)"
+    },
+    "4-days-city-budget-tour": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Easy Urban & Coastal Exploration",
+      "approxDistanceKm": "~530 km total (Expressway-linked)",
+      "avgDailyDrive": "2–4 hrs on transfer days",
+      "suitability": [
+        "Weekend Breakers",
+        "Business & Transit Travelers",
+        "Seniors",
+        "Families (All Ages)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Urban Dining Flexible (Chauffeur-Only Option Available)",
+      "dietaryNote": "City hubs (Kandy, Galle, Colombo) provide the island's widest choice of vegetarian, vegan, halal, seafood, and gluten-free cafés and restaurants.",
+      "ticketGuidance": "Expressway tolls and private transport are included. Galle Fort ramparts and Colombo's main colonial plazas are free; optional tickets paid at cost include Temple of the Tooth (~USD 10), Peradeniya Gardens (~USD 12), and Gangaramaya Temple (~USD 2).",
+      "packingNote": "Mostly warm tropical urban and coastal climate (25–32 C). Pack airy cotton clothing, flat walking shoes for Galle Fort cobblestones, sunglasses, compact umbrella, and a light shoulder/knee wrap for Kandy's temple.",
+      "hotelExamples": "Indicative stay style: Central hillside boutique hotel in Kandy (1n), charming heritage guesthouse inside or beside Galle Fort (1n), and modern city boutique stay in Colombo (1n)"
+    },
+    "3-days-budget-tour": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Easy Short Culture & Beach Loop",
+      "approxDistanceKm": "~430 km total",
+      "avgDailyDrive": "2–3.75 hrs/day",
+      "suitability": [
+        "Transit & Maldives Add-On Guests",
+        "Regional Weekend Travelers",
+        "Couples",
+        "Seniors & Families (All Ages)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Flexible Local Lunches & Dinners (Chauffeur-Only Option Available)",
+      "dietaryNote": "Vegetarian, vegan, halal, and family-friendly international options are easily accommodated in Kandy, Bentota, and Colombo.",
+      "ticketGuidance": "All transport, fuel, and Southern Expressway tolls are included. Optional entry fees paid at cost or bundled: Temple of the Tooth (~USD 10), Peradeniya Botanical Gardens (~USD 12), and Bentota/Madu River mangrove boat (~USD 25–35 per boat).",
+      "packingNote": "Warm beach weather (30 C) paired with mild Kandy hills (24 C). Bring swimwear, reef-safe sunscreen, light summer attire, comfortable walking sandals, and modest temple cover-up for Kandy.",
+      "hotelExamples": "Indicative stay style: Welcoming hillside boutique hotel in Kandy (1n) and beachfront resort or coastal guesthouse in Bentota (1n)"
+    },
+    "5-days-south-and-city-budget-tour": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Easy Coastal Hops & Optional Water Activities",
+      "approxDistanceKm": "~420 km total",
+      "avgDailyDrive": "1–2.5 hrs on coastal transfer days",
+      "suitability": [
+        "Beach & Sun Lovers",
+        "Friends & Couples",
+        "Families (All Ages)",
+        "Winter-Sun Short Breakers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Beachfront Seafood & Café Dining Flexible",
+      "dietaryNote": "Southern coast surf cafés and Colombo restaurants excel at vegan bowls, vegetarian curries, fresh grilled seafood, halal dining, and gluten-free menus.",
+      "ticketGuidance": "Southern Expressway tolls and private AC transfers are included. Beaches and Galle Fort are free; optional activities paid directly at cost: Bentota river safari (~USD 25–35/boat), Hikkaduwa snorkel gear (~USD 5–10), Weligama surf lesson (~USD 25–35), and seasonal Mirissa whale cruise (~USD 45–65 pp).",
+      "packingNote": "Sun-drenched coastal climate (28–32 C; calmest seas Nov–Apr). Pack reef-safe sunscreen, rash guard/swimwear, polarized sunglasses, sunhat, flip-flops plus walking sandals for Galle Fort, and a light wrap for Colombo temples.",
+      "hotelExamples": "Indicative stay style: Beachfront guesthouse or 3-star resort in Bentota (1n), boutique heritage inn near Galle Fort (1n), laid-back bay hotel in Mirissa (1n), and central city stay in Colombo (1n)"
+    },
+    "sri-lanka-6-days-budget-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Active Four-Region Highlights Loop",
+      "approxDistanceKm": "~770 km total",
+      "avgDailyDrive": "2.5–4.75 hrs on transfer days",
+      "suitability": [
+        "First-Time Visitors",
+        "Value-Conscious Couples",
+        "Small Families (8+)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) or Chauffeur-Only Optional",
+      "dietaryNote": "Straightforward vegetarian, vegan, halal, and mild-spice international dining across every overnight hub from Negombo to Galle.",
+      "ticketGuidance": "Private vehicle, fuel, and Southern Expressway tolls are included. Official site tickets paid at cost or bundled: Sigiriya (~USD 35; Pidurangala alternative ~USD 4), Dambulla (~USD 10), Temple of the Tooth (~USD 10), and Peradeniya (~USD 12). Galle Fort and Nuwara Eliya tea viewpoints are free.",
+      "packingNote": "Covers all four Sri Lankan climate zones: warm coasts (31 C), dry plains (34 C), and cool Nuwara Eliya nights (12–18 C). Pack trainers for rock stairs, warm highland sweater, light rain shell, swimwear, and temple-appropriate cover-ups.",
+      "hotelExamples": "Indicative stay style: Coastal guesthouse in Negombo (1n), garden eco-lodge in Sigiriya/Habarana (1n), heritage hillside stay in Kandy (1n), highland bungalow hotel in Nuwara Eliya (1n), and boutique fort/coastal inn in Galle (1n)"
+    },
+    "5-days-ramayana-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Elder-Friendly with Gentle Shrine Steps",
+      "approxDistanceKm": "~630 km total",
+      "avgDailyDrive": "2.5–4.5 hrs on transfer days (paced with regular rest stops)",
+      "suitability": [
+        "Ramayana Pilgrims",
+        "Multi-Generational Families",
+        "Senior Travelers",
+        "Indian & Diaspora Groups"
+      ],
+      "mealBasis": "Daily Breakfast (BB · Pure Vegetarian Noted) · Pure-Veg Half-Board Optional",
+      "dietaryNote": "Dedicated pure-vegetarian, South/North Indian, and Jain/Sattvic (no onion/garlic) meal planning with vetted restaurants and advance hotel kitchen briefings throughout.",
+      "ticketGuidance": "Core Ramayana kovils (Munneswaram, Manavari, Ramboda Hanuman, Seetha Amman, Divurumpola, Kelaniya, Panchamuga Anjaneyar) have free entry (only voluntary archana/pooja offerings apply). Optional non-shrine tickets paid at cost: Hakgala Botanical Gardens (~USD 12 foreign adult) and Temple of the Tooth (~USD 8 SAARC / ~USD 10 foreign).",
+      "packingNote": "Warm lowlands (30 C) to cool Nuwara Eliya hills (12–18 C). Pack traditional or modest temple attire (shoulders/knees covered), easy slip-on sandals plus socks for stone courtyards, a warm shawl or sweater for Ramboda/Nuwara Eliya mornings, and a compact umbrella.",
+      "hotelExamples": "Indicative stay style: Clean, elder-friendly hotel with elevator/ground-floor access in Kandy (1n), cozy heated highland hotel in Nuwara Eliya (1n), serene mountain-view stay in Ella (1n), and central city hotel in Colombo (1n)"
+    },
+    "7-days-ramayana-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Unhurried & Senior-Friendly Shrine Pacing",
+      "approxDistanceKm": "~720 km total",
+      "avgDailyDrive": "2.5–4 hrs most days (1 expressway day from Ella via Galle to Colombo)",
+      "suitability": [
+        "Senior Pilgrims",
+        "Multi-Generational Families",
+        "Spiritual Travelers",
+        "Indian & Diaspora Families"
+      ],
+      "mealBasis": "Daily Breakfast (BB · Pure Vegetarian Noted) · Pure-Veg Half-Board Optional",
+      "dietaryNote": "Full pure-vegetarian, South Indian, and Jain/Sattvic dietary coordination across Negombo, Kandy, Nuwara Eliya, Ella, and Colombo with advance hotel briefings.",
+      "ticketGuidance": "All primary Ramayana shrines (Munneswaram, Manavari, Ramboda Hanuman, Gayatri Peedam, Seetha Amman, Divurumpola, Rumassala, Kelaniya) welcome pilgrims free of charge (voluntary temple offerings/archana only). Optional botanical or heritage entries (Hakgala Gardens ~USD 12, Temple of the Tooth ~USD 8–10) are paid at cost.",
+      "packingNote": "Comfortable pace across coast and 1,868 m tea hills. Bring modest cottons for warm coastal kovils, a warm fleece or wool shawl for two cool Nuwara Eliya nights (12–17 C), easy slip-on footwear with socks, and a folding umbrella.",
+      "hotelExamples": "Indicative stay style: Restful airport-adjacent coastal hotel in Negombo (1n), accessible hillside hotel in Kandy (1n), heritage highland hotel in Nuwara Eliya (2n), scenic mountain retreat in Ella (1n), and central Colombo hotel (1n)"
+    },
+    "8-days-ramayana-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Balanced Pilgrimage with Optional Rock Climb",
+      "approxDistanceKm": "~940 km total",
+      "avgDailyDrive": "2.5–4.5 hrs on transfer days",
+      "suitability": [
+        "Devoted Ramayana Pilgrims",
+        "Families (6+)",
+        "Active Seniors",
+        "Heritage & Spiritual Travelers"
+      ],
+      "mealBasis": "Daily Breakfast (BB · Pure Vegetarian Noted) · Pure-Veg Half-Board Optional",
+      "dietaryNote": "Pure vegetarian and authentic Tamil/South Indian vegetarian kitchens are abundant in Trincomalee, Kandy, Nuwara Eliya, and Colombo; Jain requests pre-arranged with hotels.",
+      "ticketGuidance": "Major kovils — Munneswaram, clifftop Thirukoneswaram Shakti Peetham, Ramboda Hanuman, Seetha Amman, Divurumpola, Kelaniya — are free entry (voluntary pooja offerings only). Optional UNESCO entries paid at cost (SAARC 50% discount applies at CCF sites): Sigiriya (~USD 35 foreign / ~USD 18 SAARC) and Dambulla (~USD 10); Kanniya Hot Wells nominal entry (~USD 1).",
+      "packingNote": "Hot, sunny eastern coast in Trincomalee (31–34 C) contrasting with cool Nuwara Eliya evenings (12–18 C). Pack breathable modest temple attire, sunhat, slip-on sandals with socks, trainers if climbing Sigiriya, and a warm highland layer.",
+      "hotelExamples": "Indicative stay style: Coastal hotel in Negombo (1n), beachfront resort in Trincomalee/Nilaveli (1n), tranquil garden lodge in Sigiriya/Habarana (1n), hillside hotel in Kandy (1n), colonial highland stay in Nuwara Eliya (1n), valley hotel in Ella (1n), and central Colombo hotel (1n)"
+    },
+    "11-days-ramayana-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Comprehensive Island-Wide Sacred Circuit",
+      "approxDistanceKm": "~1,210 km total",
+      "avgDailyDrive": "2.5–4.5 hrs on transfer days (with 2-night hubs in Trincomalee & Nuwara Eliya)",
+      "suitability": [
+        "Devoted Ramayana Pilgrims",
+        "Multi-Generational Families",
+        "Spiritual Groups",
+        "Active Seniors"
+      ],
+      "mealBasis": "Daily Breakfast (BB · Pure Vegetarian Noted) · Pure-Veg Half-Board Recommended for Mannar",
+      "dietaryNote": "Pure vegetarian South Indian & Sri Lankan meals are widely available in Mannar, Anuradhapura, Trincomalee, Kandy, Nuwara Eliya, and Colombo; pre-arranged hotel pure-veg dinners recommended in quieter Mannar.",
+      "ticketGuidance": "Sacred kovils — Munneswaram, Manavari, Thiruketheeswaram, Thirukoneswaram, Ramboda Hanuman, Seetha Amman, Divurumpola, Kelaniya — are free entry (voluntary offerings only). Optional UNESCO Anuradhapura Sacred City permit (~USD 30 foreign / ~USD 15 SAARC; Jaya Sri Maha Bodhi itself has nominal/free worship access) and Hakgala Gardens (~USD 12) paid at cost.",
+      "packingNote": "Dry, breezy northern heat at Mannar/Talaimannar and Trincomalee (31–35 C) plus crisp mountain mornings in Nuwara Eliya (12–17 C). Pack sun protection, modest temple clothing, dark socks for sun-heated stone courtyards, light jacket for the hills, and insect repellent.",
+      "hotelExamples": "Indicative stay style: Arrival hotel in Negombo (1n), clean coastal eco-lodge in Mannar (1n), serene heritage hotel in Anuradhapura (1n), beachfront resort in Trincomalee (2n), hillside hotel in Kandy (1n), colonial highland hotel in Nuwara Eliya (2n), valley lodge in Ella (1n), and central Colombo hotel (1n)"
+    },
+    "5-days-cultural-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Moderate UNESCO Steps & Optional Cycling",
+      "approxDistanceKm": "~520 km total",
+      "avgDailyDrive": "2–3.5 hrs on transfer days",
+      "suitability": [
+        "History & Archaeology Buffs",
+        "Couples",
+        "Photographers",
+        "Active Families (8+)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Traditional Village Lunch & Half-Board Optional",
+      "dietaryNote": "Authentic dry-zone village curries and Kandy restaurants effortlessly support vegetarian, vegan, gluten-free, and halal diners.",
+      "ticketGuidance": "Official UNESCO CCF tickets are itemized at cost or pre-bundled (SAARC & children 6–12 save 50%): Sigiriya (~USD 35), Polonnaruwa (~USD 30), Dambulla (~USD 10), Temple of the Tooth (~USD 10), and Peradeniya (~USD 12). Optional Polonnaruwa bicycle hire (~USD 5–8) and licensed site guides arranged ethically on request.",
+      "packingNote": "Hot, sunny Cultural Triangle plains (30–35 C) cooling slightly in Kandy (23–28 C). Bring grippy walking shoes for Sigiriya's ~1,200 steps, light breathable sunwear, brimmed hat, modest shoulder/knee cover-up, and dark socks for Polonnaruwa and Dambulla stone terraces.",
+      "hotelExamples": "Indicative stay style: Coastal arrival stay in Negombo (1n), tranquil forest boutique lodge in Sigiriya/Habarana (2n), and heritage hillside hotel in Kandy (1n)"
+    },
+    "12-days-cultural-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Moderate UNESCO Walking, Steps & Cycling",
+      "approxDistanceKm": "~1,050 km total",
+      "avgDailyDrive": "2–3.5 hrs on transfer days (unhurried 2-night heritage hubs)",
+      "suitability": [
+        "Passionate Historians",
+        "Architecture Enthusiasts",
+        "Cultural Slow-Travelers",
+        "Photographers & Couples"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) & Curated Regional Lunches Optional",
+      "dietaryNote": "Rich regional cuisine across ancient capitals, hill estates, and Galle Fort easily supports vegetarian, vegan, gluten-free, and halal travelers with advance notice.",
+      "ticketGuidance": "Covers all six UNESCO cultural landmarks; official entrance fees itemized transparently at cost or pre-bundled (50% SAARC/child discount on CCF sites): Anuradhapura (~USD 30), Sigiriya (~USD 35), Polonnaruwa (~USD 30), Dambulla (~USD 10), Temple of the Tooth (~USD 10), Mihintale/Ritigala (~USD 3–8 each), plus optional Minneriya safari. Galle Fort ramparts are free.",
+      "packingNote": "Full seasonal range from dry-zone ruins (34 C) to cool Nuwara Eliya tea hills (13–18 C) and breezy Galle Fort (30 C). Pack sturdy trainers, modest temple wear with dark socks, sunhat, light highland fleece, rain shell, and breathable resort wear.",
+      "hotelExamples": "Indicative stay style: Coastal hotel in Negombo (1n), quiet heritage sanctuary in Anuradhapura (2n), jungle boutique lodge in Sigiriya/Habarana (3n), colonial-era hillside hotel in Kandy (2n), tea-planter estate in Nuwara Eliya (1n), and restored heritage boutique manor in Galle Fort (2n)"
+    },
+    "sri-lanka-east-coast-tour-package-8-days-7-nights": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Light Sightseeing, Optional Rock Climb & Reef Swimming",
+      "approxDistanceKm": "~760 km total",
+      "avgDailyDrive": "2.5–4.5 hrs on transfer days (balanced with coastal rest)",
+      "suitability": [
+        "May–Sep Summer Holidaymakers",
+        "Couples",
+        "Families (All Ages)",
+        "Snorkelers & Calm-Beach Lovers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Beachfront Half-Board (HB) Recommended in Pasikudah",
+      "dietaryNote": "Excellent fresh east-coast seafood alongside authentic Tamil vegetarian, vegan, halal, and family-friendly resort menus (half-board works smoothly at Pasikudah's quieter bay resorts).",
+      "ticketGuidance": "Official tickets paid at cost or pre-bundled: Sigiriya (~USD 35), Dambulla (~USD 10), Temple of the Tooth (~USD 10), and Pigeon Island Marine National Park (~USD 25–35 DWC permit per adult plus ~LKR 15,000 per private motorboat shared by your party). Thirukoneswaram Kovil and Pasikudah Lagoon are free.",
+      "packingNote": "Dry, radiant May–Sep east-coast sunshine (30–35 C). Pack reef-safe sunscreen, UV rash guard, snorkel mask if preferred, breathable beachwear, trainers for Sigiriya, and modest shoulder/knee cover-up for Thirukoneswaram and Kandy temples.",
+      "hotelExamples": "Indicative stay style: Coastal arrival hotel in Negombo (1n), serene garden lodge in Sigiriya/Habarana (1n), beachfront resort in Nilaveli/Trincomalee (2n), calm-lagoon resort in Pasikudah (2n), and hillside heritage hotel in Kandy (1n)"
+    },
+    "sri-lanka-east-coast-tour-package-10-days": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Unhurried Heritage, Optional Safari & Lagoon Leisure",
+      "approxDistanceKm": "~810 km total",
+      "avgDailyDrive": "2.5–3.75 hrs on transfer days (multiple zero-drive beach days)",
+      "suitability": [
+        "May–Sep Summer Families",
+        "Couples",
+        "Slow-Beach & Wildlife Travelers",
+        "First-Time Summer Visitors"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) Optional at Pasikudah & Cultural Triangle Lodges",
+      "dietaryNote": "Strong vegetarian, vegan, halal, and children's dining availability across Habarana lodges, Trincomalee, Pasikudah resorts, and Kandy.",
+      "ticketGuidance": "Official permits itemized at cost or pre-bundled: Sigiriya (~USD 35), Dambulla (~USD 10), Temple of the Tooth (~USD 10), Pigeon Island Marine Park (~USD 25–35 permit pp + ~LKR 15,000 boat), plus optional Minneriya elephant safari (DWC permit ~USD 35–42 pp + private jeep ~USD 50–60) and optional Polonnaruwa day loop (~USD 30).",
+      "packingNote": "Hot, dry eastern summer skies (30–35 C). Bring reef-safe sunblock, sunhat, lightweight modest temple clothing, trainers for Sigiriya, neutral tones if joining the Minneriya safari, and water shoes for coral reef edges at Pigeon Island.",
+      "hotelExamples": "Indicative stay style: Coastal arrival hotel in Negombo (1n), forest-edge boutique lodge in Sigiriya/Habarana (2n), beachfront resort in Trincomalee/Nilaveli (2n), serene shallow-bay resort in Pasikudah/Kalkudah (3n), and heritage hill hotel in Kandy (1n)"
+    },
+    "sri-lanka-east-coast-tour-package-12-days": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Active East-Coast Heritage, Surf & Highland Hikes",
+      "approxDistanceKm": "~1,100 km total",
+      "avgDailyDrive": "2.5–4 hrs on transfer days (1 scenic expressway return from Ella)",
+      "suitability": [
+        "Active Couples",
+        "Surf & Nature Travelers",
+        "May–Sep Summer Adventurers",
+        "Families with Teens"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Vibrant Surf-Town & Highland Café Dining Flexible",
+      "dietaryNote": "Arugam Bay and Ella are top Sri Lankan hubs for vegan, vegetarian, smoothie-bowl, gluten-free, and halal dining; Batticaloa and Trincomalee feature authentic Tamil veg and seafood kitchens.",
+      "ticketGuidance": "Official tickets paid at cost or bundled: Anuradhapura (~USD 30), Sigiriya (~USD 35), Pigeon Island (~USD 25–35 pp + boat), optional Kumana National Park safari (~USD 35–42 permit + jeep), and Pottuvil Lagoon canoe (~USD 20–30). Surfboard rentals (~USD 10–15/day) and lessons in Arugam Bay paid locally.",
+      "packingNote": "Dry-zone and eastern coast sunshine (30–35 C) shifting to crisp Ella mountain evenings (16–22 C). Pack surf rash guard, reef-safe sunscreen, sturdy trainers for Sigiriya and Little Adam's Peak, light fleece for Ella, modest temple wrap, and insect repellent.",
+      "hotelExamples": "Indicative stay style: Arrival hotel in Negombo (1n), heritage stay in Anuradhapura (1n), jungle boutique lodge in Sigiriya (1n), beachfront resort in Trincomalee (2n), quiet lagoon heritage inn in Batticaloa (1n), stylish surf-boutique cabanas in Arugam Bay (3n), and valley-view sanctuary in Ella (2n)"
+    },
+    "sri-lanka-east-coast-tour-package-14-days-13-nights": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Balanced Grand Summer Loop with Safari, Surf & Rail",
+      "approxDistanceKm": "~960 km total (plus ~130 km scenic rail option)",
+      "avgDailyDrive": "2.5–3.75 hrs on transfer days (multi-night beach & hill stays)",
+      "suitability": [
+        "May–Sep Summer Holidaymakers",
+        "Couples",
+        "Active Families (8+)",
+        "Wildlife, Surf & Culture Seekers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board Recommended at Wilpattu & Pasikudah",
+      "dietaryNote": "Full vegetarian, vegan, halal, and allergen-friendly support island-wide; remote Wilpattu bush lodges work best with pre-arranged half-board dining.",
+      "ticketGuidance": "Private 4x4 Wilpattu safari jeep with tracker and Ella–Kandy scenic rail seat coordination are included. Government permits itemized at cost or pre-bundled: Wilpattu DWC permit (~USD 35–42 pp), Anuradhapura (~USD 30), Pigeon Island (~USD 25–35 pp + boat), Temple of the Tooth (~USD 10), and optional Kumana safari.",
+      "packingNote": "Spans dry northern parks (34 C), sunlit eastern bays (32 C), and cool Ella/Kandy highlands (16–24 C). Pack muted safari gear, reef-safe swimwear, light sweater and rain shell for Ella, trainers for ridge walks, and modest temple attire.",
+      "hotelExamples": "Indicative stay style: Coastal hotel in Negombo (1n), intimate wildlife camp near Wilpattu (1n), heritage hotel in Anuradhapura (1n), beachfront resort in Trincomalee (2n), calm-lagoon resort in Pasikudah (2n), boutique coastal cabanas in Arugam Bay (3n), hillside retreat in Ella (2n), and heritage hotel in Kandy (1n)"
+    },
+    "sri-lanka-8-days-beach-tour-package": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Ultra-Relaxed Coastal Pace",
+      "approxDistanceKm": "~440 km total",
+      "avgDailyDrive": "30–90 mins on coastal hops (2.75 hrs expressway return)",
+      "suitability": [
+        "Winter-Sun Seekers (Nov–Apr)",
+        "Couples",
+        "Families (All Ages)",
+        "Seniors & Slow Travelers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Coastal Seafood & Resort Half-Board Optional",
+      "dietaryNote": "Effortless vegetarian, vegan, pescatarian, halal, and gluten-free dining across Bentota resorts, Galle Fort courtyards, Unawatuna, and Mirissa beach cafés.",
+      "ticketGuidance": "All private AC coastal transfers and Southern Expressway tolls are included. Beaches and Galle Fort are free; optional activities paid directly at cost: Bentota/Madu River boat (~USD 25–35/boat), Hikkaduwa reef snorkeling (~USD 5–10), and seasonal Mirissa whale-watching cruise (~USD 45–65 pp).",
+      "packingNote": "Warm, sunlit south-west coast (28–32 C; calmest swimming Nov–Apr). Pack lightweight resort attire, swimwear, reef-safe sunscreen, polarized sunglasses, wide-brim hat, flip-flops, and comfortable walking sandals for Galle Fort.",
+      "hotelExamples": "Indicative stay style: Coastal hotel in Negombo (1n), palm-fringed beach resort in Bentota (1n), reef-side boutique hotel in Hikkaduwa (1n), colonial fort manor or cove resort in Galle/Unawatuna (2n), and golden-bay boutique resort in Mirissa (2n)"
+    },
+    "sri-lanka-10-days-beach-tour-package": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Relaxed Marine Excursions & Coastal Leisure",
+      "approxDistanceKm": "~720 km total",
+      "avgDailyDrive": "30–90 mins most days (1 expressway transit ~4.25 hrs Kalpitiya to Bentota)",
+      "suitability": [
+        "Ocean & Marine-Life Lovers",
+        "Couples",
+        "Families (6+)",
+        "Snorkelers & Beginner Surfers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board Recommended in Kalpitiya",
+      "dietaryNote": "Kalpitiya eco-resorts serve fresh catch alongside tailored vegetarian/vegan plates (half-board convenient on the quiet peninsula); Weligama, Galle, and Mirissa offer abundant vegan, halal, and gluten-free cafés.",
+      "ticketGuidance": "Private AC vehicle and expressway tolls are included. Marine excursions are itemized cleanly or paid at cost: Kalpitiya spinner-dolphin & Bar Reef snorkel boat (~USD 60–90 per private boat), Bentota mangrove boat (~USD 25–35), Weligama beginner surf lesson (~USD 25–35), and seasonal Mirissa whale cruise (~USD 45–65 pp).",
+      "packingNote": "Sunny coastal breezes from Kalpitiya to Mirissa (28–33 C; Nov–Apr prime sea calm). Pack UV rash guard, reef-safe sunblock, dry bag for boat outings, light windbreaker for morning dolphin boats, polarized sunglasses, and walking sandals.",
+      "hotelExamples": "Indicative stay style: Arrival stay in Negombo (1n), beachfront eco-lodge on Kalpitiya Peninsula (2n), resort stay in Beruwala/Bentota (2n), heritage boutique hotel in Galle Fort (1n), surf-chic coastal hotel in Weligama (1n), and tranquil beachfront stay in Mirissa (2n)"
+    },
+    "sri-lanka-15-days-wildlife-tour-package": {
+      "physicalRating": 4,
+      "physicalLabel": "4/5 · Active Expedition with 4x4 Safaris & Rainforest Treks",
+      "approxDistanceKm": "~1,020 km total (plus extensive 4x4 park tracks)",
+      "avgDailyDrive": "2.5–4 hrs on inter-park days (2-night sanctuary bases)",
+      "suitability": [
+        "Wildlife Photographers",
+        "Serious Birdwatchers",
+        "Naturalists",
+        "Active Nature-Loving Families (10+)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Full-Board Bush Dining Strongly Recommended at Remote Wildlife Lodges",
+      "dietaryNote": "Safari camps, Knuckles eco-retreats, and Sinharaja rainforest lodges readily prepare vegetarian, vegan, gluten-free, and halal bush meals plus early dawn packed breakfasts when notified in advance.",
+      "ticketGuidance": "Private 4x4 safari jeeps with local trackers (Wilpattu, Minneriya, Yala, Bundala) and naturalist trek coordination (Knuckles, Sinharaja) are included. Official DWC/Forest Department permits are itemized transparently at cost or pre-bundled: ~USD 35–42 per adult each at Wilpattu, Minneriya, Horton Plains, Yala, and Bundala, plus ~USD 12–15 + mandatory local forest guide at Sinharaja.",
+      "packingNote": "All major Sri Lankan ecosystems: hot dry parks (34 C), chilly 2,100 m Horton Plains dawn (6–12 C), misty Knuckles trails, and humid Sinharaja rainforest (26 C). Pack neutral safari clothes, warm fleece/beanie, waterproof trail boots, leech socks (provided or packable), rain poncho, insect repellent, dust bag, and binoculars.",
+      "hotelExamples": "Indicative stay style: Coastal hotel in Negombo (1n), tented safari camp near Wilpattu (2n), forest eco-lodge near Habarana/Minneriya (2n), mountain conservation retreat in Knuckles foothills (2n), highland lodge near Horton Plains/Nuwara Eliya (1n), bush safari lodge near Yala/Tissamaharama (3n), rainforest eco-lodge at Sinharaja edge (2n), and departure hotel in Colombo/Negombo (1n)"
+    },
+    "08-days-sightseeing-tour-package": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Moderate UNESCO Climbs & Highland Walks",
+      "approxDistanceKm": "~760 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs on transfer days (1 scenic rail day)",
+      "suitability": [
+        "First-Time Visitors",
+        "Couples",
+        "Families (8+)",
+        "Scenic Rail & Heritage Enthusiasts"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) or Chauffeur-Only Optional",
+      "dietaryNote": "Smooth vegetarian, vegan, halal, and gluten-free dining across Sigiriya, Kandy, Nuwara Eliya, Ella's café scene, and Galle Fort.",
+      "ticketGuidance": "Scenic Nanu Oya–Ella train booking assistance is included (luggage goes privately by car). Official UNESCO and attraction entries are itemized at cost or pre-bundled: Sigiriya (~USD 35), Dambulla (~USD 10), Temple of the Tooth (~USD 10), and Peradeniya (~USD 12). Nine Arch Bridge, Little Adam's Peak, and Galle Fort are free.",
+      "packingNote": "Warm plains and coast (30–34 C) with cool evenings in Nuwara Eliya and Ella (13–19 C). Pack sturdy trainers for Sigiriya and Ella walks, light highland sweater, compact rain shell, modest temple attire with socks, and swimwear for Galle's nearby coves.",
+      "hotelExamples": "Indicative stay style: Coastal hotel in Negombo (1n), tranquil garden lodge in Sigiriya (1n), heritage hill hotel in Kandy (1n), colonial highland stay in Nuwara Eliya (1n), valley-view boutique hotel in Ella (2n), and heritage manor or coastal villa near Galle Fort (1n)"
+    },
+    "10-days-sri-lanka-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Balanced Heritage, Scenic Rail & Dawn Safari",
+      "approxDistanceKm": "~920 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs on transfer days",
+      "suitability": [
+        "First-Time Visitors",
+        "Couples",
+        "Families (8+)",
+        "Culture & Wildlife Explorers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) Optional (Recommended in Yala)",
+      "dietaryNote": "Full vegetarian, vegan, halal, and allergen support across every hub; Yala safari lodges pack early dawn breakfast boxes for 05:30 game-drive departures.",
+      "ticketGuidance": "Scenic train booking assistance is included. Official entry fees and Yala private 4x4 safari are itemized transparently at cost or pre-bundled: Anuradhapura (~USD 30), Sigiriya (~USD 35), Temple of the Tooth (~USD 10), and Yala DWC permit (~USD 35–42 pp) + private 4x4 jeep (~USD 50–65 per jeep). Galle Fort is free.",
+      "packingNote": "Hot Cultural Triangle and Yala plains (30–35 C), cool tea country (13–18 C), and sunny Galle coast (30 C). Pack grippy trainers, modest temple wear with dark socks, muted safari clothing, warm highland sweater, sunhat, and light swimwear.",
+      "hotelExamples": "Indicative stay style: Arrival hotel in Negombo (1n), quiet heritage stay in Anuradhapura (1n), forest lodge in Sigiriya (1n), hillside hotel in Kandy (1n), tea-country bungalow in Nuwara Eliya (1n), mountain boutique stay in Ella (1n), safari lodge near Yala (1n), and colonial boutique manor in Galle (2n)"
+    },
+    "07-days-sightseeing-tour-package": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Relaxed Pace with Optional Rock Climb",
+      "approxDistanceKm": "~700 km total",
+      "avgDailyDrive": "2.5–3.5 hrs most days (1 scenic descent ~4.5 hrs Nuwara Eliya to Bentota)",
+      "suitability": [
+        "Families (6+)",
+        "Couples",
+        "Active Seniors",
+        "First-Time One-Week Visitors"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) or Chauffeur-Only Optional",
+      "dietaryNote": "Easy vegetarian, vegan, halal, and mild family-friendly meals across Negombo, Sigiriya, Kandy, Nuwara Eliya, and Bentota beach resorts.",
+      "ticketGuidance": "Private AC transport, fuel, and expressway tolls are included. Official site entries paid at cost or bundled: Sigiriya (~USD 35; gentler summit views or gardens walk available for non-climbers), Temple of the Tooth (~USD 10), Peradeniya Gardens (~USD 12), and optional Bentota river boat (~USD 25–35/boat).",
+      "packingNote": "Balanced three-climate pack: warm coast and dry zone (30–34 C) plus chilly Nuwara Eliya nights (12–18 C). Bring trainers, light highland cardigan, modest temple wrap with socks, sunhat, and swimwear for Bentota.",
+      "hotelExamples": "Indicative stay style: Lagoon-side hotel in Negombo (1n), serene garden lodge in Sigiriya/Habarana (2n), heritage hill hotel in Kandy (1n), colonial highland hotel in Nuwara Eliya (1n), and beachfront resort in Bentota (1n)"
+    },
+    "sri-lanka-8-days-classic-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Classic Heritage Steps & Dawn 4x4 Safari",
+      "approxDistanceKm": "~850 km total",
+      "avgDailyDrive": "2.5–4.5 hrs on transfer days",
+      "suitability": [
+        "First-Time Visitors",
+        "Couples",
+        "Families (8+)",
+        "Culture & Safari Seekers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) Optional at Sigiriya & Yala Lodges",
+      "dietaryNote": "Vegetarian, vegan, halal, and gluten-free meals readily accommodated across every region, with early packed breakfasts for Yala's dawn game drive.",
+      "ticketGuidance": "Official tickets and safari jeep are itemized cleanly at cost or pre-bundled: Sigiriya (~USD 35), Dambulla (~USD 10), Temple of the Tooth (~USD 10), Peradeniya (~USD 12), and Yala DWC permit (~USD 35–42 pp) + private 4x4 safari jeep (~USD 50–65 per jeep; Udawalawe/Block 5 seamlessly substituted during Yala Sep–Oct closure).",
+      "packingNote": "Warm dry plains and coast (30–35 C) plus cool Nuwara Eliya tea hills (12–18 C). Pack trainers for Sigiriya and Dambulla, muted safari attire with dust scarf, light fleece for the hills, modest temple cover-up, and sunglasses.",
+      "hotelExamples": "Indicative stay style: Jungle boutique lodge in Sigiriya (2n), hillside heritage hotel in Kandy (1n), colonial tea-country hotel in Nuwara Eliya (1n), atmospheric safari lodge in Yala/Tissamaharama (1n), and heritage fort manor or coastal villa in Galle (2n)"
+    },
+    "7-days-holidays-to-sri-lanka-06-nights": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Active Week with Rock Climb, Rail & Beach",
+      "approxDistanceKm": "~720 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–4.5 hrs on transfer days (1 scenic rail day)",
+      "suitability": [
+        "Active Couples",
+        "First-Time Visitors on a 1-Week Leave",
+        "Families (8+)",
+        "Scenic Rail Enthusiasts"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) Optional",
+      "dietaryNote": "Seamless vegetarian, vegan, halal, and international dining across Sigiriya, Kandy, Nuwara Eliya, Ella, and Bentota.",
+      "ticketGuidance": "Nanu Oya–Ella scenic train coordination is included (luggage transfers privately by car). Official attraction fees paid at cost or bundled: Sigiriya (~USD 35), Temple of the Tooth (~USD 10), Peradeniya (~USD 12), and optional Bentota river cruise (~USD 25–35/boat). Nine Arch Bridge and Little Adam's Peak are free.",
+      "packingNote": "Diverse microclimates in one week: 34 C Sigiriya, 13 C Nuwara Eliya/Ella evenings, and 31 C Bentota beach. Pack comfortable trainers, warm pullover, compact umbrella, modest temple cover-up, and reef-safe beachwear.",
+      "hotelExamples": "Indicative stay style: Garden lodge in Sigiriya (1n), heritage hillside hotel in Kandy (1n), tea-estate hotel in Nuwara Eliya (1n), valley-view boutique stay in Ella (1n), and palm-fringed beachfront resort in Bentota (2n)"
+    },
+    "14-days-sightseeing-tour": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Complete Two-Week Heritage, Dual-Safari & Rail Loop",
+      "approxDistanceKm": "~1,100 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs on transfer days (balanced with 2-night hubs)",
+      "suitability": [
+        "Two-Week Grand Tour Travelers",
+        "Couples",
+        "Families (8+)",
+        "Wildlife & Culture Lovers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board Optional at Wilpattu & Yala Lodges",
+      "dietaryNote": "Full vegetarian, vegan, halal, and gluten-free support across all 10 stops; wildlife lodges prepare early breakfast packs for dawn safaris in Wilpattu and Yala.",
+      "ticketGuidance": "Scenic Nanu Oya–Ella train coordination is included. Official heritage tickets and both private 4x4 safaris are itemized at cost or pre-bundled: Anuradhapura (~USD 30), Sigiriya (~USD 35), Polonnaruwa (~USD 30), Temple of the Tooth (~USD 10), Wilpattu & Yala DWC permits (~USD 35–42 pp each) + private 4x4 jeeps (~USD 50–65 per drive), plus optional Mirissa whale cruise.",
+      "packingNote": "Complete island sweep from 34 C dry-zone parks to 13 C hill country and 30 C southern coves. Bring trainers, muted safari clothes, warm highland layer, rain shell, modest temple attire with socks, swimwear, and binoculars.",
+      "hotelExamples": "Indicative stay style: Arrival hotel in Negombo (1n), bush safari camp near Wilpattu (1n), heritage hotel in Anuradhapura (1n), forest lodge in Sigiriya (2n), hillside hotel in Kandy (1n), colonial estate in Nuwara Eliya (1n), valley-view retreat in Ella (2n), safari lodge near Yala (1n), beachfront boutique hotel in Mirissa (2n), and heritage manor in Galle Fort (1n)"
+    },
+    "sri-lanka-3-days-south-tour": {
+      "physicalRating": 1,
+      "physicalLabel": "1/5 · Easy Short Southern Coastal Escape",
+      "approxDistanceKm": "~370 km total",
+      "avgDailyDrive": "1–2.5 hrs/day via Southern Expressway",
+      "suitability": [
+        "Short-Break & Weekend Travelers",
+        "Couples",
+        "Families (All Ages)",
+        "Seniors & Transit Guests"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Beachside & Fort Café Dining Flexible",
+      "dietaryNote": "Galle Fort, Unawatuna, and Mirissa provide effortless vegetarian, vegan, fresh seafood, halal, and gluten-free dining.",
+      "ticketGuidance": "Southern Expressway tolls and private AC vehicle are included. Galle Fort and Mirissa beaches are free; optional excursions paid directly at cost: Bentota/Madu River mangrove boat (~USD 25–35/boat) and seasonal Mirissa whale-watching cruise (~USD 45–65 pp).",
+      "packingNote": "Warm, sunny southern coastline (29–32 C; peak calm seas Nov–Apr). Pack airy linens, swimwear, reef-safe sunscreen, sunglasses, sunhat, and comfortable sandals for Galle Fort ramparts.",
+      "hotelExamples": "Indicative stay style: Restored colonial fort inn or cove hotel in Galle/Unawatuna (1n) and beachfront boutique stay in Mirissa/Galle (1n)"
+    },
+    "sri-lanka-10-days-sightseeing-tour": {
+      "physicalRating": 4,
+      "physicalLabel": "4/5 · Active Hiking (Horton Plains 9 km) & UNESCO Climbs",
+      "approxDistanceKm": "~890 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2–3.5 hrs on transfer days",
+      "suitability": [
+        "Active Couples",
+        "Hiking & Nature Enthusiasts",
+        "Families (10+)",
+        "Photographers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Packed Dawn Breakfasts for Horton Plains & Yala",
+      "dietaryNote": "Full vegetarian, vegan, halal, and allergen support; Nuwara Eliya and Yala hotels provide packed breakfasts for early 05:30 trail and safari departures.",
+      "ticketGuidance": "Nanu Oya–Ella scenic train coordination is included. Official tickets & safari fees itemized at cost or pre-bundled: Sigiriya (~USD 35), Temple of the Tooth (~USD 10), Horton Plains DWC permit (~USD 35–41 pp), and Yala DWC permit (~USD 35–42 pp) + private 4x4 safari jeep (~USD 50–65). Optional Minneriya safari on Day 3.",
+      "packingNote": "Wide temperature range: frosty dawn at 2,100 m Horton Plains (6–12 C) to 34 C dry plains at Sigiriya and Yala. Pack broken-in hiking shoes, warm fleece/windbreaker, rain jacket, muted safari clothing, modest temple wrap, and swimwear.",
+      "hotelExamples": "Indicative stay style: Arrival stay in Negombo (1n), forest-edge boutique lodge in Sigiriya (2n), hillside hotel in Kandy (1n), highland bungalow hotel in Nuwara Eliya (2n), mountain retreat in Ella (1n), safari lodge near Yala (1n), and colonial boutique manor in Galle (1n)"
+    },
+    "sri-lanka-12-days-sightseeing-tour": {
+      "physicalRating": 4,
+      "physicalLabel": "4/5 · Active Mountain Trekking (Knuckles) & Full Island Loop",
+      "approxDistanceKm": "~1,000 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2–3.5 hrs on transfer days (with Knuckles trailhead transfers)",
+      "suitability": [
+        "Trekking & Cloud-Forest Lovers",
+        "Active Couples",
+        "Adventure Families (10+)",
+        "Photographers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board Strongly Recommended at Knuckles Eco-Lodge",
+      "dietaryNote": "Knuckles mountain lodges cook wholesome farm-to-table Sri Lankan vegetarian, vegan, and non-veg meals; urban and coastal hubs cover halal and gluten-free needs easily.",
+      "ticketGuidance": "Scenic Nanu Oya–Ella rail coordination is included. Official tickets, trekking permit, and Yala safari are itemized transparently at cost or pre-bundled: Anuradhapura (~USD 30), Sigiriya (~USD 35), Temple of the Tooth (~USD 10), Knuckles Conservation Forest permit + local naturalist guide (~USD 25–40 pp), and Yala DWC permit (~USD 35–42 pp) + private 4x4 jeep.",
+      "packingNote": "Humid cloud-forest trails in Knuckles require grippy hiking shoes, breathable quick-dry layers, rain jacket, insect repellent, and leech socks (arranged locally); pair with warm fleece for Nuwara Eliya (13 C), modest temple wear, and beachwear for Mirissa/Galle.",
+      "hotelExamples": "Indicative stay style: Coastal stay in Negombo (1n), heritage hotel in Anuradhapura (1n), jungle lodge in Sigiriya (1n), hill hotel in Kandy (1n), rustic-chic eco-lodge in Knuckles foothills (2n), tea-country stay in Nuwara Eliya (1n), valley hotel in Ella (1n), safari lodge near Yala (1n), bay boutique hotel in Mirissa (1n), and colonial manor in Galle Fort (1n)"
+    },
+    "sri-lanka-13-days-sightseeing-tour": {
+      "physicalRating": 5,
+      "physicalLabel": "5/5 · Challenging Dawn Mountain Ascent (Adam's Peak ~5,500 Steps)",
+      "approxDistanceKm": "~1,060 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs on transfer days (recovery afternoon post-climb)",
+      "suitability": [
+        "Fit Hikers & Adventurers",
+        "Active Couples",
+        "Mountain & Culture Enthusiasts (12+)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board Recommended at Hatton / Adam's Peak Base",
+      "dietaryNote": "Energizing carbohydrate-rich vegetarian, vegan, and balanced hotel meals available across every stop; tea-trail bungalows near Hatton easily prepare pre-climb snacks and halal/gluten-free menus.",
+      "ticketGuidance": "Adam's Peak (Sri Pada) pilgrimage trail has no entry fee (best climbed Dec–May; off-season guests enjoy Hatton's Castlereagh Reservoir tea trails instead). Scenic train coordination is included. Official UNESCO/wildlife permits itemized at cost or bundled: Sigiriya (~USD 35), Polonnaruwa (~USD 30), Temple of the Tooth (~USD 10), and Yala DWC permit (~USD 35–42 pp) + private 4x4 jeep.",
+      "packingNote": "Pre-dawn summit temperatures at 2,243 m Adam's Peak drop to 5–10 C with brisk wind — pack thermal base layer, warm fleece/windproof shell, headlamp, supportive trail shoes, and trekking poles (optional), alongside tropical attire for Sigiriya, Yala, Galle, and Bentota.",
+      "hotelExamples": "Indicative stay style: Arrival hotel in Negombo (1n), jungle boutique lodge in Sigiriya (2n), hillside hotel in Kandy (1n), lakeside tea bungalow or mountain lodge in Hatton/Nallathanniya (1n), colonial hotel in Nuwara Eliya (1n), valley retreat in Ella (2n), safari lodge near Yala (1n), heritage fort hotel in Galle (1n), and restorative beach resort in Bentota (2n)"
+    },
+    "sri-lanka-8-days-sightseeing-tour": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Relaxed-Balanced Sightseeing, Rail & Beach",
+      "approxDistanceKm": "~730 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs most days (1 afternoon descent ~4.5 hrs Ella to Bentota)",
+      "suitability": [
+        "Families (6+)",
+        "Couples",
+        "First-Time Visitors",
+        "Relaxed Cultural & Beach Travelers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) Optional",
+      "dietaryNote": "Effortless vegetarian, vegan, halal, and child-friendly dining across Negombo, Sigiriya, Kandy, Nuwara Eliya, Ella, and Bentota's beachfront resorts.",
+      "ticketGuidance": "Nanu Oya–Ella scenic train booking assistance is included (luggage transfers privately by car). Official UNESCO tickets paid at cost or bundled: Dambulla (~USD 10), Sigiriya (~USD 35), Temple of the Tooth (~USD 10), and Peradeniya (~USD 12), plus optional Bentota river boat (~USD 25–35/boat).",
+      "packingNote": "Warm lowlands and Bentota coast (30–34 C) balanced by cool tea-country evenings (13–19 C). Bring comfortable trainers for Sigiriya/Dambulla, warm cardigan for Nuwara Eliya/Ella, modest temple wrap with socks, and swimwear.",
+      "hotelExamples": "Indicative stay style: Lagoon hotel in Negombo (1n), garden lodge in Sigiriya (1n), heritage hillside stay in Kandy (1n), colonial highland hotel in Nuwara Eliya (1n), mountain-view retreat in Ella (1n), and calm beachfront resort in Bentota (2n)"
+    },
+    "sri-lanka-9-days-sightseeing-tour": {
+      "physicalRating": 4,
+      "physicalLabel": "4/5 · Active Adventure (Kitulgala Rafting, Climbs & Safari)",
+      "approxDistanceKm": "~880 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs on transfer days",
+      "suitability": [
+        "Adventure Couples",
+        "Active Families (10+)",
+        "Friends Groups",
+        "Outdoor & Wildlife Enthusiasts"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Riverside Eco-Lodge Half-Board Recommended in Kitulgala",
+      "dietaryNote": "Kitulgala riverside camps and island-wide hubs easily prepare energizing vegetarian, vegan, halal, and gluten-free meals when noted ahead.",
+      "ticketGuidance": "Scenic Nanu Oya–Ella train assistance is included. Adventure & official park fees itemized transparently at cost or pre-bundled: Kitulgala Grade 2–3 Kelani River white-water rafting with certified safety crew (~USD 25–35 pp), Sigiriya (~USD 35), Temple of the Tooth (~USD 10), and Yala DWC permit (~USD 35–42 pp) + private 4x4 jeep.",
+      "packingNote": "Pack quick-dry water shoes or strapped sandals, swimwear, and a dry bag for Kitulgala rafting; grippy trainers for Sigiriya and Ella; light fleece for Nuwara Eliya (13 C); neutral safari clothes; and modest temple wear.",
+      "hotelExamples": "Indicative stay style: Forest boutique lodge in Sigiriya (1n), hillside heritage hotel in Kandy (1n), riverside rainforest eco-lodge in Kitulgala (1n), colonial estate in Nuwara Eliya (1n), valley-view hotel in Ella (1n), safari lodge near Yala (1n), and colonial boutique manor in Galle (2n)"
+    },
+    "sri-lanka-one-week-holiday-tour-package": {
+      "physicalRating": 2,
+      "physicalLabel": "2/5 · Balanced Sightseeing & Optional Rock Climb",
+      "approxDistanceKm": "~750 km total",
+      "avgDailyDrive": "2.5–4.5 hrs on transfer days (effortless 45-min final airport hop)",
+      "suitability": [
+        "One-Week Holidaymakers",
+        "Couples",
+        "Families (6+)",
+        "First-Time Visitors"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Curated Galle Fort & Colombo Dining Flexible",
+      "dietaryNote": "Smooth vegetarian, vegan, halal, and allergen-friendly dining at every hub, culminating in Galle Fort and Colombo's celebrated culinary scene.",
+      "ticketGuidance": "All private AC transfers and Southern/Katunayake Expressway tolls are included. Official site tickets paid at cost or bundled: Sigiriya (~USD 35), Temple of the Tooth (~USD 10), Peradeniya Gardens (~USD 12), and optional Colombo museum/temple entries (~USD 2–5). Galle Fort ramparts are free.",
+      "packingNote": "Covers dry plains (34 C), crisp Nuwara Eliya hills (12–18 C), and breezy Galle/Colombo coasts (30 C). Pack trainers for Sigiriya, warm cardigan for tea country, modest temple shawl, sunhat, and smart-casual evening wear for Colombo.",
+      "hotelExamples": "Indicative stay style: Garden lodge in Sigiriya (1n), heritage hillside stay in Kandy (1n), tea-country boutique hotel in Nuwara Eliya (1n), restored colonial manor in Galle Fort (2n), and boutique city hotel in Colombo (1n)"
+    },
+    "sri-lanka-18-days-heritage-and-coastal-odyssey-17-nights": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Unhurried North-to-South Odyssey with Dual Safaris & Rail",
+      "approxDistanceKm": "~1,620 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–4 hrs on transfer days (generous multi-night bases)",
+      "suitability": [
+        "Long-Stay Cultural Explorers",
+        "Slow-Travel Couples",
+        "Return Visitors to Asia",
+        "Active Seniors & Families (8+)"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Regional Culinary Discovery (Jaffna, East Coast, Highlands & Galle)",
+      "dietaryNote": "Celebrates Sri Lanka's full culinary diversity — Jaffna Tamil vegetarian/seafood kitchens, east-coast halal & coastal curries, highland teas, and Colombo fine dining — with easy vegan and gluten-free adaptation.",
+      "ticketGuidance": "Scenic Nanu Oya–Ella train booking assistance is included. Official heritage, marine, and dual-park permits itemized cleanly at cost or pre-bundled: Anuradhapura (~USD 30), Sigiriya (~USD 35), Polonnaruwa (~USD 30 optional), Temple of the Tooth (~USD 10), Pigeon Island (~USD 25–35 pp + boat), and Wilpattu + Yala DWC permits (~USD 35–42 pp each) + private 4x4 jeeps (~USD 50–65 per drive). Jaffna Fort and Nallur Kovil are free.",
+      "packingNote": "Spans the entire island: hot, dry northern Jaffna peninsula & eastern bays (31–36 C), cool 1,868 m tea highlands (12–18 C), and southern ramparts (30 C). Pack breathable sunwear, modest Hindu/Buddhist temple attire (men remove shirts inside Nallur Kovil inner sanctum if entering), muted safari clothes, warm highland fleece, sturdy trainers, and reef-safe swimwear.",
+      "hotelExamples": "Indicative stay style: Arrival hotel in Negombo (1n), safari camp near Wilpattu (1n), heritage city hotel in Jaffna (2n), quiet ancient-city stay in Anuradhapura (1n), beachfront resort in Trincomalee/Nilaveli (2n), forest lodge in Sigiriya (2n), hillside heritage hotel in Kandy (1n), tea-country bungalow in Nuwara Eliya (1n), mountain retreat in Ella (2n), safari lodge near Yala (1n), colonial manor in Galle Fort (2n), and boutique city hotel in Colombo (1n)"
+    },
+    "sri-lanka-11-days-tour-package-10-nights": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Classic Heritage, Scenic Rail, Safari & Whale Coast",
+      "approxDistanceKm": "~920 km total (plus ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–3.5 hrs on transfer days (with 2 restful Mirissa beach nights)",
+      "suitability": [
+        "First-Time Visitors",
+        "Couples",
+        "Families (8+)",
+        "Culture, Wildlife & Ocean Seekers"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Half-Board (HB) Optional at Yala & Sigiriya",
+      "dietaryNote": "Smooth vegetarian, vegan, halal, and gluten-free meals across every region, plus early packed breakfasts for Yala's dawn safari and optional Mirissa whale cruises.",
+      "ticketGuidance": "Nanu Oya–Ella scenic train coordination is included. Official tickets and excursions itemized transparently at cost or pre-bundled: Anuradhapura (~USD 30), Sigiriya (~USD 35), Temple of the Tooth (~USD 10), Yala DWC permit (~USD 35–42 pp) + private 4x4 safari jeep (~USD 50–65), and optional ethical Mirissa whale-watching cruise (~USD 45–65 pp, Nov–Apr).",
+      "packingNote": "Dry Cultural Triangle & Yala (30–35 C), crisp tea hills (13–18 C), and golden southern beaches (30 C). Pack grippy trainers, modest temple wear with dark socks, muted safari clothing, warm highland sweater, reef-safe sunblock, and seasickness tablets if joining a whale boat.",
+      "hotelExamples": "Indicative stay style: Coastal arrival hotel in Negombo (1n), heritage stay in Anuradhapura (1n), forest lodge in Sigiriya (1n), hillside hotel in Kandy (1n), colonial highland hotel in Nuwara Eliya (1n), valley boutique stay in Ella (1n), safari lodge near Yala (1n), beachfront boutique resort in Mirissa (2n), and colonial manor in Galle Fort (1n)"
+    },
+    "sri-lanka-13-days-surf-and-heritage-tour-package-12-nights": {
+      "physicalRating": 3,
+      "physicalLabel": "3/5 · Active Surf, Heritage Climbs & Safari Circuit",
+      "approxDistanceKm": "~1,110 km total (optional ~62 km scenic rail)",
+      "avgDailyDrive": "2.5–4 hrs on transfer days (3-night Arugam Bay & 2-night Weligama surf bases)",
+      "suitability": [
+        "Surfers (Beginner to Intermediate)",
+        "Active Couples",
+        "Friends & Surf Groups",
+        "Families with Teens"
+      ],
+      "mealBasis": "Daily Breakfast (BB) · Laid-Back Surf-Town Café Dining Flexible",
+      "dietaryNote": "Arugam Bay, Ella, Weligama, and Galle are Sri Lanka's premier hubs for plant-based, vegan, vegetarian, high-protein, gluten-free, and halal café dining.",
+      "ticketGuidance": "Optional Nanu Oya–Ella scenic rail assistance is included; surfboards travel cleanly on roof racks or inside KDH vans upon notice. Official permits itemized at cost or pre-bundled: Sigiriya (~USD 35), Temple of the Tooth (~USD 10), and Yala/Kumana DWC permit (~USD 35–42 pp) + private 4x4 safari jeep (~USD 50–65). Surfboard rentals (~USD 10–15/day) and local instructors paid directly at point breaks.",
+      "packingNote": "Year-round dual-coast surf loop (Arugam Bay peaks May–Sep; Weligama peaks Nov–Apr). Pack zinc/reef-safe surf sunscreen, long-sleeve rash guard, reef booties for point breaks, trainers for Sigiriya/Ella, light fleece for highland evenings, neutral safari attire, and modest temple wrap.",
+      "hotelExamples": "Indicative stay style: Arrival stay in Negombo (1n), garden lodge in Sigiriya (1n), hillside hotel in Kandy (1n), valley-view boutique stay in Ella (2n), stylish beachfront surf cabanas in Arugam Bay (3n), bush safari lodge near Yala (1n), oceanfront surf-boutique hotel in Weligama (2n), and colonial heritage inn in Galle Fort (1n)"
+    }
+  }
+}

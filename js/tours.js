@@ -16,11 +16,20 @@
 
   const cleanAmp = (s) => String(s || '').replace(/\s+&\s+/g, ' and ');
 
+  const CATEGORY_ALIAS_MAP = {
+    'beach-wildlife': ['beach', 'wildlife'],
+    'cultural-ramayana': ['cultural', 'ramayana'],
+    'day-tours': ['colombo-day', 'kandy-day'],
+    'round-tours': ['honeymoon', 'budget', 'ramayana', 'cultural', 'east-coast', 'beach', 'wildlife', 'sightseeing']
+  };
+
   let filtered = tours.slice();
   if (rawCat && rawCat !== 'all') {
+    const aliasCats = CATEGORY_ALIAS_MAP[rawCat];
     filtered = filtered.filter((t) => {
       const cat = String(t.category || '').toLowerCase();
       const sl = String(t.slug || '').toLowerCase();
+      if (aliasCats) return aliasCats.includes(cat);
       return cat === rawCat || cat.includes(rawCat) || sl.includes(rawCat);
     });
   } else if (rawType === 'day' || rawType === 'round') {
@@ -49,6 +58,103 @@
     if (descEl) descEl.textContent = 'Tailor-made 3 to 18-day Sri Lanka itineraries blending heritage, misty tea hills, wildlife safaris, and golden beaches.';
   }
 
+  // Render Left-Aligned Topic/Sub-Topic Overview + Right-Aligned Parallel Blurred Sri Lanka Scenes
+  const TOPIC_VISUALS = {
+    day: ['assets/images/sltda/colombo.webp', 'assets/images/tours/kandy-temple-of-tooth.webp'],
+    round: ['assets/images/tours/nine-arch-bridge-train.webp', 'assets/images/tours/sigiriya-pidurangala-view.webp'],
+    ramayana: ['assets/images/tours/seetha-amman-temple.webp', 'assets/images/tours/ravana-falls-ella.webp'],
+    honeymoon: ['assets/images/tours/ceylon-tea-bungalow-villa.webp', 'assets/images/tours/mirissa-coconut-tree-hill.webp'],
+    'east-coast': ['assets/images/tours/trincomalee-nilaveli-beach.webp', 'assets/images/tours/koneswaram-temple-trincomalee.webp'],
+    wildlife: ['assets/images/tours/yala-leopard.webp', 'assets/images/tours/udawalawe-elephants.webp'],
+    beach: ['assets/images/tours/unawatuna-golden-beach.webp', 'assets/images/tours/sri-lanka-south-coast-surf.webp'],
+    all: ['assets/images/tours/nine-arch-bridge-train.webp', 'assets/images/tours/galle-dutch-fort-lighthouse.webp']
+  };
+
+  const TOPIC_LINKS = [
+    { label: 'All Tours (46)', href: 'tours.html', active: !rawCat && !rawType },
+    { label: 'Day Tours (9)', href: 'tours.html?type=day', active: rawType === 'day' },
+    { label: 'Colombo Day', href: 'tours.html?category=colombo-day', active: rawCat === 'colombo-day' },
+    { label: 'Kandy Day', href: 'tours.html?category=kandy-day', active: rawCat === 'kandy-day' },
+    { label: 'Round Tours (37)', href: 'tours.html?type=round', active: rawType === 'round' },
+    { label: 'Honeymoon', href: 'tours.html?category=honeymoon', active: rawCat === 'honeymoon' },
+    { label: 'Budget', href: 'tours.html?category=budget', active: rawCat === 'budget' },
+    { label: 'Ramayana Tours', href: 'tours.html?category=ramayana', active: rawCat === 'ramayana' },
+    { label: 'Cultural', href: 'tours.html?category=cultural', active: rawCat === 'cultural' },
+    { label: 'East Coast', href: 'tours.html?category=east-coast', active: rawCat === 'east-coast' },
+    { label: 'Beach & Wildlife', href: 'tours.html?category=beach-wildlife', active: rawCat === 'beach' || rawCat === 'wildlife' || rawCat === 'beach-wildlife' },
+    { label: 'Sightseeing', href: 'tours.html?category=sightseeing', active: rawCat === 'sightseeing' }
+  ];
+
+  const topicEyebrowEl = document.getElementById('topic-eyebrow');
+  const topicHeadingEl = document.getElementById('topic-heading');
+  const topicLeadEl = document.getElementById('topic-lead');
+  const topicPillsEl = document.getElementById('topic-sub-pills');
+  const topicVisualEl = document.getElementById('topic-parallel-visual');
+
+  if (topicPillsEl) {
+    topicPillsEl.innerHTML = TOPIC_LINKS.map((item) =>
+      `<a class="topic-sub-pill${item.active ? ' is-active' : ''}" href="${item.href}">${item.label}</a>`
+    ).join('');
+  }
+
+  if (topicEyebrowEl && topicHeadingEl && topicLeadEl) {
+    if (rawCat.includes('ramayana')) {
+      topicEyebrowEl.textContent = 'SACRED RAMAYANA TRAIL · 4 ROUTES';
+      topicHeadingEl.textContent = 'Ramayana Heritage Tours';
+      topicLeadEl.textContent = 'Private chauffeur-guided journeys across Munneswaram, Manavari, Ramboda Hanuman Temple, Seetha Amman, and Koneswaram.';
+    } else if (rawType === 'day' || rawCat.includes('-day')) {
+      topicEyebrowEl.textContent = `PRIVATE DAY TOURS · ${filtered.length} ROUTES`;
+      topicHeadingEl.textContent = rawCat === 'kandy-day' ? 'Kandy Day Tours' : (rawCat === 'colombo-day' ? 'Colombo Day Tours' : 'Sri Lanka Day Tours');
+      topicLeadEl.textContent = 'Single-day private departures with licensed chauffeur-guides — explore ancient citadels, tea hills, or coastal forts at your own rhythm.';
+    } else if (rawCat || rawType === 'round') {
+      const activeMeta = TOPIC_LINKS.find((l) => l.active);
+      topicEyebrowEl.textContent = `PRIVATE ROUND TOURS · ${filtered.length} ROUTES`;
+      topicHeadingEl.textContent = activeMeta ? activeMeta.label : 'Sri Lanka Round Tours';
+      topicLeadEl.textContent = 'Multi-day bespoke loops pairing UNESCO heritage, misty tea estates, wildlife safaris, and calm golden bays.';
+    }
+  }
+
+  if (topicVisualEl) {
+    const key = rawCat.includes('ramayana')
+      ? 'ramayana'
+      : (rawType === 'day' || rawCat.includes('-day'))
+        ? 'day'
+        : (TOPIC_VISUALS[rawCat] ? rawCat : (rawType === 'round' ? 'round' : 'all'));
+    const imgs = TOPIC_VISUALS[key] || TOPIC_VISUALS.all;
+    topicVisualEl.innerHTML = `
+      <figure class="cv-parallax-frame" data-parallax-speed="0.06">
+        <img class="cv-parallax-frame__img" src="${imgs[0]}" alt="" loading="lazy">
+      </figure>
+      <figure class="cv-parallax-frame cv-parallax-frame--offset" data-parallax-speed="-0.06">
+        <img class="cv-parallax-frame__img" src="${imgs[1]}" alt="" loading="lazy">
+      </figure>
+    `;
+
+    if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const frames = Array.from(topicVisualEl.querySelectorAll('.cv-parallax-frame'));
+      let ticking = false;
+      const updateParallax = () => {
+        ticking = false;
+        const vh = window.innerHeight || 800;
+        frames.forEach((f) => {
+          const r = f.getBoundingClientRect();
+          const sp = Number(f.getAttribute('data-parallax-speed') || '0.06');
+          const shift = Math.max(-28, Math.min(28, ((r.top + r.height * 0.5) - vh * 0.5) * sp));
+          f.style.setProperty('--cv-parallax-y', `${shift.toFixed(1)}px`);
+        });
+      };
+      const onScroll = () => {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateParallax);
+        }
+      };
+      updateParallax();
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+    }
+  }
+
   if (!filtered.length) {
     gridEl.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:3rem;background:#fff;border-radius:1rem;border:1px dashed rgba(15,44,35,0.2);">No packages found for this category. <a href="tours.html" style="color:#9f7520;font-weight:700;">View all 46 tours &rarr;</a></div>';
     return;
@@ -66,9 +172,14 @@
           <span class="tour-card__cat">${cleanAmp(t.categoryLabel)}</span>
           <h2 class="tour-card__title">${cleanAmp(t.title)}</h2>
           <p class="tour-card__route">${routeText}</p>
+          <div class="tour-card__perks" aria-label="Included highlights">
+            <span>Private AC</span>
+            <span>Chauffeur-Guide</span>
+            <span>Customisable</span>
+          </div>
           <div class="tour-card__footer">
             <span>${cleanAmp(t.bestSeason)}</span>
-            <span class="tour-card__cta">View Itinerary &rarr;</span>
+            <span class="tour-card__cta">Explore Tour &rarr;</span>
           </div>
         </div>
       </a>

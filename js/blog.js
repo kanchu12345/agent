@@ -183,6 +183,70 @@
       ]
     },
     {
+      id: 'guide-visa-eta-entry',
+      category: 'guide',
+      categoryLabel: 'Travel Guide',
+      date: 'Planning Guide',
+      title: 'Sri Lanka Tourist Visa (ETA) and Entry Checklist for Travellers',
+      excerpt: 'A clear overview of tourist visa applications, passport validity rules, and arrival essentials before landing in Colombo.',
+      summary: 'Before flying into Bandaranaike International Airport, international travellers should verify current ETA/visa eligibility on the official Sri Lanka Immigration portal, ensure at least six months of passport validity, and keep return flight and accommodation confirmations handy for smooth entry.',
+      image: 'assets/images/tours/galle-dutch-fort-lighthouse.webp',
+      source: 'Ceylon Voyage Travel Desk',
+      highlights: [
+        'Always verify current fee-exempt countries on the official ETA portal',
+        'Carry a passport valid for at least 6 months from your arrival date',
+        'Keep digital and printed copies of your itinerary and return tickets'
+      ]
+    },
+    {
+      id: 'guide-summer-sri-lanka',
+      category: 'guide',
+      categoryLabel: 'Travel Guide',
+      date: 'Seasonal Guide',
+      title: 'Is Sri Lanka Good to Visit in Summer? (May to September)',
+      excerpt: 'Discover why European summer months bring calm turquoise seas on the East Coast, prime wildlife gatherings, and crisp hill-country mornings.',
+      summary: 'While southwest beaches experience occasional monsoon showers from May to September, Sri Lanka’s East Coast — including Trincomalee, Pasikudah, and Arugam Bay — enjoys dry skies and glassy seas. Pair eastern beaches with the Cultural Triangle, Minneriya’s wild elephant gathering, and misty tea estates.',
+      image: 'assets/images/tours/koneswaram-temple-trincomalee.webp',
+      source: 'Trincomalee • Pasikudah • Cultural Triangle',
+      highlights: [
+        'Prime dry weather along Trincomalee, Nilaveli, Pasikudah, and Arugam Bay',
+        'Ideal months for wild elephant congregations in Minneriya and Kaudulla',
+        'Cool, photogenic mornings across Kandy, Nuwara Eliya, and Ella'
+      ]
+    },
+    {
+      id: 'guide-year-round-climate',
+      category: 'guide',
+      categoryLabel: 'Travel Guide',
+      date: 'Climate Guide',
+      title: 'Why Sri Lanka Works as a Year-Round Holiday Destination',
+      excerpt: 'Two alternating monsoon winds mean sunshine is always waiting on one side of the island — here is how to route every month smartly.',
+      summary: 'Sri Lanka’s compact geography and dual-monsoon system let private travellers enjoy sunny beaches in every season. Visit the South and West coasts between November and April, and pivot to the sunlit East and North coasts between May and September — with heritage sites accessible almost all year.',
+      image: 'assets/images/tours/nuwara-eliya-tea-estates.webp',
+      source: 'Island-Wide Routing Guide',
+      highlights: [
+        'Nov–Apr: Calm seas in Galle, Mirissa, Weligama, and Bentota',
+        'May–Sep: Sunshine in Trincomalee, Pasikudah, and Arugam Bay',
+        'Year-round highlight: Sigiriya, Kandy, and scenic tea-country drives'
+      ]
+    },
+    {
+      id: 'guide-10-day-itinerary',
+      category: 'guide',
+      categoryLabel: 'Travel Guide',
+      date: 'Itinerary Blueprint',
+      title: 'The Classic 10-Day Sri Lanka Route for First-Time Visitors',
+      excerpt: 'Balance ancient rock fortresses, royal lake temples, misty tea trains, leopard safaris, and golden south-coast sunsets in one smooth loop.',
+      summary: 'Ten days is the ideal window to experience Sri Lanka’s full diversity without rushing. Start in Negombo, explore Sigiriya and Dambulla, visit Kandy’s sacred Temple of the Tooth, ride the scenic train from Kandy or Nanu Oya to Ella, track wildlife in Yala, and unwind along Galle Fort and the South Coast.',
+      image: 'assets/images/tours/nine-arch-bridge-train.webp',
+      source: 'Negombo • Sigiriya • Kandy • Ella • Yala • Galle',
+      highlights: [
+        'Average travel-day drives stay comfortably between 2.5 and 3.5 hours',
+        'Pairs UNESCO heritage, scenic highland rail, safari, and coast',
+        'Every overnight stop can be tailored to 3★, 4★, or boutique luxury stays'
+      ]
+    },
+    {
       id: 'blog-beaches',
       category: 'guide',
       categoryLabel: 'Travel Guide',

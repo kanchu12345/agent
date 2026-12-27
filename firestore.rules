@@ -1,0 +1,127 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function userRole() {
+      return isSignedIn() && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        ? get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role
+        : '';
+    }
+
+    function isCmsUser() {
+      return isSignedIn() && userRole() in ['super_admin', 'editor', 'viewer'];
+    }
+
+    function isAdmin() {
+      return isSignedIn() && userRole() in ['super_admin', 'editor'];
+    }
+
+    function isSuperAdmin() {
+      return isSignedIn() && userRole() == 'super_admin';
+    }
+
+    function isPublished() {
+      return !('status' in resource.data) || resource.data.status == 'published';
+    }
+
+    // Active page content documents (site_content/{pageKey})
+    match /site_content/{pageKey} {
+      allow read: if isPublished() || isCmsUser();
+      allow write: if isAdmin();
+    }
+
+    // Global site settings (brand, contacts, nav, footer, analytics)
+    match /site_settings/{docId} {
+      allow read: if true;
+      allow write: if isSuperAdmin();
+    }
+
+    // Modular page definitions (draft/published)
+    match /pages/{pageSlug} {
+      allow read: if isPublished() || isCmsUser();
+      allow write: if isAdmin();
+    }
+
+    // Tours catalog
+    match /tours/{tourSlug} {
+      allow read: if isPublished() || isCmsUser();
+      allow write: if isAdmin();
+    }
+
+    // Destinations directory
+    match /destinations/{destSlug} {
+      allow read: if isPublished() || isCmsUser();
+      allow write: if isAdmin();
+    }
+
+    // Things to Do experiences
+    match /experiences/{expSlug} {
+      allow read: if isPublished() || isCmsUser();
+      allow write: if isAdmin();
+    }
+
+    // Blog articles
+    match /posts/{postSlug} {
+      allow read: if isPublished() || isCmsUser();
+      allow write: if isAdmin();
+    }
+
+    // Media Library metadata
+    match /media/{mediaId} {
+      allow read: if true;
+      allow create, update: if isAdmin();
+      allow delete: if isSuperAdmin();
+    }
+
+    // Customer inquiries: public can CREATE validated requests; CMS users read; editors update status; only super_admin deletes
+    match /inquiries/{inquiryId} {
+      allow create: if request.resource.data.keys().hasAll(['createdAt'])
+        && request.resource.data.keys().hasOnly([
+          'name', 'email', 'phone', 'tour', 'destination',
+          'travelDate', 'travellers', 'message', 'source', 'createdAt'
+        ])
+        && request.resource.data.createdAt == request.time
+        && (!('message' in request.resource.data) || (request.resource.data.message is string && request.resource.data.message.size() <= 5000))
+        && (!('email' in request.resource.data) || (request.resource.data.email is string && request.resource.data.email.size() <= 320))
+        && (!('name' in request.resource.data) || (request.resource.data.name is string && request.resource.data.name.size() <= 200))
+        && (!('phone' in request.resource.data) || (request.resource.data.phone is string && request.resource.data.phone.size() <= 50))
+        && (!('tour' in request.resource.data) || (request.resource.data.tour is string && request.resource.data.tour.size() <= 200))
+        && (!('destination' in request.resource.data) || (request.resource.data.destination is string && request.resource.data.destination.size() <= 200))
+        && (!('travelDate' in request.resource.data) || (request.resource.data.travelDate is string && request.resource.data.travelDate.size() <= 40))
+        && (!('travellers' in request.resource.data) || ((request.resource.data.travellers is int && request.resource.data.travellers >= 1 && request.resource.data.travellers <= 100) || (request.resource.data.travellers is string && request.resource.data.travellers.size() <= 20)))
+        && (!('source' in request.resource.data) || (request.resource.data.source is string && request.resource.data.source.size() <= 100));
+      allow read: if isCmsUser();
+      allow update: if isAdmin();
+      allow delete: if isSuperAdmin();
+    }
+
+    // Version history snapshots (append-only for admins; no client delete)
+    match /versions/{versionId} {
+      allow read: if isCmsUser();
+      allow create: if isAdmin();
+      allow update, delete: if false;
+    }
+
+    // Activity logs (append-only audit trail for admins)
+    match /activity_logs/{logId} {
+      allow read: if isCmsUser();
+      allow create: if isAdmin();
+      allow update, delete: if false;
+    }
+
+    // RBAC user profiles
+    match /users/{uid} {
+      allow read: if isSignedIn() && (request.auth.uid == uid || isSuperAdmin());
+      allow write: if isSuperAdmin();
+    }
+
+    // Default deny for everything else
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

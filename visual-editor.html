@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0F2C23">
+  <title>Visual Live Editor | Ceylon Voyage CMS</title>
+  <link rel="icon" href="assets/brand/ceylon-voyage-logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/visual-editor.css?v=1">
+</head>
+<body>
+  <!-- Auth Gate -->
+  <section class="ve-gate" id="ve-gate">
+    <div class="ve-gate__card">
+      <img src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Logo" height="44" style="background:#0F2C23;padding:0.4rem 0.75rem;border-radius:6px;">
+      <h1 id="ve-gate-title">Checking Session...</h1>
+      <p id="ve-gate-msg">Verifying your authorized Firebase CMS role (project: <strong>travel--agent</strong>).</p>
+      <a class="ve-btn ve-btn--dark" href="admin.html">Sign In via Admin Dashboard</a>
+    </div>
+  </section>
+
+  <!-- 3-Panel Visual Editor Workbench -->
+  <div class="ve-app hidden" id="ve-app">
+    <header class="ve-topbar">
+      <div class="ve-topbar__group">
+        <a class="ve-btn" href="admin.html">&larr; Admin</a>
+        <span class="ve-brand">Visual Live Editor</span>
+        <span class="ve-env-pill" id="ve-env-pill" title="Current publishing environment">ENV: LOCAL</span>
+        <select class="ve-select" id="ve-page-select" aria-label="Select page to preview"></select>
+      </div>
+
+      <div class="ve-topbar__group">
+        <div class="ve-vp-group" role="group" aria-label="Responsive preview mode">
+          <button class="ve-btn is-active" type="button" data-vp="desktop" title="Desktop 1366px">Desktop</button>
+          <button class="ve-btn" type="button" data-vp="tablet" title="Tablet 768px">Tablet</button>
+          <button class="ve-btn" type="button" data-vp="mobile" title="Mobile 390px">Mobile</button>
+        </div>
+        <button class="ve-btn" type="button" id="ve-reload-btn" title="Reload preview">&#8635; Reload</button>
+      </div>
+
+      <div class="ve-topbar__group">
+        <button class="ve-btn is-active" type="button" id="ve-select-mode-btn" title="Toggle Click-to-Edit selection mode">Select: ON</button>
+        <button class="ve-btn" type="button" id="ve-reset-preview-btn" title="Reset temporary preview changes">Reset Preview</button>
+        <span class="ve-unsaved-pill hidden" id="ve-unsaved-pill">Unsaved Draft</span>
+        <span class="ve-save-status" id="ve-save-status">Local draft</span>
+        <button class="ve-btn" type="button" id="ve-undo-btn" disabled title="Undo (Ctrl+Z)">Undo</button>
+        <button class="ve-btn" type="button" id="ve-redo-btn" disabled title="Redo (Ctrl+Y)">Redo</button>
+        <button class="ve-btn ve-btn--gold" type="button" id="ve-save-draft-btn" title="Save Draft to Firebase (never publishes)">Save Draft</button>
+        <button class="ve-btn" type="button" id="ve-publish-btn" title="Review Changes &amp; Pre-Publish Validation (E.5)">Review &amp; Test Publish</button>
+      </div>
+    </header>
+
+    <main class="ve-workspace">
+      <!-- Left Panel: Editor Tools -->
+      <aside class="ve-panel ve-panel--left" aria-label="Editor Tools">
+        <div class="ve-panel__head"><span>Editor Tools</span><span>E.1</span></div>
+        <div class="ve-tool-list" id="ve-tool-list">
+          <button class="ve-tool-btn is-active" type="button" data-tool="pages"><span>Pages</span><span class="ve-phase-tag">Live</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="sections"><span>Sections</span><span class="ve-phase-tag">Live</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="templates"><span>Templates</span><span class="ve-phase-tag">E.3</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="history"><span>Version History</span><span class="ve-phase-tag">E.4</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="elements"><span>Elements</span><span class="ve-phase-tag">E.2</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="text"><span>Text</span><span class="ve-phase-tag">E.2</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="images"><span>Images</span><span class="ve-phase-tag">E.2</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="buttons"><span>Buttons</span><span class="ve-phase-tag">E.2</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="backgrounds"><span>Backgrounds</span><span class="ve-phase-tag">E.2</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="layout"><span>Layout</span><span class="ve-phase-tag">E.3</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="blog"><span>Blog</span><span class="ve-phase-tag">E.5</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="seo"><span>SEO Settings</span><span class="ve-phase-tag">E.7</span></button>
+          <button class="ve-tool-btn" type="button" data-tool="page_settings"><span>Page Settings</span><span class="ve-phase-tag">E.7</span></button>
+        </div>
+        <div class="ve-tool-drawer" id="ve-tool-drawer"></div>
+      </aside>
+
+      <!-- Center Panel: Isolated Live Website Preview -->
+      <section class="ve-stage" aria-label="Live Website Preview">
+        <div class="ve-stage__meta">
+          <span><span class="ve-status-dot"></span><span id="ve-preview-label">Loading preview...</span></span>
+          <span id="ve-vp-label">Desktop · 1366px</span>
+        </div>
+        <div class="ve-frame-wrap is-desktop" id="ve-frame-wrap">
+          <div class="ve-loading-bar" id="ve-loading-bar">Loading real website preview...</div>
+          <iframe
+            id="ve-preview-frame"
+            class="ve-iframe"
+            title="Ceylon Voyage Live Website Preview"
+            sandbox="allow-same-origin allow-scripts allow-forms"
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- Right Panel: Property Inspector -->
+      <aside class="ve-panel ve-panel--right" aria-label="Property Inspector">
+        <div class="ve-panel__head"><span>Properties</span><span id="ve-role-badge">—</span></div>
+        <div class="ve-prop-body" id="ve-prop-body">
+          <div class="ve-prop-card">
+            <div class="ve-prop-card__label">Active Page</div>
+            <div id="ve-prop-page">Homepage (<code>index.html</code>)</div>
+          </div>
+          <div class="ve-prop-card">
+            <div class="ve-prop-card__label">CMS Document Key</div>
+            <div><code id="ve-prop-cmskey">site_content/homepage</code></div>
+          </div>
+          <div class="ve-prop-card">
+            <div class="ve-prop-card__label">Phase E.1 Status</div>
+            <div>Isolated live preview workspace is active. Direct click-to-edit text, image, button, and style controls will be wired in <strong>Phase E.2</strong>.</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Media Library Picker Modal -->
+  <div class="ve-modal" id="ve-media-modal" role="dialog" aria-modal="true" aria-labelledby="ve-media-modal-title">
+    <div class="ve-modal__box">
+      <div class="ve-modal__head">
+        <h3 id="ve-media-modal-title">Select Image from Media Library</h3>
+        <button class="ve-btn ve-btn--dark" type="button" id="ve-media-close">&times; Close</button>
+      </div>
+      <div id="ve-media-grid" class="ve-media-grid">
+        <p style="font-size:0.8rem;color:#5A6762;">Loading images from Firebase Media Library...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Template Library Modal (Phase E.3) -->
+  <div class="ve-modal" id="ve-tpl-modal" role="dialog" aria-modal="true" aria-labelledby="ve-tpl-modal-title">
+    <div class="ve-modal__box ve-modal__box--wide">
+      <div class="ve-modal__head">
+        <h3 id="ve-tpl-modal-title">Section Template Library (Draft Only)</h3>
+        <button class="ve-btn ve-btn--dark" type="button" id="ve-tpl-close">&times; Close</button>
+      </div>
+      <div class="ve-tpl-cats" id="ve-tpl-cats" role="tablist" aria-label="Template categories"></div>
+      <div class="ve-tpl-grid" id="ve-tpl-grid"></div>
+      <div class="ve-tpl-preview-box hidden" id="ve-tpl-preview-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:0.45rem 0.75rem;background:#FAF7F2;border-bottom:1px solid rgba(15,44,35,0.12);font-size:0.75rem;font-weight:700;color:#0F2C23;">
+          <span id="ve-tpl-preview-title">Template Preview</span>
+          <button class="ve-sec-act" type="button" id="ve-tpl-preview-close">Hide Preview</button>
+        </div>
+        <div id="ve-tpl-preview-stage" style="padding:0.75rem;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pre-Publish Review & Safe Test Publishing Modal (Phase E.5 — Production Publish Hard-Disabled) -->
+  <div class="ve-modal" id="ve-publish-modal" role="dialog" aria-modal="true" aria-labelledby="ve-publish-modal-title">
+    <div class="ve-modal__box ve-modal__box--wide">
+      <div class="ve-modal__head">
+        <h3 id="ve-publish-modal-title">Pre-Publish Validation &amp; Review (Safe Test Env Only)</h3>
+        <button class="ve-btn ve-btn--dark" type="button" id="ve-publish-close">&times; Close</button>
+      </div>
+      <div id="ve-publish-body"></div>
+      <div id="ve-test-versions-wrap" style="margin-top:0.85rem;"></div>
+      <div style="margin-top:1rem;padding-top:0.85rem;border-top:1px solid rgba(15,44,35,0.12);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+        <span style="font-size:0.72rem;color:#991B1B;font-weight:700;">Production Publish: HARD-DISABLED (no override/bypass)</span>
+        <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+          <button class="ve-btn ve-btn--dark" type="button" id="ve-publish-cancel">Close</button>
+          <button class="ve-btn ve-btn--gold" type="button" id="ve-test-publish-btn" disabled title="Requires super_admin + LOCAL/TEST env + zero Critical errors">Test Publish (LOCAL Sandbox)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ve-toast" id="ve-toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/visual-editor.js?v=4"></script>
+</body>
+</html>
