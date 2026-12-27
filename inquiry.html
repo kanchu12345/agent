@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailor-Made Tour Inquiry | Ceylon Voyage Sri Lanka</title>
+  <meta name="description" content="Request a custom private Sri Lanka tour itinerary from Ceylon Voyage. Share your preferred dates, travellers, theme, and hotel style for a direct local reply.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0F2C23">
+  <link rel="canonical" href="https://kanchu12345.github.io/agent/inquiry.html">
+  <link rel="icon" href="assets/brand/ceylon-voyage-logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=82">
+  <link rel="stylesheet" href="css/destinations.css?v=9">
+  <link rel="stylesheet" href="css/sl-hero.css?v=1">
+  <link rel="stylesheet" href="css/internal-refinement.css?v=1">
+  <link rel="stylesheet" href="css/sl-motion-theme.css?v=1">
+  <style>
+    .inq-hero {
+      position: relative;
+      min-height: 360px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 7.5rem 1.25rem 4rem;
+      overflow: hidden;
+      color: #fff;
+    }
+    .inq-hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+    .inq-hero__scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(11,56,52,0.74) 0%, rgba(15,44,35,0.9) 100%); }
+    .inq-hero__inner { position: relative; z-index: 2; max-width: 760px; }
+    .inq-hero__badge {
+      display: inline-block; padding: 0.32rem 0.9rem; border-radius: 999px; margin-bottom: 0.85rem;
+      font-size: 0.7rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+      background: rgba(200,155,60,0.22); border: 1px solid rgba(244,220,154,0.45); color: #F4DC9A;
+    }
+    .inq-hero__title { margin: 0 0 0.75rem; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(2rem, 4.4vw, 3.25rem); font-weight: 600; color: #fff; }
+    .inq-hero__desc { margin: 0 auto; max-width: 58ch; color: rgba(250,247,242,0.92); line-height: 1.65; }
+    .inq-section { padding: clamp(2.8rem, 5vw, 4.5rem) 0; background: #FAF7F2; }
+    .inq-card {
+      max-width: 860px; margin: 0 auto; background: #fff; border-radius: 16px;
+      border: 1px solid rgba(15,44,35,0.1); box-shadow: 0 18px 46px rgba(15,44,35,0.07);
+      padding: clamp(1.5rem, 3.5vw, 2.75rem);
+    }
+    .inq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.25rem; }
+    .inq-field { display: flex; flex-direction: column; gap: 0.36rem; }
+    .inq-field--full { grid-column: 1 / -1; }
+    .inq-label { font-size: 0.76rem; font-weight: 700; color: #0F2C23; letter-spacing: 0.03em; }
+    .inq-input, .inq-select, .inq-textarea {
+      width: 100%; padding: 0.72rem 0.9rem; border-radius: 8px; border: 1px solid rgba(15,44,35,0.18);
+      font: inherit; font-size: 0.9rem; color: #1C2622; background: #fff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .inq-input:focus, .inq-select:focus, .inq-textarea:focus {
+      outline: none; border-color: #0E7474; box-shadow: 0 0 0 3px rgba(14,116,116,0.14);
+    }
+    .inq-textarea { min-height: 110px; resize: vertical; }
+    .inq-hp { position: absolute; left: -9999px; opacity: 0; pointer-events: none; }
+    .inq-phone-row { display: grid; grid-template-columns: 110px 1fr; gap: 0.5rem; }
+    .inq-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1.4rem; }
+    .inq-submit {
+      padding: 0.85rem 1.75rem; border: none; border-radius: 999px; cursor: pointer;
+      background: linear-gradient(135deg, #0F2C23 0%, #0E7474 100%); color: #fff;
+      font: inherit; font-size: 0.9rem; font-weight: 700; transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .inq-submit:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(14,116,116,0.28); }
+    .inq-wa {
+      padding: 0.82rem 1.5rem; border-radius: 999px; text-decoration: none;
+      background: #C89B3C; color: #091d17; font-size: 0.88rem; font-weight: 700;
+    }
+    .inq-status { margin-top: 1rem; padding: 0.85rem 1rem; border-radius: 8px; font-size: 0.86rem; background: #ECFDF3; color: #166534; border: 1px solid rgba(22,101,52,0.22); }
+    .inq-status[hidden] { display: none; }
+    @media (max-width: 680px) { .inq-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-bar">
+      <a class="brand-logo-link" href="index.html" aria-label="Ceylon Voyage Sri Lanka Home">
+        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272">
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#home">Home</a></li>
+          <li><a class="nav-link" href="destinations.html">Explore Sri Lanka</a></li>
+          <li><a class="nav-link" href="tours.html?type=day">Day Tours</a></li>
+          <li><a class="nav-link" href="tours.html?type=round">Round Tours</a></li>
+          <li><a class="nav-link" href="tours.html?category=ramayana">Ramayana Tours</a></li>
+          <li><a class="nav-link" href="blog.html">Blog</a></li>
+          <li><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li><a class="nav-link" href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="sl-hero" aria-label="Plan Your Private Tour">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-tours.webp" alt="Sri Lanka misty highlands" width="1600" height="900" fetchpriority="high">
+      <div class="sl-hero__scrim" aria-hidden="true"></div>
+      <div class="sl-hero__grid">
+        <div>
+          <span class="sl-hero__eyebrow">Bespoke Journey Planner</span>
+          <h1 class="sl-hero__display">
+            <span>Plan Your</span>
+            <span>Private</span>
+            <span>Journey</span>
+          </h1>
+          <p class="sl-hero__desc">Share your preferred dates, group size, and travel style — our local Ceylon Voyage planning team will prepare a tailored itinerary quote.</p>
+        </div>
+        <div class="sl-hero__polaroids" aria-hidden="false">
+          <a class="sl-polaroid sl-polaroid--1" href="tours.html">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/hero-sigiriya.webp" alt="Sigiriya Lion Rock" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">HERITAGE</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">01</span>
+              <span>Custom Routes</span>
+            </div>
+          </a>
+          <a class="sl-polaroid sl-polaroid--2" href="tours.html">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/tours/nine-arch-bridge-train.webp" alt="Nine Arch Bridge Ella" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">SCENIC</span>
+            </div>
+            <div class="sl-polaroid__label">
+              <span class="sl-polaroid__num">02</span>
+              <span>Private Drivers</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="inq-section">
+      <div class="container">
+        <div class="inq-card">
+          <form id="cv-detailed-inquiry-form" novalidate>
+            <div class="inq-hp" aria-hidden="true">
+              <label for="hp_website_cv">Do not fill this field</label>
+              <input type="text" id="hp_website_cv" name="hp_website_cv" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="inq-grid">
+              <div class="inq-field">
+                <label class="inq-label" for="inq-name">Full Name *</label>
+                <input class="inq-input" id="inq-name" type="text" required placeholder="e.g. Eleanor Vance" autocomplete="name">
+              </div>
+
+              <div class="inq-field">
+                <label class="inq-label" for="inq-country">Country of Residence *</label>
+                <input class="inq-input" id="inq-country" type="text" required placeholder="e.g. United Kingdom, Germany, India" autocomplete="country-name">
+              </div>
+
+              <div class="inq-field">
+                <label class="inq-label" for="inq-email">Email Address *</label>
+                <input class="inq-input" id="inq-email" type="email" required placeholder="name@example.com" autocomplete="email">
+              </div>
+
+              <div class="inq-field">
+                <label class="inq-label" for="inq-phone">WhatsApp Number</label>
+                <div class="inq-phone-row">
+                  <select class="inq-select" id="inq-dial" aria-label="Country dial code">
+                    <option value="+94">+94 (LK)</option>
+                    <option value="+44">+44 (UK)</option>
+                    <option value="+1">+1 (US/CA)</option>
+                    <option value="+61">+61 (AU)</option>
+                    <option value="+49">+49 (DE)</option>
+                    <option value="+33">+33 (FR)</option>
+                    <option value="+91">+91 (IN)</option>
+                    <option value="+81">+81 (JP)</option>
+                    <option value="+86">+86 (CN)</option>
+                    <option value="+971">+971 (AE)</option>
+                  </select>
+                  <input class="inq-input" id="inq-phone" type="tel" placeholder="71 234 5678" autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="inq-field">
+                <label class="inq-label" for="inq-date">Preferred Arrival Date</label>
+                <input class="inq-input" id="inq-date" type="date">
+              </div>
+
+              <div class="inq-field">
+                <label class="inq-label" for="inq-travellers">Number of Travellers</label>
+                <input class="inq-input" id="inq-travellers" type="number" min="1" max="50" value="2">
+              </div>
+
+              <div class="inq-field">
+                <label class="inq-label" for="inq-theme">Tour Theme / Package</label>
+                <select class="inq-select" id="inq-theme">
+                  <option value="">Select preferred theme</option>
+                  <option value="Cultural Heritage">Cultural Heritage</option>
+                  <option value="Buddhist Heritage">Buddhist Heritage</option>
+                  <option value="Wildlife Safaris">Wildlife Safaris</option>
+                  <option value="Pristine Beaches">Pristine Beaches</option>
+                  <option value="Hill Country and Tea">Hill Country and Tea</option>
+                  <option value="Ayurvedic Healing">Ayurvedic Healing</option>
+                  <option value="Honeymoon Romance">Honeymoon Romance</option>
+                  <option value="Family Discovery">Family Discovery</option>
+                  <option value="Active Adventure">Active Adventure</option>
+                  <option value="Championship Golf">Championship Golf</option>
+                  <option value="Ramayana Trail">Ramayana Trail</option>
+                  <option value="Custom Private Tour">Custom Private Tour</option>
+                </select>
+              </div>
+
+              <div class="inq-field">
+                <label class="inq-label" for="inq-tier">Accommodation Comfort</label>
+                <select class="inq-select" id="inq-tier">
+                  <option value="4-Star Boutique">4-Star / Boutique Hotels</option>
+                  <option value="3-Star Comfort">3-Star Comfort Hotels</option>
+                  <option value="5-Star Luxury">5-Star Luxury Resorts</option>
+                  <option value="Chauffeur-Only">Chauffeur-Guide and Vehicle Only</option>
+                </select>
+              </div>
+
+              <div class="inq-field inq-field--full">
+                <label class="inq-label" for="inq-package">Selected Tour / Route (Auto-Filled)</label>
+                <input class="inq-input" id="inq-package" type="text" placeholder="Optional — e.g. 10-Day Classic Sri Lanka Loop">
+              </div>
+
+              <div class="inq-field inq-field--full">
+                <label class="inq-label" for="inq-message">Destinations, Special Requests or Questions</label>
+                <textarea class="inq-textarea" id="inq-message" placeholder="Tell us about places you want to visit, flight arrival times, child seats, dietary notes, or pace preferences..."></textarea>
+              </div>
+            </div>
+
+            <div class="inq-actions">
+              <button class="inq-submit" type="submit">Submit Custom Tour Inquiry &rarr;</button>
+              <a class="inq-wa" href="contact.html">Contact Desk &rarr;</a>
+            </div>
+            <div class="inq-status" id="inq-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ceylon Voyage Sri Lanka. All rights reserved.</p>
+        <p>Designed by <a class="footer-credit-link" href="https://infiniteweb.dev/" target="_blank" rel="noopener">Infinite Web Design</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var tour = params.get('tour') || '';
+      var dest = params.get('dest') || '';
+      if (tour && document.getElementById('inq-package')) {
+        document.getElementById('inq-package').value = dest ? (tour + ' (via ' + dest + ')') : tour;
+      }
+      var form = document.getElementById('cv-detailed-inquiry-form');
+      var status = document.getElementById('inq-status');
+      form?.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (document.getElementById('hp_website_cv').value) return;
+        var name = document.getElementById('inq-name').value.trim();
+        var email = document.getElementById('inq-email').value.trim();
+        if (!name || !email) {
+          status.hidden = false;
+          status.textContent = 'Please enter your full name and email address to submit your inquiry.';
+          return;
+        }
+        status.hidden = false;
+        status.textContent = 'Thank you, ' + name + '! Your detailed inquiry for Ceylon Voyage has been prepared. Connect your real WhatsApp/email endpoint in js/site-config.js or Firebase Functions to deliver inquiries live.';
+      });
+    })();
+  </script>
+  <script src="js/main.js?v=33" defer></script>
+  <script src="js/translator.js?v=1" defer></script>
+  <script src="js/sl-motion.js?v=1" defer></script>
+</body>
+</html>

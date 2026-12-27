@@ -548,14 +548,34 @@
 
   const railEl = document.getElementById('pkg-visual-rail');
   if (railEl) {
-    // Render ONE clean, right-aligned, softly faded scenic background image (never stacked boxes)
-    const primarySrc = pkg.heroImage || 'assets/images/tours/nine-arch-bridge-train.webp';
+    // Crisp, human-crafted sticky Trip Summary & Custom Quote card (no blurry faded bg image)
+    const primarySrc = pkg.heroImage || 'assets/images/tours-lotus/cultural/sigiriya-1.webp';
+    const firstDest = (pkg.routeStops && pkg.routeStops.length)
+      ? cleanAmp(typeof pkg.routeStops[0] === 'string' ? pkg.routeStops[0] : pkg.routeStops[0].name)
+      : '';
+    const cardQ = new URLSearchParams({ tour: cleanAmp(pkg.title) });
+    if (firstDest) cardQ.set('dest', firstDest);
+    const cardInqUrl = `inquiry.html?${cardQ.toString()}`;
     railEl.innerHTML = `
-      <figure class="cv-parallax-frame cv-parallax-frame--single" data-parallax-speed="0.04">
-        <img class="cv-parallax-frame__img" src="${primarySrc}" alt="" loading="lazy">
-      </figure>
+      <aside class="pkg-summary-card" aria-label="Tour summary and quote">
+        <div class="pkg-summary-card__media">
+          <img src="${primarySrc}" alt="${cleanAmp(pkg.title)}" loading="lazy" width="640" height="400">
+          <span class="pkg-summary-card__badge">${cleanAmp(pkg.categoryLabel || 'Private Tour')}</span>
+        </div>
+        <div class="pkg-summary-card__body">
+          <h3 class="pkg-summary-card__title">${cleanAmp(pkg.title)}</h3>
+          <dl class="pkg-summary-list">
+            <div><dt>Duration</dt><dd>${cleanAmp(pkg.duration || 'Customizable')}</dd></div>
+            <div><dt>Best Season</dt><dd>${cleanAmp(pkg.bestSeason || 'Year-Round')}</dd></div>
+            <div><dt>Travel Style</dt><dd>100% Private AC Vehicle</dd></div>
+            <div><dt>Pacing</dt><dd>${cleanAmp(pkg.pace || 'Comfortable')}</dd></div>
+          </dl>
+          <a class="pkg-summary-card__cta" href="${cardInqUrl}">Request Custom Quote &rarr;</a>
+          <a class="pkg-summary-card__sec" href="contact.html">Speak With a Planner</a>
+          <p class="pkg-summary-card__note">Flexible dates, hotels, and stops — tailored exclusively around your journey.</p>
+        </div>
+      </aside>
     `;
-    initParallelParallax();
   }
 
   const quoteBtn = document.getElementById('pkg-quote-btn');
@@ -565,7 +585,7 @@
     : '';
   const q = new URLSearchParams({ tour: cleanAmp(pkg.title) });
   if (firstStop) q.set('dest', firstStop);
-  const inquiryUrl = `index.html?${q.toString()}#book-now`;
+  const inquiryUrl = `inquiry.html?${q.toString()}`;
   if (quoteBtn) quoteBtn.href = inquiryUrl;
   if (mobileBtn) mobileBtn.href = inquiryUrl;
 

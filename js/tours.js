@@ -71,18 +71,19 @@
   };
 
   const TOPIC_LINKS = [
-    { label: 'All Tours (46)', href: 'tours.html', active: !rawCat && !rawType },
-    { label: 'Day Tours (9)', href: 'tours.html?type=day', active: rawType === 'day' },
-    { label: 'Colombo Day', href: 'tours.html?category=colombo-day', active: rawCat === 'colombo-day' },
-    { label: 'Kandy Day', href: 'tours.html?category=kandy-day', active: rawCat === 'kandy-day' },
-    { label: 'Round Tours (37)', href: 'tours.html?type=round', active: rawType === 'round' },
-    { label: 'Honeymoon', href: 'tours.html?category=honeymoon', active: rawCat === 'honeymoon' },
-    { label: 'Budget', href: 'tours.html?category=budget', active: rawCat === 'budget' },
-    { label: 'Ramayana Tours', href: 'tours.html?category=ramayana', active: rawCat === 'ramayana' },
-    { label: 'Cultural', href: 'tours.html?category=cultural', active: rawCat === 'cultural' },
-    { label: 'East Coast', href: 'tours.html?category=east-coast', active: rawCat === 'east-coast' },
-    { label: 'Beach & Wildlife', href: 'tours.html?category=beach-wildlife', active: rawCat === 'beach' || rawCat === 'wildlife' || rawCat === 'beach-wildlife' },
-    { label: 'Sightseeing', href: 'tours.html?category=sightseeing', active: rawCat === 'sightseeing' }
+    { label: 'All Tours (29)', href: 'tours.html', active: !rawCat && !rawType },
+    { label: 'Cultural Heritage', href: 'tours.html?category=cultural', active: rawCat === 'cultural' },
+    { label: 'Buddhist Heritage', href: 'tours.html?category=buddhist-heritage', active: rawCat === 'buddhist-heritage' },
+    { label: 'Wildlife Safaris', href: 'tours.html?category=wildlife', active: rawCat === 'wildlife' },
+    { label: 'Pristine Beaches', href: 'tours.html?category=beach', active: rawCat === 'beach' },
+    { label: 'Hill Country and Tea', href: 'tours.html?category=hill-country', active: rawCat === 'hill-country' },
+    { label: 'Ayurvedic Healing', href: 'tours.html?category=ayurvedic', active: rawCat === 'ayurvedic' },
+    { label: 'Honeymoon Romance', href: 'tours.html?category=honeymoon', active: rawCat === 'honeymoon' },
+    { label: 'Family Discovery', href: 'tours.html?category=family', active: rawCat === 'family' },
+    { label: 'Active Adventure', href: 'tours.html?category=adventure', active: rawCat === 'adventure' },
+    { label: 'Championship Golf', href: 'tours.html?category=golf', active: rawCat === 'golf' },
+    { label: 'Ramayana Trail', href: 'tours.html?category=ramayana', active: rawCat === 'ramayana' },
+    { label: 'Custom Inquiry', href: 'inquiry.html', active: false }
   ];
 
   const topicEyebrowEl = document.getElementById('topic-eyebrow');
@@ -162,27 +163,31 @@
 
   gridEl.innerHTML = filtered.map((t) => {
     const routeText = (t.routeStops || []).map((s) => cleanAmp(typeof s === 'string' ? s : s.name)).join(' · ');
+    const bullets = (t.highlights || []).slice(0, 3);
+    const pkgUrl = `tour-package.html?slug=${encodeURIComponent(t.slug)}`;
+    const inqUrl = `inquiry.html?tour=${encodeURIComponent(cleanAmp(t.title))}`;
     return `
-      <a class="tour-card" href="tour-package.html?slug=${encodeURIComponent(t.slug)}">
-        <div class="tour-card__media">
+      <article class="tour-card">
+        <a class="tour-card__media" href="${pkgUrl}" aria-label="View ${cleanAmp(t.title)}">
           <img src="${t.heroImage}" alt="${cleanAmp(t.title)}" width="800" height="600" loading="lazy">
           <span class="tour-card__tag">${cleanAmp(t.duration)}</span>
-        </div>
+        </a>
         <div class="tour-card__body">
           <span class="tour-card__cat">${cleanAmp(t.categoryLabel)}</span>
-          <h2 class="tour-card__title">${cleanAmp(t.title)}</h2>
+          <h2 class="tour-card__title"><a href="${pkgUrl}" style="color:inherit;text-decoration:none;">${cleanAmp(t.title)}</a></h2>
           <p class="tour-card__route">${routeText}</p>
+          ${bullets.length ? `<ul class="tour-card__bullets">${bullets.map((b) => `<li>&#10003; ${cleanAmp(b)}</li>`).join('')}</ul>` : ''}
           <div class="tour-card__perks" aria-label="Included highlights">
             <span>Private AC</span>
             <span>Chauffeur-Guide</span>
             <span>Customisable</span>
           </div>
-          <div class="tour-card__footer">
-            <span>${cleanAmp(t.bestSeason)}</span>
-            <span class="tour-card__cta">Explore Tour &rarr;</span>
+          <div class="tour-card__footer tour-card__footer--dual">
+            <a class="tour-card__cta" href="${pkgUrl}">View Full Itinerary &rarr;</a>
+            <a class="tour-card__inquire" href="${inqUrl}">Inquire</a>
           </div>
         </div>
-      </a>
+      </article>
     `;
   }).join('');
 })();

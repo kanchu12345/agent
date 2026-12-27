@@ -26,6 +26,16 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://kanchu12345.github.io/agent/inquiry.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kanchu12345.github.io/agent/ramayana-tours.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://kanchu12345.github.io/agent/about.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
@@ -36,232 +46,147 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=colombo-city-day-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=southern-sands-serenade</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=colombo-to-yala-day-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=turquoise-eastern-sanctuary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=colombo-to-dambulla-and-sigiriya-day-tour-with-village-safari</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=pristine-seaboard-odyssey</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=colombo-to-galle-day-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=royal-kingdoms-sacred-temples</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=kandy-city-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=the-sacred-lotus-triangle</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=kandy-to-nuwara-eliya</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=three-millennia-of-living-heritage</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=kandy-to-pinnawala</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=wild-ceylon-predator-elephant-trail</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=kandy-to-sigiriya-day-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=the-sri-lanka-big-five-expedition</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=kandy-to-minneriya-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=untamed-biosphere-rainforest-odyssey</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=07-days-honeymoon-package</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=ceylon-tea-trails-colonial-grandeur</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=12-days-sri-lanka-honeymoon-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=misty-peaks-scenic-railways-expedition</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-4-days-budget-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=highland-wilderness-cascading-waterfalls</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=5-days-budget-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=island-adrenaline-rapids-expedition</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=4-days-city-budget-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=wild-peaks-trails-surf-safari</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=3-days-budget-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=lotus-ayu-holistic-rejuvenation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=5-days-south-and-city-budget-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sacred-serenity-forest-meditation-retreat</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-6-days-budget-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=enchanted-ceylon-romantic-hideaway</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=5-days-ramayana-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=pure-serenade-coastal-highland-romance</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=7-days-ramayana-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=island-wonder-multi-gen-family-discovery</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=8-days-ramayana-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=wild-safari-coastal-family-holiday</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=11-days-ramayana-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=the-grand-ceylon-family-adventure</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=5-days-cultural-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sacred-ramayana-heritage-trail</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=12-days-cultural-tour</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=the-epic-ramayana-chronicle-pilgrimage</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-east-coast-tour-package-8-days-7-nights</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=the-royal-ceylon-fairways-tour</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-east-coast-tour-package-10-days</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=highland-greens-coastal-links-championship</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-east-coast-tour-package-12-days</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=the-grand-ceylon-masters-golf-odyssey</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-east-coast-tour-package-14-days-13-nights</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=the-sacred-bodhi-ancient-kingdoms</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-8-days-beach-tour-package</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=the-sacred-tooth-monastic-sanctuaries</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-10-days-beach-tour-package</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-15-days-wildlife-tour-package</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=08-days-sightseeing-tour-package</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=10-days-sri-lanka-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=07-days-sightseeing-tour-package</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-8-days-classic-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=7-days-holidays-to-sri-lanka-06-nights</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=14-days-sightseeing-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-3-days-south-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-10-days-sightseeing-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-12-days-sightseeing-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-13-days-sightseeing-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-8-days-sightseeing-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-9-days-sightseeing-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-one-week-holiday-tour-package</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-18-days-heritage-and-coastal-odyssey-17-nights</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-11-days-tour-package-10-nights</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=sri-lanka-13-days-surf-and-heritage-tour-package-12-nights</loc>
+    <loc>https://kanchu12345.github.io/agent/tour-package.html?slug=forest-hermitages-mindful-ceylon</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

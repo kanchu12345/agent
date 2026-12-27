@@ -4224,43 +4224,149 @@
   }
 }
 
-/* Single Right-Aligned Auto-Blurred Seamless Scenic Background Image (Works for ANY Admin-Uploaded Image) */
-.cv-parallax-frame--single {
-  position: sticky;
-  top: 96px;
-  margin: 0 0 0 auto;
-  width: 100%;
-  max-width: 620px;
-  aspect-ratio: 4 / 5;
-  max-height: 82vh;
-  overflow: hidden;
-  opacity: 0.56;
-  border-radius: 0;
-  border: none;
-  box-shadow: none;
-  transform: translate3d(0, var(--cv-parallax-y, 0px), 0);
-  transition: opacity 0.45s ease;
-  will-change: transform, opacity;
-  /* Zero hard lines on ANY edge — feathers smoothly into Ivory on left, right, top & bottom */
-  -webkit-mask-image:
-    linear-gradient(to right, transparent 0%, #000 28%, #000 76%, transparent 100%),
-    linear-gradient(to bottom, transparent 0%, #000 14%, #000 84%, transparent 100%);
-  -webkit-mask-composite: source-in;
-  mask-image:
-    linear-gradient(to right, transparent 0%, #000 28%, #000 76%, transparent 100%),
-    linear-gradient(to bottom, transparent 0%, #000 14%, #000 84%, transparent 100%);
-  mask-composite: intersect;
+/* Crisp Human-Crafted Sticky Trip Summary & Quote Card (Replaces Blurry Right Image) */
+.pkg-visual-rail {
+  pointer-events: auto !important;
+  align-items: stretch !important;
 }
 
-.cv-parallax-frame__img {
+.pkg-summary-card {
+  position: sticky;
+  top: 96px;
+  width: 100%;
+  max-width: 390px;
+  margin-left: auto;
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 44, 35, 0.11);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(15, 44, 35, 0.09);
+}
+
+.pkg-summary-card__media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0F2C23;
+}
+
+.pkg-summary-card__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
   display: block;
-  /* Automatic blur + soft scale so Admin Panel uploads blend seamlessly without hard edges */
-  filter: blur(1.6px) saturate(0.92);
-  transform: scale(1.06);
+  filter: none !important;
+  transform: none !important;
+}
+
+.pkg-summary-card__badge {
+  position: absolute;
+  left: 0.85rem;
+  bottom: 0.85rem;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  background: rgba(15, 44, 35, 0.88);
+  color: #F4DC9A;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pkg-summary-card__body {
+  padding: 1.25rem 1.35rem 1.4rem;
+}
+
+.pkg-summary-card__title {
+  margin: 0 0 0.85rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.28rem;
+  line-height: 1.24;
+  color: #0F2C23;
+}
+
+.pkg-summary-list {
+  margin: 0 0 1.15rem;
+  display: grid;
+  gap: 0.55rem;
+  border-top: 1px solid rgba(15, 44, 35, 0.09);
+  border-bottom: 1px solid rgba(15, 44, 35, 0.09);
+  padding: 0.8rem 0;
+}
+
+.pkg-summary-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+}
+
+.pkg-summary-list dt {
+  color: #5A6762;
+  font-weight: 600;
+}
+
+.pkg-summary-list dd {
+  margin: 0;
+  color: #0F2C23;
+  font-weight: 700;
+  text-align: right;
+}
+
+.pkg-summary-card__cta {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 0.82rem 1rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0F2C23 0%, #0E7474 100%);
+  color: #FFFFFF;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+  margin-bottom: 0.55rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pkg-summary-card__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(14, 116, 116, 0.25);
+}
+
+.pkg-summary-card__sec {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 0.72rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #C89B3C;
+  background: #FAF7F2;
+  color: #0F2C23;
+  font-size: 0.83rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.pkg-summary-card__sec:hover {
+  background: #C89B3C;
+  color: #091d17;
+}
+
+.pkg-summary-card__note {
+  margin: 0.8rem 0 0;
+  font-size: 0.73rem;
+  line-height: 1.48;
+  color: #5A6762;
+  text-align: center;
+}
+
+@media (max-width: 959px) {
+  .pkg-summary-card {
+    position: static;
+    max-width: 100%;
+    margin: 0;
+  }
 }
 
 /* Luxury Tour Card Inclusions Micro-Strip & Elevated CTA */
@@ -4299,6 +4405,117 @@
   background: #0E7474;
   color: #ffffff !important;
   transform: translateX(2px);
+}
+
+.tour-card__bullets {
+  list-style: none;
+  margin: 0.4rem 0 0.5rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.78rem;
+  line-height: 1.42;
+  color: #3f4b46;
+}
+
+.tour-card__footer--dual {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.tour-card__footer--dual .tour-card__cta {
+  flex: 1;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.tour-card__inquire {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.34rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #C89B3C;
+  background: #FAF7F2;
+  color: #0F2C23;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tour-card__inquire:hover {
+  background: #C89B3C;
+  color: #091d17;
+}
+
+/* Lotus-Style Clean 3-Column Tour Card Grid & Centered Editorial Overview */
+.tours-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)) !important;
+  gap: clamp(1.25rem, 2.2vw, 1.85rem) !important;
+  align-items: stretch !important;
+}
+
+.tours-grid .tour-card {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(15, 44, 35, 0.09) !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  box-shadow: 0 10px 30px rgba(15, 44, 35, 0.06) !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.tours-grid .tour-card__media {
+  position: relative !important;
+  aspect-ratio: 4 / 3 !important;
+  overflow: hidden !important;
+}
+
+.tours-grid .tour-card__media img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+.tours-grid .tour-card__body {
+  padding: 1.25rem 1.35rem 1.35rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 !important;
+}
+
+.tours-grid .tour-card__footer {
+  margin-top: auto !important;
+  padding-top: 0.85rem !important;
+  border-top: 1px solid rgba(15, 44, 35, 0.08) !important;
+}
+
+.topic-parallel-band {
+  text-align: center !important;
+  grid-template-columns: 1fr !important;
+  justify-items: center !important;
+}
+
+.topic-parallel__copy {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.topic-parallel__lead {
+  margin-inline: auto !important;
+}
+
+.topic-sub-pills {
+  justify-content: center !important;
+}
+
+.topic-parallel__visual {
+  display: none !important;
 }
 
 /* Soft Warm Ivory atmospheric edge mist dissolve */
