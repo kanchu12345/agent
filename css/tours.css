@@ -4165,32 +4165,58 @@
   color: var(--cv-ink-muted) !important;
 }
 
-/* Compact left-aligned highlights inside left column */
+/* Balanced Highlights — fixes badge overlap + full-width 2-col grid */
+.pkg-section--full {
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+.pkg-cta-row--center {
+  justify-content: center !important;
+  margin-top: 1.75rem;
+}
+
 .pkg-highlights {
+  display: grid !important;
   grid-template-columns: 1fr !important;
-  gap: 0.68rem !important;
+  gap: 0.85rem !important;
+}
+
+@media (min-width: 768px) {
+  .pkg-highlights--grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.95rem 1.25rem !important;
+  }
 }
 
 .pkg-highlights li {
-  padding: 0.85rem 1rem !important;
-  border-radius: 4px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.85rem !important;
+  padding: 0.95rem 1.15rem !important;
+  border-radius: 10px !important;
   border: 1px solid rgba(15, 44, 35, 0.11) !important;
   background: var(--cv-white) !important;
-  box-shadow: none !important;
-  font-size: 0.86rem !important;
-  line-height: 1.5 !important;
+  box-shadow: 0 6px 18px -14px rgba(15, 44, 35, 0.2) !important;
+  font-size: 0.88rem !important;
+  line-height: 1.52 !important;
 }
 
 .pkg-highlights li:hover {
-  transform: translateX(3px) !important;
-  border-color: rgba(200, 155, 60, 0.5) !important;
-  box-shadow: none !important;
+  transform: translateY(-2px) !important;
+  border-color: rgba(200, 155, 60, 0.55) !important;
+  box-shadow: 0 12px 24px -16px rgba(15, 44, 35, 0.26) !important;
 }
 
 .pkg-highlights li::before {
-  width: 26px !important;
-  height: 26px !important;
-  font-size: 0.66rem !important;
+  position: static !important;
+  flex-shrink: 0 !important;
+  width: 28px !important;
+  height: 28px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 0.7rem !important;
+  margin: 0 !important;
 }
 
 .pkg-cta-row {
@@ -4228,6 +4254,7 @@
 .pkg-visual-rail {
   pointer-events: auto !important;
   align-items: stretch !important;
+  align-self: stretch !important;
 }
 
 .pkg-summary-card {
