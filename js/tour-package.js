@@ -8,11 +8,11 @@
 
   const tours = window.CV_TOURS || [];
   const params = new URLSearchParams(window.location.search);
-  const slug = params.get('slug') || '';
+  const slug = window.CV_RESOLVED_SLUG || params.get('slug') || '';
   const detail = window.CV_TOUR_DETAIL;
   const pkg = (detail && (!slug || detail.slug === slug))
     ? detail
-    : (tours.find((t) => t.slug === slug) || tours[0]);
+    : (tours.find((t) => t.slug === slug) || detail || tours[0]);
 
   if (!pkg) return;
 
@@ -120,8 +120,11 @@
   }
 
   // 4-Tile Snapshot Bar
+  const startEndFallback = rawRoute.length >= 2
+    ? `${rawRoute[0]} to ${rawRoute[rawRoute.length - 1]}`
+    : (rawRoute[0] || 'Colombo (Flexible)');
   setTxt('pkg-glance-duration', pkg.duration);
-  setTxt('pkg-glance-start', pkg.startEnd);
+  setTxt('pkg-glance-start', pkg.startEnd || startEndFallback);
   setTxt('pkg-glance-season', pkg.bestSeason);
   setTxt('pkg-glance-pace', pkg.pace);
 
@@ -617,5 +620,17 @@
         </div>
       </a>
     `).join('');
+  }
+
+  // Mount rich 4-section Lotus-inspired category layout below the itinerary (keeping .sl-hero untouched!)
+  const endpageMount = document.getElementById('cv-category-endpage');
+  if (endpageMount) {
+    endpageMount.setAttribute('data-endpage-category', String(pkg.category || 'all').toLowerCase());
+    if (!document.querySelector('script[data-cv-endpage-loader]')) {
+      const es = document.createElement('script');
+      es.src = 'js/category-endpage.js?v=2';
+      es.setAttribute('data-cv-endpage-loader', '1');
+      document.body.appendChild(es);
+    }
   }
 })();

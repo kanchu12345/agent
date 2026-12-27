@@ -41,6 +41,7 @@
   <link rel="stylesheet" href="css/sl-hero.css?v=1">
   <link rel="stylesheet" href="css/internal-refinement.css?v=1">
   <link rel="stylesheet" href="css/sl-motion-theme.css?v=1">
+  <link rel="stylesheet" href="css/category-endpage.css?v=1">
 </head>
 <body class="tours-page tours-page--detail" data-tours-view="detail">
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -497,6 +498,8 @@
       </div>
     </section>
 
+    <div id="cv-category-endpage"></div>
+
     <section class="pkg-related" aria-labelledby="pkg-related-title">
       <div class="container">
         <span class="pkg-section__eyebrow">Keep Exploring</span>
@@ -708,7 +711,57 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script>
     (function () {
-      var slug = (new URLSearchParams(window.location.search).get('slug') || 'southern-sands-serenade').toLowerCase().replace(/[^a-z0-9-]/g, '');
+      var LEGACY_MAP = {
+        '5-days-ramayana-tour': 'sacred-ramayana-heritage-trail',
+        '7-days-ramayana-tour': 'sacred-ramayana-heritage-trail',
+        '8-days-ramayana-tour': 'the-epic-ramayana-chronicle-pilgrimage',
+        '11-days-ramayana-tour': 'the-epic-ramayana-chronicle-pilgrimage',
+        '5-days-cultural-tour': 'three-millennia-of-living-heritage',
+        '12-days-cultural-tour': 'royal-kingdoms-sacred-temples',
+        '07-days-honeymoon-package': 'pure-serenade-coastal-highland-romance',
+        '12-days-sri-lanka-honeymoon-tour': 'enchanted-ceylon-romantic-hideaway',
+        'sri-lanka-8-days-beach-tour-package': 'southern-sands-serenade',
+        'sri-lanka-10-days-beach-tour-package': 'pristine-seaboard-odyssey',
+        'sri-lanka-15-days-wildlife-tour-package': 'the-sri-lanka-big-five-expedition',
+        'sri-lanka-east-coast-tour-package-8-days-7-nights': 'turquoise-eastern-sanctuary',
+        'sri-lanka-east-coast-tour-package-10-days': 'turquoise-eastern-sanctuary',
+        'sri-lanka-east-coast-tour-package-12-days': 'pristine-seaboard-odyssey',
+        'sri-lanka-east-coast-tour-package-14-days-13-nights': 'pristine-seaboard-odyssey',
+        'colombo-city-day-tour': 'three-millennia-of-living-heritage',
+        'colombo-to-galle-day-tour': 'southern-sands-serenade',
+        'colombo-to-yala-day-tour': 'wild-ceylon-predator-elephant-trail',
+        'colombo-to-dambulla-and-sigiriya-day-tour-with-village-safari': 'the-sacred-lotus-triangle',
+        'kandy-city-tour': 'the-sacred-tooth-monastic-sanctuaries',
+        'kandy-to-nuwara-eliya': 'ceylon-tea-trails-colonial-grandeur',
+        'kandy-to-pinnawala': 'island-wonder-multi-gen-family-discovery',
+        'kandy-to-sigiriya-day-tour': 'the-sacred-lotus-triangle',
+        'kandy-to-minneriya-tour': 'wild-ceylon-predator-elephant-trail',
+        'sri-lanka-3-days-south-tour': 'southern-sands-serenade',
+        '3-days-budget-tour': 'the-sacred-lotus-triangle',
+        '4-days-city-budget-tour': 'three-millennia-of-living-heritage',
+        'sri-lanka-4-days-budget-tour': 'the-sacred-lotus-triangle',
+        '5-days-budget-tour': 'three-millennia-of-living-heritage',
+        '5-days-south-and-city-budget-tour': 'southern-sands-serenade',
+        'sri-lanka-6-days-budget-tour': 'ceylon-tea-trails-colonial-grandeur',
+        '07-days-sightseeing-tour-package': 'three-millennia-of-living-heritage',
+        '7-days-holidays-to-sri-lanka-06-nights': 'ceylon-tea-trails-colonial-grandeur',
+        '08-days-sightseeing-tour-package': 'royal-kingdoms-sacred-temples',
+        'sri-lanka-8-days-classic-tour': 'royal-kingdoms-sacred-temples',
+        'sri-lanka-8-days-sightseeing-tour': 'misty-peaks-scenic-railways-expedition',
+        'sri-lanka-9-days-sightseeing-tour': 'island-wonder-multi-gen-family-discovery',
+        '10-days-sri-lanka-tour': 'royal-kingdoms-sacred-temples',
+        'sri-lanka-10-days-sightseeing-tour': 'royal-kingdoms-sacred-temples',
+        'sri-lanka-11-days-tour-package-10-nights': 'wild-safari-coastal-family-holiday',
+        'sri-lanka-12-days-sightseeing-tour': 'the-grand-ceylon-family-adventure',
+        'sri-lanka-13-days-sightseeing-tour': 'pristine-seaboard-odyssey',
+        'sri-lanka-13-days-surf-and-heritage-tour-package-12-nights': 'wild-peaks-trails-surf-safari',
+        '14-days-sightseeing-tour': 'the-sri-lanka-big-five-expedition',
+        'sri-lanka-18-days-heritage-and-coastal-odyssey-17-nights': 'pristine-seaboard-odyssey',
+        'sri-lanka-one-week-holiday-tour-package': 'southern-sands-serenade'
+      };
+      var rawSlug = (new URLSearchParams(window.location.search).get('slug') || 'southern-sands-serenade').toLowerCase().replace(/[^a-z0-9-]/g, '');
+      var slug = LEGACY_MAP[rawSlug] || rawSlug;
+      window.CV_RESOLVED_SLUG = slug;
       function loadScript(src, onLoad, onError) {
         var s = document.createElement('script');
         s.src = src;
@@ -720,7 +773,7 @@
       var doneCount = 0;
       function markReady() {
         doneCount += 1;
-        if (doneCount === 2) loadScript('js/tour-package.js?v=16');
+        if (doneCount === 2) loadScript('js/tour-package.js?v=17');
       }
       loadScript('js/tours-index.js?v=1', markReady, markReady);
       if (slug) {
