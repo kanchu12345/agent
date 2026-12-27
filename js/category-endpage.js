@@ -20,6 +20,7 @@
 
   const params = new URLSearchParams(window.location.search);
   const forcedCat = (mount.getAttribute('data-endpage-category') || '').toLowerCase().trim();
+  const skipMap = mount.getAttribute('data-endpage-skip-map') === '1';
   const rawCat = forcedCat || (params.get('category') || '').toLowerCase().trim();
   const rawType = (params.get('type') || '').toLowerCase().trim();
   const activeKey = rawCat || (rawType === 'day' ? 'day' : (rawType === 'round' ? 'round' : 'all'));
@@ -1208,8 +1209,26 @@
 
   const inquiryHref = `inquiry.html?category=${encodeURIComponent(data.inquiryLabel)}`;
 
-  mount.innerHTML = `
-    <div class="cv-endpage">
+  const routeSectionHtml = skipMap
+    ? `
+      <section class="cv-route-section cv-route-section--compact" aria-label="Destination Highlights">
+        <div class="container">
+          <div class="cv-route-editorial" style="max-width:860px;margin:0 auto;text-align:center;">
+            <div class="cv-route-eyebrow">${esc(data.eyebrow)}</div>
+            <div class="cv-quote-card" style="text-align:left;">
+              <blockquote class="cv-quote-text">${esc(data.quote)}</blockquote>
+              <span class="cv-quote-caption">${esc(data.quoteCaption)}</span>
+            </div>
+            <div class="cv-route-highlights" style="text-align:left;max-width:680px;margin:0 auto 1.4rem;">${highlightsHtml}</div>
+            <div class="cv-route-actions" style="justify-content:center;">
+              <a class="cv-btn-primary" href="${inquiryHref}">Plan Your Custom Tour &rarr;</a>
+              <a class="cv-btn-secondary" href="contact.html">Ask Our Colombo Desk</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    `
+    : `
       <section class="cv-route-section" aria-label="Interactive Route Map and Highlights">
         <div class="container">
           <div class="cv-route-grid">
@@ -1250,6 +1269,11 @@
           </div>
         </div>
       </section>
+    `;
+
+  mount.innerHTML = `
+    <div class="cv-endpage">
+      ${routeSectionHtml}
 
       <section class="cv-seasons-section" aria-label="Best Seasons Guide">
         <div class="container">
