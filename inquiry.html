@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tailor-Made Tour Inquiry | Ceylon Voyage Sri Lanka</title>
-  <meta name="description" content="Request a custom private Sri Lanka tour itinerary from Ceylon Voyage. Share your preferred dates, travellers, theme, and hotel style for a direct local reply.">
+  <title>Detailed Tailor-Made Tour Inquiry | Ceylon Voyage Sri Lanka</title>
+  <meta name="description" content="Submit a detailed custom Sri Lanka tour request — travel dates, adults and children, hotel category, meal plan, interests, budget, and preferred private vehicle.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0F2C23">
   <link rel="canonical" href="https://kanchu12345.github.io/agent/inquiry.html">
@@ -13,71 +13,124 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=82">
-  <link rel="stylesheet" href="css/destinations.css?v=9">
+  <link rel="stylesheet" href="css/destinations.css?v=10">
   <link rel="stylesheet" href="css/sl-hero.css?v=2">
   <link rel="stylesheet" href="css/internal-refinement.css?v=1">
   <link rel="stylesheet" href="css/sl-motion-theme.css?v=1">
+  <link rel="stylesheet" href="css/footer-policies.css?v=1">
   <style>
-    .inq-hero {
-      position: relative;
-      min-height: 360px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 7.5rem 1.25rem 4rem;
-      overflow: hidden;
-      color: #fff;
-    }
-    .inq-hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
-    .inq-hero__scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(11,56,52,0.74) 0%, rgba(15,44,35,0.9) 100%); }
-    .inq-hero__inner { position: relative; z-index: 2; max-width: 760px; }
-    .inq-hero__badge {
-      display: inline-block; padding: 0.32rem 0.9rem; border-radius: 999px; margin-bottom: 0.85rem;
-      font-size: 0.7rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
-      background: rgba(200,155,60,0.22); border: 1px solid rgba(244,220,154,0.45); color: #F4DC9A;
-    }
-    .inq-hero__title { margin: 0 0 0.75rem; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(2rem, 4.4vw, 3.25rem); font-weight: 600; color: #fff; }
-    .inq-hero__desc { margin: 0 auto; max-width: 58ch; color: rgba(250,247,242,0.92); line-height: 1.65; }
-    .inq-section { padding: clamp(2.8rem, 5vw, 4.5rem) 0; background: #FAF7F2; }
+    .inq-section { padding: clamp(2.75rem, 5vw, 4.5rem) 0; background: #FAF7F2; }
     .inq-card {
-      max-width: 860px; margin: 0 auto; background: #fff; border-radius: 4px;
-      border: 1px solid rgba(15,44,35,0.12); box-shadow: none;
+      max-width: 920px; margin: 0 auto; background: #FFFFFF; border-radius: 6px;
+      border: 1px solid rgba(15, 44, 35, 0.12); border-top: 3px solid #C89B3C;
       padding: clamp(1.5rem, 3.5vw, 2.75rem);
     }
+    .inq-card__head {
+      padding-bottom: 1.25rem; margin-bottom: 1.75rem;
+      border-bottom: 1px solid rgba(15, 44, 35, 0.12);
+    }
+    .inq-card__eyebrow {
+      display: inline-block; margin-bottom: 0.4rem; padding-bottom: 0.2rem;
+      border-bottom: 2px solid #C89B3C; font-size: 0.68rem; font-weight: 800;
+      letter-spacing: 0.18em; text-transform: uppercase; color: #0E7474;
+    }
+    .inq-card__title {
+      margin: 0 0 0.35rem; font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.55rem, 2.6vw, 2.15rem); font-weight: 600; color: #0F2C23;
+    }
+    .inq-card__sub { margin: 0; font-size: 0.9rem; color: #526068; line-height: 1.6; }
+    .inq-step {
+      padding: 1.4rem 0; border-bottom: 1px solid rgba(15, 44, 35, 0.1);
+    }
+    .inq-step:first-of-type { padding-top: 0; }
+    .inq-step:last-of-type { border-bottom: 0; }
+    .inq-step__title {
+      display: flex; align-items: center; gap: 0.65rem;
+      margin: 0 0 1.05rem; font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.18rem; font-weight: 600; color: #0F2C23;
+    }
+    .inq-step__num {
+      width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+      background: #0F2C23; color: #F4DC9A; font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.72rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;
+    }
     .inq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.25rem; }
+    .inq-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .inq-field { display: flex; flex-direction: column; gap: 0.36rem; }
     .inq-field--full { grid-column: 1 / -1; }
-    .inq-label { font-size: 0.76rem; font-weight: 700; color: #0F2C23; letter-spacing: 0.03em; }
+    .inq-label { font-size: 0.76rem; font-weight: 700; color: #0F2C23; letter-spacing: 0.02em; }
     .inq-input, .inq-select, .inq-textarea {
-      width: 100%; padding: 0.72rem 0.9rem; border-radius: 8px; border: 1px solid rgba(15,44,35,0.18);
-      font: inherit; font-size: 0.9rem; color: #1C2622; background: #fff;
-      transition: border-color 0.2s, box-shadow 0.2s;
+      width: 100%; padding: 0.72rem 0.9rem; border-radius: 4px;
+      border: 1px solid rgba(15, 44, 35, 0.2); font: inherit; font-size: 0.9rem;
+      color: #1C2622; background: #FAF9F6; transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
     }
     .inq-input:focus, .inq-select:focus, .inq-textarea:focus {
-      outline: none; border-color: #0E7474; box-shadow: 0 0 0 3px rgba(14,116,116,0.14);
+      outline: none; background: #FFFFFF; border-color: #0E7474;
+      box-shadow: 0 0 0 3px rgba(14, 116, 116, 0.14);
     }
-    .inq-textarea { min-height: 110px; resize: vertical; }
+    .inq-textarea { min-height: 115px; resize: vertical; }
     .inq-hp { position: absolute; left: -9999px; opacity: 0; pointer-events: none; }
-    .inq-phone-row { display: grid; grid-template-columns: 110px 1fr; gap: 0.5rem; }
-    .inq-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1.4rem; }
+    .inq-phone-row { display: grid; grid-template-columns: 112px 1fr; gap: 0.5rem; }
+    .inq-duration-pill {
+      display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.35rem;
+      padding: 0.26rem 0.65rem; border-radius: 3px; background: rgba(14, 116, 116, 0.1);
+      color: #0B5555; font-size: 0.76rem; font-weight: 700;
+    }
+    .inq-duration-pill[hidden] { display: none; }
+    .inq-chips { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+    .inq-chip { position: relative; display: inline-flex; cursor: pointer; }
+    .inq-chip input { position: absolute; opacity: 0; pointer-events: none; }
+    .inq-chip span {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      padding: 0.48rem 0.88rem; border-radius: 4px; font-size: 0.82rem; font-weight: 600;
+      color: #0F2C23; background: #FAF7F2; border: 1px solid rgba(15, 44, 35, 0.18);
+      transition: all 0.18s ease;
+    }
+    .inq-chip:hover span { border-color: #C89B3C; }
+    .inq-chip input:checked + span {
+      background: #0F2C23; border-color: #0F2C23; color: #F4DC9A;
+    }
+    .inq-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1.5rem; }
     .inq-submit {
-      padding: 0.85rem 1.75rem; border: none; border-radius: 3px; cursor: pointer;
-      background: #0F2C23; color: #FAF7F2;
-      font: inherit; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
-      transition: background-color 0.2s ease;
+      padding: 0.9rem 1.85rem; border: none; border-radius: 4px; cursor: pointer;
+      background: #0F2C23; color: #F4DC9A; font: inherit; font-size: 0.82rem;
+      font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; transition: background-color 0.2s;
     }
-    .inq-submit:hover { background: #173E32; }
-    .inq-wa {
-      padding: 0.83rem 1.5rem; border-radius: 3px; text-decoration: none;
-      background: transparent; border: 1px solid rgba(15,44,35,0.28); color: #0F2C23;
-      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+    .inq-submit:hover { background: #0E7474; color: #FFFFFF; }
+    .inq-sec {
+      padding: 0.88rem 1.5rem; border-radius: 4px; text-decoration: none;
+      background: transparent; border: 1px solid rgba(15, 44, 35, 0.28); color: #0F2C23;
+      font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
     }
-    .inq-status { margin-top: 1rem; padding: 0.85rem 1rem; border-radius: 8px; font-size: 0.86rem; background: #ECFDF3; color: #166534; border: 1px solid rgba(22,101,52,0.22); }
+    .inq-sec:hover { border-color: #0F2C23; background: rgba(15, 44, 35, 0.04); }
+    .inq-status {
+      margin-top: 1.15rem; padding: 1rem 1.15rem; border-radius: 5px;
+      font-size: 0.88rem; line-height: 1.6; background: #ECFDF3; color: #166534;
+      border: 1px solid rgba(22, 101, 52, 0.25);
+    }
     .inq-status[hidden] { display: none; }
-    @media (max-width: 680px) { .inq-grid { grid-template-columns: 1fr; } }
+    .inq-fleet-wrap { max-width: 920px; margin: 2.5rem auto 0; }
+    .inq-fleet-head {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+      gap: 0.75rem; margin-bottom: 1.15rem; padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(15, 44, 35, 0.14);
+    }
+    .inq-fleet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 1rem; }
+    .inq-fleet-pick {
+      text-align: left; padding: 0; background: #FFFFFF;
+      border: 1px solid rgba(15, 44, 35, 0.14); border-radius: 5px; overflow: hidden; cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .inq-fleet-pick:hover { transform: translateY(-2px); border-color: #C89B3C; }
+    .inq-fleet-pick.is-selected { border-color: #C89B3C; box-shadow: 0 0 0 2px #C89B3C; }
+    .inq-fleet-pick img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .inq-fleet-pick__info { padding: 0.75rem 0.9rem; }
+    .inq-fleet-pick__info strong { display: block; font-size: 0.88rem; color: #0F2C23; }
+    .inq-fleet-pick__info span { font-size: 0.75rem; color: #526068; }
+    @media (max-width: 720px) {
+      .inq-grid, .inq-grid--3 { grid-template-columns: 1fr; }
+    }
   </style>
-  <link rel="stylesheet" href="css/footer-policies.css?v=1">
 </head>
 <body>
   <header class="site-header" id="site-header">
@@ -91,7 +144,7 @@
           <li><a class="nav-link" href="destinations.html">Explore Sri Lanka</a></li>
           <li><a class="nav-link" href="tours.html?type=day">Day Tours</a></li>
           <li><a class="nav-link" href="tours.html?type=round">Round Tours</a></li>
-          <li><a class="nav-link" href="tours.html?category=ramayana">Ramayana Tours</a></li>
+          <li><a class="nav-link" href="ramayana-tours.html">Ramayana Tours</a></li>
           <li><a class="nav-link" href="blog.html">Blog</a></li>
           <li><a class="nav-link" href="contact.html">Contact Us</a></li>
           <li><a class="nav-link" href="about.html">About Us</a></li>
@@ -106,34 +159,28 @@
       <div class="sl-hero__scrim" aria-hidden="true"></div>
       <div class="sl-hero__grid">
         <div>
-          <span class="sl-hero__eyebrow">Bespoke Journey Planner</span>
+          <span class="sl-hero__eyebrow">Direct Specialist Request</span>
           <h1 class="sl-hero__display">
             <span>Plan Your</span>
             <span>Private</span>
             <span>Journey</span>
           </h1>
-          <p class="sl-hero__desc">Share your preferred dates, group size, and travel style — our local Ceylon Voyage planning team will prepare a tailored itinerary quote.</p>
+          <p class="sl-hero__desc">Share your exact arrival and departure dates, group breakdown, hotel style, meal plan, interests, budget, and preferred vehicle — our local Ceylon Voyage team will tailor your itinerary.</p>
         </div>
         <div class="sl-hero__polaroids" aria-hidden="false">
           <a class="sl-polaroid sl-polaroid--1" href="tours.html">
             <div class="sl-polaroid__img-wrap">
               <img src="assets/images/hero-sigiriya.webp" alt="Sigiriya Lion Rock" width="480" height="360" loading="eager">
-              <span class="sl-polaroid__tag">HERITAGE</span>
+              <span class="sl-polaroid__tag">BESPOKE</span>
             </div>
-            <div class="sl-polaroid__label">
-              <span class="sl-polaroid__num">01</span>
-              <span>Custom Routes</span>
-            </div>
+            <div class="sl-polaroid__label"><span class="sl-polaroid__num">01</span><span>Tailored Routes</span></div>
           </a>
-          <a class="sl-polaroid sl-polaroid--2" href="tours.html">
+          <a class="sl-polaroid sl-polaroid--2" href="fleet.html">
             <div class="sl-polaroid__img-wrap">
-              <img src="assets/images/tours/nine-arch-bridge-train.webp" alt="Nine Arch Bridge Ella" width="480" height="360" loading="eager">
-              <span class="sl-polaroid__tag">SCENIC</span>
+              <img src="assets/images/fleet/fleet-suv.webp" alt="Private Touring SUV" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">FLEET</span>
             </div>
-            <div class="sl-polaroid__label">
-              <span class="sl-polaroid__num">02</span>
-              <span>Private Drivers</span>
-            </div>
+            <div class="sl-polaroid__label"><span class="sl-polaroid__num">02</span><span>Private Drivers</span></div>
           </a>
         </div>
       </div>
@@ -142,141 +189,200 @@
     <section class="inq-section">
       <div class="container">
         <div class="inq-card">
+          <div class="inq-card__head">
+            <span class="inq-card__eyebrow">Detailed Tour Request</span>
+            <h2 class="inq-card__title">Direct Specialist Request</h2>
+            <p class="inq-card__sub">Complete the sections below so our Colombo planners can prepare an accurate, personalized Sri Lanka itinerary proposal with zero obligation.</p>
+          </div>
+
           <form id="cv-detailed-inquiry-form" novalidate>
             <div class="inq-hp" aria-hidden="true">
               <label for="hp_website_cv">Do not fill this field</label>
               <input type="text" id="hp_website_cv" name="hp_website_cv" tabindex="-1" autocomplete="off">
             </div>
 
-            <div class="inq-grid">
-              <div class="inq-field">
-                <label class="inq-label" for="inq-name">Full Name *</label>
-                <input class="inq-input" id="inq-name" type="text" required placeholder="e.g. Eleanor Vance" autocomplete="name">
+            <!-- Step 1: Contact Details -->
+            <div class="inq-step">
+              <h3 class="inq-step__title"><span class="inq-step__num">1</span> Your Details</h3>
+              <div class="inq-grid">
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-name">Name *</label>
+                  <input class="inq-input" id="inq-name" type="text" required placeholder="e.g. Eleanor Vance" autocomplete="name">
+                </div>
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-country">Country *</label>
+                  <input class="inq-input" id="inq-country" type="text" required placeholder="e.g. United Kingdom, Germany, India" autocomplete="country-name">
+                </div>
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-email">Email Address *</label>
+                  <input class="inq-input" id="inq-email" type="email" required placeholder="name@example.com" autocomplete="email">
+                </div>
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-phone">WhatsApp Number (Optional)</label>
+                  <div class="inq-phone-row">
+                    <select class="inq-select" id="inq-dial" aria-label="Country dial code">
+                      <option value="+94">+94 LK</option>
+                      <option value="+44">+44 UK</option>
+                      <option value="+1">+1 US/CA</option>
+                      <option value="+61">+61 AU</option>
+                      <option value="+49">+49 DE</option>
+                      <option value="+33">+33 FR</option>
+                      <option value="+91">+91 IN</option>
+                      <option value="+81">+81 JP</option>
+                      <option value="+86">+86 CN</option>
+                      <option value="+971">+971 AE</option>
+                    </select>
+                    <input class="inq-input" id="inq-phone" type="tel" placeholder="71 234 5678" autocomplete="tel">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Travel Dates & Group -->
+            <div class="inq-step">
+              <h3 class="inq-step__title"><span class="inq-step__num">2</span> Travel Dates and Travellers</h3>
+              <div class="inq-grid">
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-arrival">Arrival Date (to Sri Lanka) *</label>
+                  <input class="inq-input" id="inq-arrival" type="date" required>
+                </div>
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-departure">Departure Date (from Sri Lanka) *</label>
+                  <input class="inq-input" id="inq-departure" type="date" required>
+                </div>
+              </div>
+              <span class="inq-duration-pill" id="inq-duration-pill" hidden></span>
+
+              <div class="inq-grid inq-grid--3" style="margin-top:1rem;">
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-pax">No. of Travellers (Pax) *</label>
+                  <input class="inq-input" id="inq-pax" type="number" min="1" max="50" value="2" required>
+                </div>
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-adults">Adults (12+ yrs) *</label>
+                  <input class="inq-input" id="inq-adults" type="number" min="1" max="50" value="2" required>
+                </div>
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-children">Children (6–12 yrs)</label>
+                  <input class="inq-input" id="inq-children" type="number" min="0" max="30" value="0">
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Hotel, Rooms, Meal Plan & Vehicle -->
+            <div class="inq-step">
+              <h3 class="inq-step__title"><span class="inq-step__num">3</span> Accommodation, Meal Plan and Vehicle</h3>
+              <div class="inq-field" style="margin-bottom:1.1rem;">
+                <span class="inq-label">Hotel Category * (select one or more)</span>
+                <div class="inq-chips">
+                  <label class="inq-chip"><input type="checkbox" name="hotel_cat" value="Boutique" checked><span>&#10003; Boutique</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="hotel_cat" value="5-star"><span>&#10003; 5-star</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="hotel_cat" value="4-star"><span>&#10003; 4-star</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="hotel_cat" value="3-star"><span>&#10003; 3-star</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="hotel_cat" value="Budget"><span>&#10003; Budget</span></label>
+                </div>
               </div>
 
-              <div class="inq-field">
-                <label class="inq-label" for="inq-country">Country of Residence *</label>
-                <input class="inq-input" id="inq-country" type="text" required placeholder="e.g. United Kingdom, Germany, India" autocomplete="country-name">
-              </div>
-
-              <div class="inq-field">
-                <label class="inq-label" for="inq-email">Email Address *</label>
-                <input class="inq-input" id="inq-email" type="email" required placeholder="name@example.com" autocomplete="email">
-              </div>
-
-              <div class="inq-field">
-                <label class="inq-label" for="inq-phone">WhatsApp Number</label>
-                <div class="inq-phone-row">
-                  <select class="inq-select" id="inq-dial" aria-label="Country dial code">
-                    <option value="+94">+94 (LK)</option>
-                    <option value="+44">+44 (UK)</option>
-                    <option value="+1">+1 (US/CA)</option>
-                    <option value="+61">+61 (AU)</option>
-                    <option value="+49">+49 (DE)</option>
-                    <option value="+33">+33 (FR)</option>
-                    <option value="+91">+91 (IN)</option>
-                    <option value="+81">+81 (JP)</option>
-                    <option value="+86">+86 (CN)</option>
-                    <option value="+971">+971 (AE)</option>
+              <div class="inq-grid" style="margin-bottom:1.1rem;">
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-rooms">No. of Rooms</label>
+                  <input class="inq-input" id="inq-rooms" type="number" min="1" max="25" value="1">
+                </div>
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-vehicle">Preferred Vehicle (<a href="fleet.html" style="color:#0E7474;">View Fleet &rarr;</a>)</label>
+                  <select class="inq-select" id="inq-vehicle">
+                    <option value="">Recommend best vehicle for my group</option>
+                    <option value="Luxury Sedan / Hybrid Car">Luxury Sedan / Hybrid Car (1–2 Guests)</option>
+                    <option value="Comfort Touring SUV">Comfort Touring SUV (1–4 Guests)</option>
+                    <option value="High-Roof Touring Van">High-Roof Touring Van (4–9 Guests)</option>
+                    <option value="Mini Coach / Tour Coach">Mini Coach / Tour Coach (10–30+ Guests)</option>
                   </select>
-                  <input class="inq-input" id="inq-phone" type="tel" placeholder="71 234 5678" autocomplete="tel">
                 </div>
               </div>
 
               <div class="inq-field">
-                <label class="inq-label" for="inq-date">Preferred Arrival Date</label>
-                <input class="inq-input" id="inq-date" type="date">
+                <span class="inq-label">Meal Plan</span>
+                <div class="inq-chips">
+                  <label class="inq-chip"><input type="radio" name="meal_plan" value="Bed and Breakfast (BB)" checked><span>Bed and Breakfast (BB)</span></label>
+                  <label class="inq-chip"><input type="radio" name="meal_plan" value="Half Board (HB)"><span>Half Board (HB)</span></label>
+                  <label class="inq-chip"><input type="radio" name="meal_plan" value="Full Board (FB)"><span>Full Board (FB)</span></label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4: Interests & Budget -->
+            <div class="inq-step">
+              <h3 class="inq-step__title"><span class="inq-step__num">4</span> Interests and Budget</h3>
+              <div class="inq-field" style="margin-bottom:1.1rem;">
+                <span class="inq-label">Interests (select all that apply)</span>
+                <div class="inq-chips">
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Culture and Heritage"><span>Culture and Heritage</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Nature"><span>Nature</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Ancient and Archaeology"><span>Ancient and Archaeology</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Wildlife"><span>Wildlife</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Adventure"><span>Adventure</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Beach"><span>Beach</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Shopping"><span>Shopping</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Buddhist Pilgrimage"><span>Buddhist Pilgrimage</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Ayurveda and Wellness"><span>Ayurveda and Wellness</span></label>
+                  <label class="inq-chip"><input type="checkbox" name="interests" value="Ramayana Trail"><span>Ramayana Trail</span></label>
+                </div>
               </div>
 
-              <div class="inq-field">
-                <label class="inq-label" for="inq-travellers">Number of Travellers</label>
-                <input class="inq-input" id="inq-travellers" type="number" min="1" max="50" value="2">
+              <div class="inq-grid">
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-budget">Targeted Package Budget (per person in USD)</label>
+                  <input class="inq-input" id="inq-budget" type="text" placeholder="e.g. USD 1,200 – 1,800 per person">
+                </div>
+                <div class="inq-field">
+                  <label class="inq-label" for="inq-package">Selected Tour / Route (Auto-Filled)</label>
+                  <input class="inq-input" id="inq-package" type="text" placeholder="Optional — e.g. Sacred Ramayana Heritage Trail">
+                </div>
               </div>
+            </div>
 
-              <div class="inq-field">
-                <label class="inq-label" for="inq-theme">Tour Theme / Package</label>
-                <select class="inq-select" id="inq-theme">
-                  <option value="">Select preferred theme</option>
-                  <option value="Cultural Heritage">Cultural Heritage</option>
-                  <option value="Buddhist Heritage">Buddhist Heritage</option>
-                  <option value="Wildlife Safaris">Wildlife Safaris</option>
-                  <option value="Pristine Beaches">Pristine Beaches</option>
-                  <option value="Hill Country and Tea">Hill Country and Tea</option>
-                  <option value="Ayurvedic Healing">Ayurvedic Healing</option>
-                  <option value="Honeymoon Romance">Honeymoon Romance</option>
-                  <option value="Family Discovery">Family Discovery</option>
-                  <option value="Active Adventure">Active Adventure</option>
-                  <option value="Championship Golf">Championship Golf</option>
-                  <option value="Ramayana Trail">Ramayana Trail</option>
-                  <option value="Custom Private Tour">Custom Private Tour</option>
-                </select>
-              </div>
-
-              <div class="inq-field">
-                <label class="inq-label" for="inq-tier">Accommodation Comfort</label>
-                <select class="inq-select" id="inq-tier">
-                  <option value="4-Star Boutique">4-Star / Boutique Hotels</option>
-                  <option value="3-Star Comfort">3-Star Comfort Hotels</option>
-                  <option value="5-Star Luxury">5-Star Luxury Resorts</option>
-                  <option value="Chauffeur-Only">Chauffeur-Guide and Vehicle Only</option>
-                </select>
-              </div>
-
+            <!-- Step 5: Other Requirements -->
+            <div class="inq-step">
+              <h3 class="inq-step__title"><span class="inq-step__num">5</span> Other Requirements</h3>
               <div class="inq-field inq-field--full">
-                <label class="inq-label" for="inq-vehicle">Preferred Vehicle (<a href="fleet.html" style="color:#0E7474;text-decoration:underline;">View Fleet &rarr;</a>)</label>
-                <select class="inq-select" id="inq-vehicle">
-                  <option value="">Recommend best vehicle for my group</option>
-                  <option value="Luxury Sedan / Hybrid Car">Luxury Sedan / Hybrid Car (1–2 Guests)</option>
-                  <option value="Comfort Touring SUV">Comfort Touring SUV (1–4 Guests)</option>
-                  <option value="High-Roof Touring Van">High-Roof Touring Van (4–9 Guests)</option>
-                  <option value="Mini Coach / Tour Coach">Mini Coach / Tour Coach (10–30+ Guests)</option>
-                </select>
-              </div>
-
-              <div class="inq-field inq-field--full">
-                <label class="inq-label" for="inq-package">Selected Tour / Route (Auto-Filled)</label>
-                <input class="inq-input" id="inq-package" type="text" placeholder="Optional — e.g. 10-Day Classic Sri Lanka Loop">
-              </div>
-
-              <div class="inq-field inq-field--full">
-                <label class="inq-label" for="inq-message">Destinations, Special Requests or Questions</label>
-                <textarea class="inq-textarea" id="inq-message" placeholder="Tell us about places you want to visit, flight arrival times, child seats, dietary notes, or pace preferences..."></textarea>
+                <label class="inq-label" for="inq-message">Special Requests, Dietary Notes, Flight Times or Questions</label>
+                <textarea class="inq-textarea" id="inq-message" placeholder="Tell us about specific shrines or parks you wish to include, vegetarian/Jain meal needs, child seats, honeymoon requests, or flight times..."></textarea>
               </div>
             </div>
 
             <div class="inq-actions">
-              <button class="inq-submit" type="submit">Submit Custom Tour Inquiry &rarr;</button>
-              <a class="inq-wa" href="contact.html">Contact Desk &rarr;</a>
+              <button class="inq-submit" type="submit">Submit Detailed Request &rarr;</button>
+              <a class="inq-sec" href="contact.html">Contact Desk &rarr;</a>
             </div>
             <div class="inq-status" id="inq-status" role="status" aria-live="polite" hidden></div>
           </form>
         </div>
 
         <!-- Compact Visual Vehicle Fleet Picker -->
-        <div style="max-width:860px;margin:2.5rem auto 0;">
-          <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0.75rem;margin-bottom:1.15rem;padding-bottom:0.75rem;border-bottom:1px solid rgba(15,44,35,0.14);">
+        <div class="inq-fleet-wrap">
+          <div class="inq-fleet-head">
             <div>
               <span style="display:block;font-size:0.68rem;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:#0E7474;margin-bottom:0.25rem;">Private Transport</span>
               <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;font-weight:600;color:#0F2C23;">Select Your Preferred Vehicle</h2>
             </div>
             <a href="fleet.html" style="font-size:0.8rem;font-weight:700;color:#8F6A1B;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;">View Full Fleet &rarr;</a>
           </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:1rem;">
-            <button type="button" class="inq-fleet-pick" data-vehicle="Luxury Sedan / Hybrid Car" style="text-align:left;padding:0;background:#fff;border:1px solid rgba(15,44,35,0.14);border-radius:5px;overflow:hidden;cursor:pointer;">
-              <img src="assets/images/fleet/fleet-sedan.webp" alt="Luxury Sedan / Hybrid Car" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
-              <div style="padding:0.75rem 0.85rem;"><strong style="display:block;font-size:0.86rem;color:#0F2C23;">Luxury Sedan</strong><span style="font-size:0.74rem;color:#526068;">1–2 Guests &middot; Hybrid AC</span></div>
+          <div class="inq-fleet-grid">
+            <button type="button" class="inq-fleet-pick" data-vehicle="Luxury Sedan / Hybrid Car">
+              <img src="assets/images/fleet/fleet-sedan.webp" alt="Luxury Sedan / Hybrid Car" loading="lazy">
+              <div class="inq-fleet-pick__info"><strong>Luxury Sedan</strong><span>1–2 Guests &middot; Hybrid AC</span></div>
             </button>
-            <button type="button" class="inq-fleet-pick" data-vehicle="Comfort Touring SUV" style="text-align:left;padding:0;background:#fff;border:1px solid rgba(15,44,35,0.14);border-radius:5px;overflow:hidden;cursor:pointer;">
-              <img src="assets/images/fleet/fleet-suv.webp" alt="Comfort Touring SUV" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
-              <div style="padding:0.75rem 0.85rem;"><strong style="display:block;font-size:0.86rem;color:#0F2C23;">Comfort SUV</strong><span style="font-size:0.74rem;color:#526068;">1–4 Guests &middot; Hill Ready</span></div>
+            <button type="button" class="inq-fleet-pick" data-vehicle="Comfort Touring SUV">
+              <img src="assets/images/fleet/fleet-suv.webp" alt="Comfort Touring SUV" loading="lazy">
+              <div class="inq-fleet-pick__info"><strong>Comfort SUV</strong><span>1–4 Guests &middot; Hill Ready</span></div>
             </button>
-            <button type="button" class="inq-fleet-pick" data-vehicle="High-Roof Touring Van" style="text-align:left;padding:0;background:#fff;border:1px solid rgba(15,44,35,0.14);border-radius:5px;overflow:hidden;cursor:pointer;">
-              <img src="assets/images/fleet/fleet-van.webp" alt="High-Roof Touring Van" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
-              <div style="padding:0.75rem 0.85rem;"><strong style="display:block;font-size:0.86rem;color:#0F2C23;">High-Roof Van</strong><span style="font-size:0.74rem;color:#526068;">4–9 Guests &middot; Families</span></div>
+            <button type="button" class="inq-fleet-pick" data-vehicle="High-Roof Touring Van">
+              <img src="assets/images/fleet/fleet-van.webp" alt="High-Roof Touring Van" loading="lazy">
+              <div class="inq-fleet-pick__info"><strong>High-Roof Van</strong><span>4–9 Guests &middot; Families</span></div>
             </button>
-            <button type="button" class="inq-fleet-pick" data-vehicle="Mini Coach / Tour Coach" style="text-align:left;padding:0;background:#fff;border:1px solid rgba(15,44,35,0.14);border-radius:5px;overflow:hidden;cursor:pointer;">
-              <img src="assets/images/fleet/fleet-coach.webp" alt="Mini Coach / Tour Coach" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
-              <div style="padding:0.75rem 0.85rem;"><strong style="display:block;font-size:0.86rem;color:#0F2C23;">Mini Coach</strong><span style="font-size:0.74rem;color:#526068;">10–30+ Guests &middot; Groups</span></div>
+            <button type="button" class="inq-fleet-pick" data-vehicle="Mini Coach / Tour Coach">
+              <img src="assets/images/fleet/fleet-coach.webp" alt="Mini Coach / Tour Coach" loading="lazy">
+              <div class="inq-fleet-pick__info"><strong>Mini Coach</strong><span>10–30+ Guests &middot; Groups</span></div>
             </button>
           </div>
         </div>
@@ -290,18 +396,11 @@
         <div>
           <h3 class="cv-footer__heading">Colombo Desk</h3>
           <p class="cv-footer__text" data-site-address>Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
-
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Telephone</h3>
-          <p class="cv-footer__text">
-            <a href="inquiry.html" data-site-phone>Callback via Online Planner</a>
-          </p>
-
+          <p class="cv-footer__text"><a href="inquiry.html" data-site-phone>Callback via Online Planner</a></p>
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Official Correspondence</h3>
-          <p class="cv-footer__text">
-            <a href="contact.html" data-site-email>Contact Our Planning Desk</a>
-          </p>
+          <p class="cv-footer__text"><a href="contact.html" data-site-email>Contact Our Planning Desk</a></p>
         </div>
-
         <div>
           <h3 class="cv-footer__heading">Quick Links</h3>
           <div class="cv-footer__links-grid">
@@ -310,8 +409,8 @@
               <li><a href="tours.html">Sri Lanka Tours</a></li>
               <li><a href="destinations.html">Destinations</a></li>
               <li><a href="things-to-do.html">Things to Do</a></li>
+              <li><a href="fleet.html">Our Fleet</a></li>
               <li><a href="about.html">About Us</a></li>
-              <li><a href="blog.html">Travel Blog</a></li>
               <li><a href="contact.html">Contact Us</a></li>
             </ul>
             <ul class="cv-footer__links">
@@ -325,43 +424,27 @@
             </ul>
           </div>
         </div>
-
         <div>
           <h3 class="cv-footer__heading">Newsletter</h3>
           <form class="cv-footer__newsletter" onsubmit="event.preventDefault(); var m=this.nextElementSibling; if(m) m.textContent='Thank you for subscribing to Ceylon Voyage updates.'; this.reset();">
             <input type="email" placeholder="Enter your email address" aria-label="Enter your email address" required>
-            <button type="submit" aria-label="Subscribe">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-            </button>
+            <button type="submit" aria-label="Subscribe"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
           </form>
           <p class="cv-footer__newsletter-msg" role="status" aria-live="polite"></p>
-
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Our Payment Partners</h3>
           <div class="cv-footer__payments" aria-label="Accepted payment methods">
-            <span class="cv-pay-badge" title="Visa">
-              <svg width="36" height="12" viewBox="0 0 60 20" fill="none" aria-hidden="true"><path d="M25.6 18.8H21.7L24.2 3.2h3.9l-2.5 15.6zm16.1-15.2c-.8-.3-2-.6-3.5-.6-3.8 0-6.5 2-6.5 4.8 0 2.1 1.9 3.3 3.4 4 1.5.7 2 1.2 2 1.9 0 1-1.2 1.5-2.4 1.5-1.6 0-2.5-.2-3.8-.8l-.5-.2-.6 3.4c.9.4 2.7.8 4.5.8 4.1 0 6.7-2 6.8-5 0-1.7-1-3-3.3-4-1.4-.7-2.2-1.1-2.2-1.8 0-.6.7-1.3 2.2-1.3 1.3 0 2.2.3 2.9.6l.4.2.5-3.5zm9.9-.4h-3c-.9 0-1.6.3-2 1.2l-5.8 13.7h4.1l.8-2.2h5l.5 2.2h3.6L51.6 3.2zm-4.8 9.9l1.6-4.2.6-1.6.3 1.5.9 4.3h-3.4zM18.9 3.2l-3.8 10.6-.4-2.1C14 9.3 11.8 6.8 9.4 5.5l3.5 13.3h4.1l6.1-15.6h-4.2z" fill="#1434CB"/><path d="M11.6 3.2H5.3L5.2 3.5c4.9 1.2 8.1 4.2 9.5 7.8L13.3 4.4c-.2-.9-.9-1.2-1.7-1.2z" fill="#F9A533"/></svg>
-            </span>
-            <span class="cv-pay-badge" title="Mastercard">
-              <svg width="28" height="17" viewBox="0 0 36 22" fill="none" aria-hidden="true"><circle cx="13" cy="11" r="9" fill="#EB001B"/><circle cx="23" cy="11" r="9" fill="#F79E1B"/><path d="M18 3.9a9 9 0 0 0 0 14.2 9 9 0 0 0 0-14.2z" fill="#FF5F00"/></svg>
-            </span>
+            <span class="cv-pay-badge" title="Visa"><svg width="36" height="12" viewBox="0 0 60 20" fill="none" aria-hidden="true"><path d="M25.6 18.8H21.7L24.2 3.2h3.9l-2.5 15.6zm16.1-15.2c-.8-.3-2-.6-3.5-.6-3.8 0-6.5 2-6.5 4.8 0 2.1 1.9 3.3 3.4 4 1.5.7 2 1.2 2 1.9 0 1-1.2 1.5-2.4 1.5-1.6 0-2.5-.2-3.8-.8l-.5-.2-.6 3.4c.9.4 2.7.8 4.5.8 4.1 0 6.7-2 6.8-5 0-1.7-1-3-3.3-4-1.4-.7-2.2-1.1-2.2-1.8 0-.6.7-1.3 2.2-1.3 1.3 0 2.2.3 2.9.6l.4.2.5-3.5zm9.9-.4h-3c-.9 0-1.6.3-2 1.2l-5.8 13.7h4.1l.8-2.2h5l.5 2.2h3.6L51.6 3.2zm-4.8 9.9l1.6-4.2.6-1.6.3 1.5.9 4.3h-3.4zM18.9 3.2l-3.8 10.6-.4-2.1C14 9.3 11.8 6.8 9.4 5.5l3.5 13.3h4.1l6.1-15.6h-4.2z" fill="#1434CB"/><path d="M11.6 3.2H5.3L5.2 3.5c4.9 1.2 8.1 4.2 9.5 7.8L13.3 4.4c-.2-.9-.9-1.2-1.7-1.2z" fill="#F9A533"/></svg></span>
+            <span class="cv-pay-badge" title="Mastercard"><svg width="28" height="17" viewBox="0 0 36 22" fill="none" aria-hidden="true"><circle cx="13" cy="11" r="9" fill="#EB001B"/><circle cx="23" cy="11" r="9" fill="#F79E1B"/><path d="M18 3.9a9 9 0 0 0 0 14.2 9 9 0 0 0 0-14.2z" fill="#FF5F00"/></svg></span>
             <span class="cv-pay-badge" title="American Express" style="background:#006FCF;color:#fff;font-weight:800;font-size:10px;letter-spacing:0.06em;padding:0 0.45rem;">AMEX</span>
             <span class="cv-pay-badge" title="Bank Transfer / SWIFT" style="color:#0F2C23;font-weight:700;font-size:9.5px;letter-spacing:0.04em;">SWIFT</span>
           </div>
-
           <div class="cv-footer__socials" aria-label="Follow Ceylon Voyage Sri Lanka">
-            <a href="contact.html" aria-label="Facebook">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
-            </a>
-            <a href="contact.html" aria-label="Instagram">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-            </a>
-            <a href="contact.html" aria-label="YouTube">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            </a>
+            <a href="contact.html" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg></a>
+            <a href="contact.html" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="contact.html" aria-label="YouTube"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
           </div>
         </div>
       </div>
-
       <div class="cv-footer__bottom">
         <div>&copy; <span id="footer-year">2026</span> Ceylon Voyage Sri Lanka. All rights reserved.</div>
         <nav class="cv-footer__legal-links" aria-label="Policies">
@@ -374,9 +457,7 @@
           <a href="cookie-policy.html">Cookie Policy</a>
         </nav>
       </div>
-      <div class="cv-footer__credit">
-        Crafted with distinction by <a href="https://infiniteweb.dev/" target="_blank" rel="noopener">Infinite Web Design</a>
-      </div>
+      <div class="cv-footer__credit">Crafted with distinction by <a href="https://infiniteweb.dev/" target="_blank" rel="noopener">Infinite Web Design</a></div>
     </div>
   </footer>
 
@@ -385,15 +466,37 @@
       var params = new URLSearchParams(window.location.search);
       var tour = params.get('tour') || '';
       var dest = params.get('dest') || '';
+      var cat = params.get('category') || '';
       var vehicle = params.get('vehicle') || '';
       var vehicleSel = document.getElementById('inq-vehicle');
       if (tour && document.getElementById('inq-package')) {
         document.getElementById('inq-package').value = dest ? (tour + ' (via ' + dest + ')') : tour;
+      } else if (cat && document.getElementById('inq-package')) {
+        document.getElementById('inq-package').value = cat;
       }
-      if (vehicle && vehicleSel) {
-        vehicleSel.value = vehicle;
+      if (vehicle && vehicleSel) vehicleSel.value = vehicle;
+
+      // Auto-calculate trip duration pill
+      var arrEl = document.getElementById('inq-arrival');
+      var depEl = document.getElementById('inq-departure');
+      var durPill = document.getElementById('inq-duration-pill');
+      function updateDuration() {
+        if (!arrEl.value || !depEl.value) { durPill.hidden = true; return; }
+        var d1 = new Date(arrEl.value), d2 = new Date(depEl.value);
+        var nights = Math.round((d2 - d1) / 86400000);
+        if (nights > 0) {
+          durPill.hidden = false;
+          durPill.textContent = 'Estimated duration: ' + nights + (nights === 1 ? ' Night / ' : ' Nights / ') + (nights + 1) + ' Days';
+        } else {
+          durPill.hidden = true;
+        }
       }
+      arrEl.addEventListener('change', updateDuration);
+      depEl.addEventListener('change', updateDuration);
+
+      // Visual fleet picker sync
       document.querySelectorAll('.inq-fleet-pick').forEach(function (btn) {
+        if (vehicle && btn.getAttribute('data-vehicle') === vehicle) btn.classList.add('is-selected');
         btn.addEventListener('click', function () {
           var v = btn.getAttribute('data-vehicle') || '';
           if (vehicleSel) {
@@ -401,28 +504,39 @@
             vehicleSel.scrollIntoView({ behavior: 'smooth', block: 'center' });
           }
           document.querySelectorAll('.inq-fleet-pick').forEach(function (b) {
-            b.style.borderColor = (b === btn) ? '#C89B3C' : 'rgba(15,44,35,0.14)';
-            b.style.boxShadow = (b === btn) ? '0 0 0 2px #C89B3C' : 'none';
+            b.classList.toggle('is-selected', b === btn);
           });
         });
       });
+
       var form = document.getElementById('cv-detailed-inquiry-form');
       var status = document.getElementById('inq-status');
-      form?.addEventListener('submit', function (e) {
+      form.addEventListener('submit', function (e) {
         e.preventDefault();
         if (document.getElementById('hp_website_cv').value) return;
         var name = document.getElementById('inq-name').value.trim();
+        var country = document.getElementById('inq-country').value.trim();
         var email = document.getElementById('inq-email').value.trim();
-        if (!name || !email) {
+        if (!name || !country || !email) {
           status.hidden = false;
-          status.textContent = 'Please enter your full name and email address to submit your inquiry.';
+          status.style.background = '#FEF2F2';
+          status.style.color = '#991B1B';
+          status.style.borderColor = 'rgba(153,27,27,0.25)';
+          status.textContent = 'Please fill in your Name, Country, and Email Address to continue.';
           return;
         }
+        var hotels = Array.from(document.querySelectorAll('input[name="hotel_cat"]:checked')).map(function (c) { return c.value; }).join(', ') || 'Flexible';
+        var interests = Array.from(document.querySelectorAll('input[name="interests"]:checked')).map(function (c) { return c.value; }).join(', ') || 'General Highlights';
+        var meal = (document.querySelector('input[name="meal_plan"]:checked') || {}).value || 'Flexible';
         status.hidden = false;
-        status.textContent = 'Thank you, ' + name + '! Your detailed inquiry for Ceylon Voyage has been prepared. Connect your real WhatsApp/email endpoint in js/site-config.js or Firebase Functions to deliver inquiries live.';
+        status.style.background = '#ECFDF3';
+        status.style.color = '#166534';
+        status.style.borderColor = 'rgba(22,101,52,0.25)';
+        status.textContent = 'Thank you, ' + name + '! Your detailed Ceylon Voyage request (' + hotels + ' · ' + meal + ' · ' + interests + ') has been prepared. Connect your live WhatsApp/email endpoint in js/site-config.js or Firebase Functions to deliver inquiries automatically.';
       });
     })();
   </script>
+  <script src="js/site-config.js?v=1" defer></script>
   <script src="js/main.js?v=33" defer></script>
   <script src="js/translator.js?v=1" defer></script>
   <script src="js/sl-motion.js?v=1" defer></script>
