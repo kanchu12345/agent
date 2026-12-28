@@ -1115,7 +1115,7 @@
     if (digits) {
       return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
     }
-    return fallbackHref || 'index.html#book-now';
+    return fallbackHref || 'inquiry.html';
   }
 
   function hydrateSiteConfig() {
@@ -1134,7 +1134,7 @@
         el.href = `tel:${phoneHref}`;
         el.textContent = phoneDisplay;
       } else {
-        el.href = 'index.html#book-now';
+        el.href = 'inquiry.html';
         el.textContent = el.getAttribute('data-fallback-label') || 'Request a Private Callback';
       }
     });
@@ -1149,7 +1149,7 @@
           el.textContent = `WhatsApp · ${waDisplay}`;
         }
       } else {
-        el.href = 'index.html#book-now';
+        el.href = 'inquiry.html';
         el.removeAttribute('target');
         el.removeAttribute('rel');
         if (el.hasAttribute('data-fallback-label')) {
@@ -1164,7 +1164,7 @@
         el.href = `mailto:${email}`;
         el.textContent = email;
       } else {
-        el.href = 'index.html#book-now';
+        el.href = 'inquiry.html';
         el.textContent = el.getAttribute('data-fallback-label') || 'Plan a Tailor-Made Route';
       }
     });
@@ -1588,7 +1588,7 @@
           <p class="wtd-empty__body">Try switching between All, Activities, and Suggested Itineraries, clearing a season filter, or tell our Colombo planners what you have in mind — we arrange bespoke experiences island-wide.</p>
           <div class="wtd-empty__actions">
             <button type="button" class="wtd-btn wtd-btn--gold" data-wtd-reset>Show All Experiences</button>
-            <a class="wtd-btn wtd-btn--outline" href="index.html#book-now">Ask a Local Planner &rarr;</a>
+            <a class="wtd-btn wtd-btn--outline" href="inquiry.html">Ask a Local Planner &rarr;</a>
           </div>
         </div>
       `;

@@ -453,7 +453,7 @@
           if (notes && !notes.value.trim()) notes.value = summary;
           quoteForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
         } else {
-          window.location.href = 'index.html#book-now';
+          window.location.href = 'inquiry.html';
         }
       });
     }
@@ -706,7 +706,7 @@
             <p class="tours-empty__text">Every Ceylon Voyage itinerary is private and flexible &mdash; we regularly combine coasts, adjust durations, or build a fresh loop around your exact travel dates.</p>
             <div class="tours-empty__actions">
               <button type="button" class="pkg-btn pkg-btn--gold" id="tours-empty-reset">Reset All Filters</button>
-              <a class="pkg-btn pkg-btn--outline-dark" href="index.html#book-now">Design a Custom Route &rarr;</a>
+              <a class="pkg-btn pkg-btn--outline-dark" href="inquiry.html">Design a Custom Route &rarr;</a>
             </div>
           </div>
         `;

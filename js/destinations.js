@@ -1296,7 +1296,7 @@
     }
   }
 
-  function handleWhatsAppOrDesk(message, fallbackHref = 'index.html#book-now') {
+  function handleWhatsAppOrDesk(message, fallbackHref = 'inquiry.html') {
     const waUrl = buildWhatsAppUrl(message);
     if (waUrl) {
       window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -1329,7 +1329,7 @@
         if (el.tagName === 'A') el.setAttribute('href', `tel:${contact.phoneHref}`);
       } else {
         el.textContent = 'Colombo Desk · Callback via Planner';
-        if (el.tagName === 'A') el.setAttribute('href', 'index.html#book-now');
+        if (el.tagName === 'A') el.setAttribute('href', 'inquiry.html');
       }
     });
 
@@ -1339,7 +1339,7 @@
         if (el.tagName === 'A') el.setAttribute('href', `mailto:${contact.email}`);
       } else {
         el.textContent = 'Online Inquiry Desk Active';
-        if (el.tagName === 'A') el.setAttribute('href', 'index.html#book-now');
+        if (el.tagName === 'A') el.setAttribute('href', 'inquiry.html');
       }
     });
 
@@ -1357,7 +1357,7 @@
         }
       } else {
         el.textContent = 'Direct Line Opening Soon · Use Online Planner';
-        if (el.tagName === 'A') el.setAttribute('href', 'index.html#book-now');
+        if (el.tagName === 'A') el.setAttribute('href', 'inquiry.html');
       }
     });
 
@@ -1367,7 +1367,7 @@
         btn.setAttribute('target', '_blank');
         btn.setAttribute('rel', 'noopener noreferrer');
       } else {
-        btn.setAttribute('href', 'index.html#book-now');
+        btn.setAttribute('href', 'inquiry.html');
       }
     });
 
@@ -1789,7 +1789,7 @@
       modalSaveBtn.innerHTML = saved ? 'Saved in My Trip &#10003;' : 'Add to My Trip';
     }
     if (modalPlanLink) {
-      modalPlanLink.href = `index.html#book-now`;
+      modalPlanLink.href = `inquiry.html`;
       modalPlanLink.textContent = 'Include in Custom Route';
     }
     if (modalWaBtn) {
@@ -2086,7 +2086,7 @@
       if (getWhatsAppDigits()) return; // Native wa.me link opens normally
       e.preventDefault();
       const msg = 'Hello Ceylon Voyage Sri Lanka, I explored your 39 destinations guide and would love help planning a private Sri Lanka itinerary.';
-      handleWhatsAppOrDesk(msg, 'index.html#book-now');
+      handleWhatsAppOrDesk(msg, 'inquiry.html');
     });
   });
 
