@@ -2134,10 +2134,12 @@
 
 .dest-faq-advisor img {
   display: block;
-  width: min(100%, 330px);
+  width: min(100%, 420px);
   height: auto;
   object-fit: contain;
-  filter: drop-shadow(0 16px 28px rgba(15, 44, 35, 0.12));
+  filter: drop-shadow(0 0 18px rgba(250, 247, 242, 0.95)) drop-shadow(0 18px 34px rgba(15, 44, 35, 0.08));
+  -webkit-mask-image: radial-gradient(ellipse 76% 86% at 50% 46%, #000 66%, rgba(0, 0, 0, 0.85) 78%, transparent 99%);
+  mask-image: radial-gradient(ellipse 76% 86% at 50% 46%, #000 66%, rgba(0, 0, 0, 0.85) 78%, transparent 99%);
 }
 
 @media (max-width: 900px) {
@@ -2147,7 +2149,7 @@
   }
 
   .dest-faq-advisor img {
-    width: min(100%, 260px);
+    width: min(100%, 320px);
   }
 }
 
