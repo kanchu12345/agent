@@ -4191,31 +4191,37 @@
 .pkg-highlights li {
   display: flex !important;
   align-items: center !important;
-  gap: 0.85rem !important;
-  padding: 0.95rem 1.15rem !important;
-  border-radius: 10px !important;
-  border: 1px solid rgba(15, 44, 35, 0.11) !important;
-  background: var(--cv-white) !important;
-  box-shadow: 0 6px 18px -14px rgba(15, 44, 35, 0.2) !important;
-  font-size: 0.88rem !important;
-  line-height: 1.52 !important;
+  gap: 0.9rem !important;
+  padding: 0.95rem 0.25rem !important;
+  border-radius: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(15, 44, 35, 0.12) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-size: 0.89rem !important;
+  line-height: 1.54 !important;
 }
 
 .pkg-highlights li:hover {
-  transform: translateY(-2px) !important;
-  border-color: rgba(200, 155, 60, 0.55) !important;
-  box-shadow: 0 12px 24px -16px rgba(15, 44, 35, 0.26) !important;
+  transform: none !important;
+  border-bottom-color: #C89B3C !important;
+  box-shadow: none !important;
 }
 
 .pkg-highlights li::before {
   position: static !important;
   flex-shrink: 0 !important;
-  width: 28px !important;
-  height: 28px !important;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #8F6A1B !important;
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  font-size: 0.7rem !important;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 0.84rem !important;
+  font-weight: 500 !important;
   margin: 0 !important;
 }
 
@@ -4264,10 +4270,10 @@
   max-width: 390px;
   margin-left: auto;
   background: #FFFFFF;
-  border: 1px solid rgba(15, 44, 35, 0.11);
-  border-radius: 16px;
+  border: 1px solid rgba(15, 44, 35, 0.14);
+  border-radius: 4px;
   overflow: hidden;
-  box-shadow: 0 18px 44px rgba(15, 44, 35, 0.09);
+  box-shadow: none;
 }
 
 .pkg-summary-card__media {
@@ -4288,27 +4294,28 @@
 
 .pkg-summary-card__badge {
   position: absolute;
-  left: 0.85rem;
-  bottom: 0.85rem;
-  padding: 0.28rem 0.72rem;
-  border-radius: 999px;
-  background: rgba(15, 44, 35, 0.88);
-  color: #F4DC9A;
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.26rem 0.62rem;
+  border-radius: 2px;
+  background: rgba(15, 44, 35, 0.9);
+  color: #E6CE90;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
 .pkg-summary-card__body {
-  padding: 1.25rem 1.35rem 1.4rem;
+  padding: 1.3rem 1.4rem 1.45rem;
 }
 
 .pkg-summary-card__title {
   margin: 0 0 0.85rem;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.28rem;
-  line-height: 1.24;
+  font-size: 1.24rem;
+  font-weight: 500;
+  line-height: 1.26;
   color: #0F2C23;
 }
 
@@ -4316,8 +4323,8 @@
   margin: 0 0 1.15rem;
   display: grid;
   gap: 0.55rem;
-  border-top: 1px solid rgba(15, 44, 35, 0.09);
-  border-bottom: 1px solid rgba(15, 44, 35, 0.09);
+  border-top: 1px solid rgba(15, 44, 35, 0.1);
+  border-bottom: 1px solid rgba(15, 44, 35, 0.1);
   padding: 0.8rem 0;
 }
 
@@ -4330,13 +4337,13 @@
 
 .pkg-summary-list dt {
   color: #5A6762;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .pkg-summary-list dd {
   margin: 0;
   color: #0F2C23;
-  font-weight: 700;
+  font-weight: 600;
   text-align: right;
 }
 
@@ -4345,19 +4352,22 @@
   width: 100%;
   text-align: center;
   padding: 0.82rem 1rem;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #0F2C23 0%, #0E7474 100%);
-  color: #FFFFFF;
-  font-size: 0.86rem;
-  font-weight: 700;
+  border-radius: 3px;
+  background: #0F2C23;
+  color: #FAF7F2;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   text-decoration: none;
   margin-bottom: 0.55rem;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .pkg-summary-card__cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(14, 116, 116, 0.25);
+  transform: none;
+  background: #173E32;
+  box-shadow: none;
 }
 
 .pkg-summary-card__sec {

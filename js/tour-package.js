@@ -628,7 +628,7 @@
     endpageMount.setAttribute('data-endpage-category', String(pkg.category || 'all').toLowerCase());
     if (!document.querySelector('script[data-cv-endpage-loader]')) {
       const es = document.createElement('script');
-      es.src = 'js/category-endpage.js?v=3';
+      es.src = 'js/category-endpage.js?v=4';
       es.setAttribute('data-cv-endpage-loader', '1');
       document.body.appendChild(es);
     }

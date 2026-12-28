@@ -1168,7 +1168,7 @@
   ).join('');
 
   const highlightsHtml = data.highlights.map((h) =>
-    `<div class="cv-route-highlight"><span class="cv-star" aria-hidden="true">&#10022;</span><span>${esc(h)}</span></div>`
+    `<div class="cv-route-highlight"><span class="cv-star" aria-hidden="true">&mdash;</span><span>${esc(h)}</span></div>`
   ).join('');
 
   const seasonsHtml = data.seasons.map((se) => `
@@ -1187,9 +1187,9 @@
     </article>
   `).join('');
 
-  const expHtml = data.experiences.map((e) => `
+  const expHtml = data.experiences.map((e, idx) => `
     <article class="cv-exp-card">
-      <div class="cv-exp-icon" aria-hidden="true">&#10022;</div>
+      <div class="cv-exp-icon" aria-hidden="true">${String(idx + 1).padStart(2, '0')}</div>
       <h3>${esc(e.title)}</h3>
       <p>${esc(e.desc)}</p>
     </article>

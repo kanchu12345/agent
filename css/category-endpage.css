@@ -1,32 +1,35 @@
 /* ==========================================================================
-   CEYLON VOYAGE SRI LANKA — Category End-Page Sections
-   (Route Map + Editorial, Seasonal Guide, Top Experiences, FAQ Accordion)
-   Brand Palette: Emerald #0F2C23 · Lagoon Teal #0E7474 · Ivory #FAF7F2 · Gold #C89B3C
+   CEYLON VOYAGE SRI LANKA — Editorial Category End-Page Sections
+   Human-Crafted Luxury Travel Style (Audley / Scott Dunn Inspired)
+   Brand Palette: Emerald #0F2C23 · Ivory #FAF7F2 · Gold #8F6A1B / #C89B3C
+   Zero Watermarks · Zero Sparkles · Flat Architectural Hairlines · 4px Radii
    ========================================================================== */
 
 .cv-endpage {
   overflow-x: clip;
 }
 
-/* Watermark Section Header */
+/* Editorial Section Header (Replaces faint AI watermark words) */
 .cv-watermark-header {
   position: relative;
-  text-align: center;
-  margin: 0 auto clamp(2rem, 4vw, 3rem);
-  max-width: 780px;
+  text-align: left;
+  margin: 0 0 clamp(2rem, 4vw, 2.75rem);
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid rgba(15, 44, 35, 0.12);
+  max-width: none;
 }
 
 .cv-watermark-word {
-  margin: 0 0 -1.35rem;
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(3.2rem, 7.5vw, 5.8rem);
+  margin: 0 0 0.45rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.7rem;
   font-weight: 700;
-  line-height: 0.95;
-  letter-spacing: 0.02em;
-  text-transform: lowercase;
-  color: rgba(14, 116, 116, 0.08);
-  user-select: none;
-  pointer-events: none;
+  line-height: 1.2;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #8F6A1B;
+  user-select: auto;
+  pointer-events: auto;
 }
 
 .cv-watermark-title {
@@ -34,57 +37,59 @@
   z-index: 1;
   margin: 0;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(1.75rem, 3.2vw, 2.55rem);
-  font-weight: 600;
-  line-height: 1.2;
+  font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
   color: #0F2C23;
 }
 
 .cv-watermark-title span {
   display: block;
-  margin-top: 0.25rem;
-  font-size: clamp(1rem, 1.5vw, 1.18rem);
+  margin-top: 0.35rem;
+  font-size: 0.92rem;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 500;
-  color: #0E7474;
+  font-weight: 400;
+  color: #526068;
+  letter-spacing: 0;
 }
 
 /* ==========================================================================
-   1. 2-COLUMN ROUTE MAP + EDITORIAL CIRCUIT SECTION
+   1. ROUTE MAP & EDITORIAL CIRCUIT SECTION
    ========================================================================== */
 .cv-route-section {
-  padding: clamp(3.25rem, 6vw, 5.25rem) 0;
+  padding: clamp(3.25rem, 6vw, 5rem) 0;
   background: #FAF7F2;
-  border-top: 1px solid rgba(15, 44, 35, 0.08);
+  border-top: 1px solid rgba(15, 44, 35, 0.1);
 }
 
 .cv-route-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: clamp(1.75rem, 3.5vw, 3rem);
-  align-items: center;
+  gap: clamp(2rem, 4vw, 3.25rem);
+  align-items: start;
 }
 
 @media (min-width: 960px) {
   .cv-route-grid {
-    grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   }
 }
 
 .cv-route-map-card {
   position: relative;
-  background: #fff;
-  border-radius: 16px;
-  padding: 0.65rem;
-  border: 1px solid rgba(15, 44, 35, 0.1);
-  box-shadow: 0 18px 40px -22px rgba(15, 44, 35, 0.28);
+  background: #FFFFFF;
+  border-radius: 4px;
+  padding: 0.45rem;
+  border: 1px solid rgba(15, 44, 35, 0.14);
+  box-shadow: none;
 }
 
 .cv-route-map {
   width: 100%;
-  height: clamp(360px, 46vw, 510px);
-  border-radius: 11px;
-  background: #e9f0ed;
+  height: clamp(360px, 44vw, 490px);
+  border-radius: 2px;
+  background: #eaece9;
   overflow: hidden;
   z-index: 1;
 }
@@ -97,23 +102,24 @@
   align-items: center;
   text-align: center;
   padding: 2rem;
-  background: linear-gradient(160deg, #0F2C23 0%, #0E7474 100%);
+  background: #0F2C23;
   color: #FAF7F2;
 }
 
 .cv-route-map-fallback h3 {
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.65rem;
   font-family: 'Playfair Display', Georgia, serif;
-  color: #F4DC9A;
-  font-size: 1.4rem;
+  font-weight: 500;
+  color: #E6CE90;
+  font-size: 1.35rem;
 }
 
 .cv-route-map-fallback p {
   margin: 0;
   max-width: 36ch;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   line-height: 1.6;
-  color: rgba(250, 247, 242, 0.88);
+  color: rgba(250, 247, 242, 0.84);
 }
 
 .cv-route-map-caption {
@@ -121,13 +127,17 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding: 0.75rem 0.5rem 0.2rem;
-  font-size: 0.76rem;
-  color: #526068;
+  padding: 0.65rem 0.4rem 0.25rem;
+  font-size: 0.74rem;
+  color: #5a666d;
 }
 
 .cv-route-map-caption strong {
   color: #0F2C23;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.68rem;
 }
 
 .cv-route-editorial {
@@ -135,120 +145,122 @@
 }
 
 .cv-route-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  margin-bottom: 0.85rem;
-  padding: 0.34rem 0.82rem;
-  border-radius: 999px;
-  background: rgba(14, 116, 116, 0.1);
-  color: #0E7474;
-  font-size: 0.71rem;
-  font-weight: 800;
-  letter-spacing: 0.13em;
+  display: block;
+  margin-bottom: 0.7rem;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #8F6A1B;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
 }
 
 .cv-quote-card {
-  margin: 0 0 1.25rem;
-  padding: 1rem 1.2rem;
-  background: #FFFFFF;
-  border-left: 4px solid #C89B3C;
-  border-radius: 0 12px 12px 0;
-  box-shadow: 0 10px 26px -18px rgba(15, 44, 35, 0.25);
+  margin: 0 0 1.4rem;
+  padding: 0.2rem 0 0.2rem 1.2rem;
+  background: transparent;
+  border-left: 2px solid #C89B3C;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .cv-quote-text {
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.4rem;
   font-family: 'Playfair Display', Georgia, serif;
   font-style: italic;
-  font-size: clamp(1.02rem, 1.45vw, 1.16rem);
-  line-height: 1.55;
+  font-weight: 400;
+  font-size: clamp(1.06rem, 1.55vw, 1.22rem);
+  line-height: 1.58;
   color: #0F2C23;
 }
 
 .cv-quote-caption {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #9f7520;
+  color: #6b767c;
 }
 
 .cv-route-title {
-  margin: 0 0 0.9rem;
+  margin: 0 0 0.85rem;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(1.65rem, 2.7vw, 2.25rem);
-  font-weight: 600;
+  font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+  font-weight: 500;
   line-height: 1.22;
+  letter-spacing: -0.01em;
   color: #0F2C23;
 }
 
 .cv-route-title span {
   display: block;
-  margin-top: 0.25rem;
+  margin-top: 0.3rem;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.96rem;
-  font-weight: 600;
-  color: #0E7474;
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: #526068;
 }
 
 .cv-route-lead {
-  margin: 0 0 1.25rem;
-  font-size: 0.95rem;
-  line-height: 1.72;
-  color: #46525e;
+  margin: 0 0 1.35rem;
+  font-size: 0.93rem;
+  line-height: 1.74;
+  color: #424e56;
   max-width: 62ch;
 }
 
 .cv-circuit-ribbon {
-  margin: 0 0 1.35rem;
-  padding: 1rem 1.1rem;
-  background: #FFFFFF;
-  border-radius: 12px;
-  border: 1px solid rgba(15, 44, 35, 0.1);
+  margin: 0 0 1.45rem;
+  padding: 1rem 0;
+  background: transparent;
+  border-radius: 0;
+  border: 0;
+  border-top: 1px solid rgba(15, 44, 35, 0.12);
+  border-bottom: 1px solid rgba(15, 44, 35, 0.12);
 }
 
 .cv-circuit-label {
   display: block;
   margin-bottom: 0.65rem;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #0F2C23;
+  color: #526068;
 }
 
 .cv-circuit-stops {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.42rem;
+  gap: 0.35rem 0.5rem;
 }
 
 .cv-stop-pill {
   display: inline-flex;
   align-items: center;
-  padding: 0.3rem 0.72rem;
-  border-radius: 999px;
-  background: #FAF7F2;
-  border: 1px solid rgba(15, 44, 35, 0.14);
-  font-size: 0.78rem;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  font-size: 0.86rem;
   font-weight: 600;
   color: #0F2C23;
 }
 
 .cv-stop-arrow {
-  color: #C89B3C;
-  font-size: 0.82rem;
-  font-weight: 700;
+  color: #9f7520;
+  font-size: 0.8rem;
+  font-weight: 400;
 }
 
 .cv-route-highlights {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.65rem 1.25rem;
-  margin: 0 0 1.6rem;
+  gap: 0.7rem 1.5rem;
+  margin: 0 0 1.75rem;
 }
 
 @media (min-width: 560px) {
@@ -259,18 +271,18 @@
 
 .cv-route-highlight {
   display: flex;
-  align-items: flex-start;
-  gap: 0.55rem;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: #1f332c;
-  line-height: 1.45;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: #26343a;
+  line-height: 1.5;
 }
 
 .cv-route-highlight .cv-star {
-  color: #C89B3C;
-  font-size: 0.95rem;
-  line-height: 1.3;
+  color: #9f7520;
+  font-size: 0.85rem;
+  font-weight: 600;
   flex-shrink: 0;
 }
 
@@ -284,54 +296,56 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
-  padding: 0.85rem 1.65rem;
-  border-radius: 999px;
+  gap: 0.45rem;
+  padding: 0.82rem 1.55rem;
+  border-radius: 3px;
   background: #0F2C23;
-  color: #F4DC9A;
-  font-size: 0.86rem;
-  font-weight: 700;
+  color: #FAF7F2;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   text-decoration: none;
   border: 1px solid #0F2C23;
-  transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .cv-btn-primary:hover {
-  background: #0E7474;
-  border-color: #0E7474;
+  background: #173E32;
+  border-color: #173E32;
   color: #FFFFFF;
-  transform: translateY(-2px);
-  box-shadow: 0 10px 22px -12px rgba(14, 116, 116, 0.55);
 }
 
 .cv-btn-secondary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
-  padding: 0.85rem 1.55rem;
-  border-radius: 999px;
-  background: #FFFFFF;
+  gap: 0.45rem;
+  padding: 0.82rem 1.45rem;
+  border-radius: 3px;
+  background: transparent;
   color: #0F2C23;
-  font-size: 0.86rem;
-  font-weight: 700;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   text-decoration: none;
-  border: 1px solid rgba(15, 44, 35, 0.24);
-  transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+  border: 1px solid rgba(15, 44, 35, 0.28);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .cv-btn-secondary:hover {
-  border-color: #C89B3C;
-  background: #fdf9f0;
-  transform: translateY(-2px);
+  border-color: #0F2C23;
+  background: rgba(15, 44, 35, 0.04);
 }
 
 /* ==========================================================================
-   2. 2-CARD SEASONAL GUIDE SECTION
+   2. SEASONAL GUIDE SECTION (Flat Architectural Columns)
    ========================================================================== */
 .cv-seasons-section {
-  padding: clamp(3.25rem, 6vw, 5.25rem) 0;
+  padding: clamp(3.25rem, 6vw, 4.75rem) 0;
   background: #FFFFFF;
+  border-top: 1px solid rgba(15, 44, 35, 0.08);
 }
 
 .cv-seasons-grid {
@@ -343,79 +357,75 @@
 @media (min-width: 820px) {
   .cv-seasons-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.85rem;
+    gap: 2.25rem;
   }
 }
 
 .cv-season-card {
   background: #FAF7F2;
-  border-radius: 16px;
+  border-radius: 4px;
   overflow: hidden;
-  border: 1px solid rgba(15, 44, 35, 0.1);
+  border: 1px solid rgba(15, 44, 35, 0.12);
+  border-top: 2px solid #0F2C23;
   display: flex;
   flex-direction: column;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: none;
 }
 
-.cv-season-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 18px 36px -22px rgba(15, 44, 35, 0.28);
+.cv-season-card:nth-child(2) {
+  border-top-color: #C89B3C;
 }
 
 .cv-season-header {
-  padding: 1.45rem 1.6rem 1.2rem;
-  background: #FFFFFF;
-  border-left: 5px solid #C89B3C;
-  border-bottom: 1px solid rgba(15, 44, 35, 0.08);
-}
-
-.cv-season-card:nth-child(2) .cv-season-header {
-  border-left-color: #0E7474;
+  padding: 1.5rem 1.65rem 1.15rem;
+  background: transparent;
+  border-left: 0;
+  border-bottom: 1px solid rgba(15, 44, 35, 0.09);
 }
 
 .cv-season-badge {
-  display: inline-block;
-  padding: 0.28rem 0.78rem;
-  border-radius: 999px;
-  background: rgba(200, 155, 60, 0.14);
+  display: block;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
   color: #8F6A1B;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.5rem;
 }
 
 .cv-season-card:nth-child(2) .cv-season-badge {
-  background: rgba(14, 116, 116, 0.12);
+  background: transparent;
   color: #0E7474;
 }
 
 .cv-season-title {
   margin: 0 0 0.3rem;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.38rem;
-  font-weight: 600;
+  font-size: 1.32rem;
+  font-weight: 500;
   color: #0F2C23;
 }
 
 .cv-season-loc {
   margin: 0;
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: #526068;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #5d6a70;
 }
 
 .cv-season-body {
-  padding: 1.4rem 1.6rem 1.6rem;
+  padding: 1.35rem 1.65rem 1.65rem;
   flex: 1;
 }
 
 .cv-season-body p {
   margin: 0 0 1rem;
-  font-size: 0.92rem;
-  line-height: 1.68;
-  color: #3f4b56;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #3f4b52;
 }
 
 .cv-season-perks {
@@ -428,34 +438,34 @@
 }
 
 .cv-season-perks li {
-  font-size: 0.86rem;
-  line-height: 1.55;
-  color: #2f3b45;
-  padding-left: 1.1rem;
+  font-size: 0.85rem;
+  line-height: 1.58;
+  color: #2f3b42;
+  padding-left: 1rem;
   position: relative;
 }
 
 .cv-season-perks li::before {
-  content: '✦';
+  content: '—';
   position: absolute;
   left: 0;
-  color: #C89B3C;
-  font-size: 0.78rem;
+  color: #9f7520;
+  font-size: 0.82rem;
 }
 
 /* ==========================================================================
-   3. 6-CARD TOP EXPERIENCES GRID
+   3. TOP EXPERIENCES GRID (Editorial Numbered Index — Zero Sparkles)
    ========================================================================== */
 .cv-experiences-section {
-  padding: clamp(3.25rem, 6vw, 5.25rem) 0;
+  padding: clamp(3.25rem, 6vw, 4.75rem) 0;
   background: #FAF7F2;
-  border-top: 1px solid rgba(15, 44, 35, 0.07);
+  border-top: 1px solid rgba(15, 44, 35, 0.08);
 }
 
 .cv-experiences-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
+  gap: 1.5rem 2rem;
 }
 
 @media (min-width: 640px) {
@@ -467,84 +477,89 @@
 @media (min-width: 1024px) {
   .cv-experiences-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
+    gap: 2rem 2.25rem;
   }
 }
 
 .cv-exp-card {
-  background: #FFFFFF;
-  border-radius: 14px;
-  padding: 1.55rem 1.5rem 1.6rem;
-  border: 1px solid rgba(15, 44, 35, 0.09);
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  background: transparent;
+  border-radius: 0;
+  padding: 1.25rem 0 1.4rem;
+  border: 0;
+  border-top: 1px solid rgba(15, 44, 35, 0.16);
+  box-shadow: none;
+  transition: border-color 0.2s ease;
 }
 
 .cv-exp-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(200, 155, 60, 0.55);
-  box-shadow: 0 16px 32px -20px rgba(15, 44, 35, 0.26);
+  transform: none;
+  border-top-color: #C89B3C;
+  box-shadow: none;
 }
 
 .cv-exp-icon {
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 0.9rem;
-  font-size: 1.2rem;
-  color: #C89B3C;
-  background: rgba(200, 155, 60, 0.12);
-  border: 1px solid rgba(200, 155, 60, 0.35);
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  display: block;
+  margin: 0 0 0.6rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #8F6A1B;
+  background: transparent;
+  border: 0;
+  font-variant-numeric: tabular-nums;
 }
 
 .cv-exp-card h3 {
   margin: 0 0 0.5rem;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.18rem;
-  font-weight: 600;
-  line-height: 1.3;
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.32;
   color: #0F2C23;
 }
 
 .cv-exp-card p {
   margin: 0;
-  font-size: 0.88rem;
-  line-height: 1.65;
-  color: #4c5864;
+  font-size: 0.87rem;
+  line-height: 1.66;
+  color: #4c5860;
 }
 
 /* ==========================================================================
-   4. FAQ & TRAVEL ETIQUETTE ACCORDION
+   4. FAQ ACCORDION (Hairline Ruled List)
    ========================================================================== */
 .cv-faq-section {
-  padding: clamp(3.25rem, 6vw, 5rem) 0;
+  padding: clamp(3.25rem, 6vw, 4.75rem) 0;
   background: #FFFFFF;
+  border-top: 1px solid rgba(15, 44, 35, 0.08);
 }
 
 .cv-faq-wrap {
-  max-width: 860px;
+  max-width: 820px;
   margin: 0 auto;
 }
 
 .cv-faq-list {
   display: flex;
   flex-direction: column;
-  gap: 0.8rem;
+  gap: 0;
+  border-top: 1px solid rgba(15, 44, 35, 0.14);
 }
 
 .cv-faq-item {
-  border-radius: 12px;
-  border: 1px solid rgba(15, 44, 35, 0.12);
-  background: #FAF7F2;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 1px solid rgba(15, 44, 35, 0.14);
+  background: transparent;
   overflow: hidden;
-  transition: border-color 0.2s ease;
 }
 
 .cv-faq-item.is-open {
-  border-color: rgba(14, 116, 116, 0.42);
-  background: #FFFFFF;
+  background: transparent;
 }
 
 .cv-faq-trigger {
@@ -552,43 +567,48 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding: 1.1rem 1.3rem;
+  gap: 1.25rem;
+  padding: 1.2rem 0.25rem;
   background: transparent;
   border: 0;
   text-align: left;
   cursor: pointer;
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.96rem;
-  font-weight: 700;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.04rem;
+  font-weight: 500;
   line-height: 1.4;
   color: #0F2C23;
 }
 
+.cv-faq-trigger:hover {
+  color: #8F6A1B;
+}
+
 .cv-faq-icon {
   flex-shrink: 0;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  border-radius: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: rgba(15, 44, 35, 0.08);
-  color: #0F2C23;
-  font-size: 1.1rem;
-  font-weight: 600;
-  transition: transform 0.22s ease, background-color 0.22s ease, color 0.22s ease;
+  background: transparent;
+  color: #8F6A1B;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 300;
+  transition: transform 0.2s ease;
 }
 
 .cv-faq-item.is-open .cv-faq-icon {
   transform: rotate(45deg);
-  background: #0F2C23;
-  color: #F4DC9A;
+  background: transparent;
+  color: #0F2C23;
 }
 
 .cv-faq-panel {
   display: none;
-  padding: 0 1.3rem 1.2rem;
+  padding: 0 2.5rem 1.3rem 0.25rem;
 }
 
 .cv-faq-item.is-open .cv-faq-panel {
@@ -599,21 +619,21 @@
   margin: 0;
   font-size: 0.9rem;
   line-height: 1.72;
-  color: #46525e;
+  color: #46525a;
 }
 
-/* Custom Leaflet marker polish */
+/* Map Pins */
 .cv-map-pin {
-  width: 26px;
-  height: 26px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   background: #0F2C23;
-  border: 2.5px solid #C89B3C;
-  color: #F4DC9A;
-  font-size: 11px;
-  font-weight: 800;
+  border: 2px solid #C89B3C;
+  color: #FAF7F2;
+  font-size: 10px;
+  font-weight: 700;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 12px rgba(15, 44, 35, 0.4);
+  box-shadow: 0 2px 8px rgba(15, 44, 35, 0.35);
 }
