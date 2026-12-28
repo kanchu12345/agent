@@ -5,7 +5,7 @@
      2. Warm Ivory / Sand    : #FAF8F5 / #FFFFFF
      3. Accent Ceylon Gold   : #C89B3C / #DFB85E / #A67C24
      4. Dark Charcoal Text   : #1F2933 / #52606D
-     5. Coastal Ocean Accent : #147C91 / #1AAAE8
+     5. Heritage Gold Accent  : #8F6A1B / #C89B3C
    ========================================================================== */
 
 :root {
@@ -31,11 +31,11 @@
   --color-white-muted: rgba(250, 248, 245, 0.86);
   --color-white-subtle: rgba(250, 248, 245, 0.16);
 
-  /* 4. Coastal Accent */
-  --color-ocean: #147C91;
-  --color-ocean-bright: #1AAAE8;
-  --color-ocean-deep: #0E5C6D;
-  --color-ocean-soft: rgba(20, 124, 145, 0.12);
+  /* 4. Secondary Heritage Accents (Mapped Strictly to Emerald & Gold) */
+  --color-ocean: #0F2C23;
+  --color-ocean-bright: #C89B3C;
+  --color-ocean-deep: #0A1E18;
+  --color-ocean-soft: rgba(200, 155, 60, 0.12);
 
   /* 5. Dark Charcoal Text & Borders */
   --color-text: #1F2933;
@@ -2084,7 +2084,7 @@ section[id] {
 .tour-editorial-section {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, #FFFFFF 0%, #F4F9FD 34%, #F8FBFD 72%, #FFFFFF 100%);
+  background: linear-gradient(180deg, #FAF8F5 0%, #F3EFE6 50%, #FAF8F5 100%);
 }
 
 .tour-editorial-section::before {
@@ -2703,14 +2703,14 @@ section[id] {
    SECTION 9: CONTACT US CTA BANNER (Brush-Feathered Coastal + Paper Plane)
    ========================================================================== */
 .contact-banner {
-  background: linear-gradient(180deg, #FFFFFF 0%, #EFF7FC 52%, #FFFFFF 100%);
+  background: linear-gradient(180deg, #FAF8F5 0%, #F3EFE6 52%, #FAF8F5 100%);
   overflow: hidden;
 }
 
 .contact-banner--editorial {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, #FFFFFF 0%, #EDF6FD 32%, #F3F9FE 74%, #FFFFFF 100%);
+  background: linear-gradient(180deg, #FAF8F5 0%, #F3EFE6 50%, #FAF8F5 100%);
 }
 
 .contact-sky-wash {
@@ -2905,7 +2905,7 @@ section[id] {
 .booking-showcase-section {
   position: relative;
   padding-block: clamp(3.5rem, 7vw, 6rem);
-  background: linear-gradient(180deg, #FFFFFF 0%, #EDF6FD 32%, #F3F9FE 74%, #FFFFFF 100%);
+  background: linear-gradient(180deg, #FAF8F5 0%, #F3EFE6 50%, #FAF8F5 100%);
   overflow: hidden;
 }
 
@@ -4241,8 +4241,11 @@ section[id] {
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  max-width: 78px;
+  letter-spacing: 0.04em;
+  width: auto;
+  min-width: 96px;
+  max-width: none;
+  padding-right: 0.25rem;
   cursor: pointer;
   outline: none;
 }

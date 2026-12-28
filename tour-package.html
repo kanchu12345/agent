@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=82">
   <link rel="stylesheet" href="css/destinations.css?v=8">
-  <link rel="stylesheet" href="css/tours.css?v=18">
+  <link rel="stylesheet" href="css/tours.css?v=19">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <script type="application/ld+json" id="pkg-jsonld">
   {
@@ -51,7 +51,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-bar">
       <a class="brand-logo-link" href="index.html" aria-label="Ceylon Voyage Sri Lanka Home">
-        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272">
+        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272" data-cms-id="global__brand_logo">
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
@@ -75,12 +75,12 @@
               <svg class="nav-chevron" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <ul class="dropdown-menu" id="day-tours-dropdown-menu" role="menu">
-              <li role="none"><a class="dropdown-link" role="menuitem" href="tours.html?category=cultural">Cultural Highlights</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="tours.html?category=wildlife">Wildlife Safaris</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="tours.html?category=beach">Coastal Escapes</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="tours.html?category=hill-country">Hill Country and Tea</a></li>
-              <li role="none"><a class="dropdown-link" role="menuitem" href="ramayana-tours.html">Ramayana Trail</a></li>
-              <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html">Browse All 29 Tours</a></li>
+              <li role="none"><a class="dropdown-link" role="menuitem" href="tours.html?category=colombo-day">Colombo Day Tours (4)</a></li>
+              <li role="none"><a class="dropdown-link" role="menuitem" href="tours.html?category=kandy-day">Kandy Day Tours (5)</a></li>
+              <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=colombo-city-day-tour">Colombo City Day Tour</a></li>
+              <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=colombo-to-dambulla-and-sigiriya-day-tour-with-village-safari">Sigiriya &amp; Dambulla Day Safari</a></li>
+              <li role="none"><a class="dropdown-link" role="menuitem" href="tour-package.html?slug=colombo-to-galle-day-tour">Galle Fort &amp; South Coast Day</a></li>
+              <li role="none"><a class="dropdown-link dropdown-link--all" role="menuitem" href="tours.html?type=day">Browse All 9 Day Tours</a></li>
             </ul>
           </li>
 
@@ -394,7 +394,7 @@
         <a class="pkg-btn pkg-btn--gold" href="#pkg-quote-form">Request Custom Quote</a>
         <div class="dest-drawer-contact">
           <span class="dest-drawer-contact__label">Colombo Desk</span><br>
-          <a class="phone-highlight" href="inquiry.html" data-site-phone>Callback via Online Planner</a>
+          <a class="phone-highlight" href="inquiry.html" data-site-phone data-cms-id="global__footer_phone">Callback via Online Planner</a>
         </div>
       </div>
     </nav>
@@ -402,7 +402,7 @@
 
   <main id="main-content">
     <section class="sl-hero" aria-labelledby="pkg-title">
-      <img class="tour-hero__bg" id="pkg-hero-img" src="assets/images/hero-sigiriya.webp" alt="Sri Lanka Tour Package" width="1600" height="900" fetchpriority="high">
+      <img class="tour-hero__bg" id="pkg-hero-img" src="assets/images/hero-sigiriya.webp" alt="Sri Lanka Tour Package" width="1600" height="900" fetchpriority="high" data-cms-id="tour_package__img_01">
       <div class="sl-hero__scrim" aria-hidden="true"></div>
       <div class="sl-hero__grid">
         <div>
@@ -416,7 +416,7 @@
             <span id="pkg-breadcrumb-title" aria-current="page">Tour Package</span>
           </nav>
           <span class="sl-hero__eyebrow"><span id="pkg-badge-cat">Private Tour</span> &middot; <span id="pkg-badge-duration">Duration</span></span>
-          <h1 class="sl-hero__display" id="pkg-title" style="font-size:clamp(2.1rem,4.5vw,3.75rem);">Private Sri Lanka Journey</h1>
+          <h1 class="sl-hero__display" id="pkg-title" style="font-size:clamp(2.1rem,4.5vw,3.75rem);" data-cms-id="tour_package__h1_01">Private Sri Lanka Journey</h1>
           <div class="tour-hero__route" id="pkg-route-strip" aria-label="Route stops" style="margin-top:1.35rem;text-shadow:0 2px 10px rgba(0,0,0,0.45);"></div>
         </div>
         <div class="sl-hero__polaroids" id="pkg-hero-polaroids" aria-hidden="false">
@@ -474,32 +474,46 @@
             <!-- Compact Left-Aligned Step-by-Step Visual Plan -->
             <div class="pkg-section">
               <span class="pkg-section__eyebrow">At a Glance</span>
-              <h2 class="pkg-section__title">Your Journey Plan</h2>
+              <h2 class="pkg-section__title" data-cms-id="tour_package__h2_01">Your Journey Plan</h2>
               <div class="pkg-steps-grid" id="pkg-timeline"></div>
             </div>
           </div>
 
-          <aside class="pkg-visual-rail" id="pkg-visual-rail" aria-hidden="true"></aside>
+          <aside class="pkg-visual-rail" id="pkg-visual-rail"></aside>
         </div>
 
         <!-- Full-Width Route Stops (Zero Blank Right Column) -->
         <div class="pkg-section pkg-section--full">
           <span class="pkg-section__eyebrow">Stops</span>
-          <h2 class="pkg-section__title">Places on This Route</h2>
+          <h2 class="pkg-section__title" data-cms-id="tour_package__h2_02">Places on This Route</h2>
           <div class="pkg-stops" id="pkg-stops"></div>
         </div>
 
         <!-- Full-Width Key Highlights (2-Col Balanced Grid) -->
         <div class="pkg-section pkg-section--full">
           <span class="pkg-section__eyebrow">Quick Snapshot</span>
-          <h2 class="pkg-section__title">Key Highlights</h2>
+          <h2 class="pkg-section__title" data-cms-id="tour_package__h2_03">Key Highlights</h2>
           <ul class="pkg-highlights pkg-highlights--grid" id="pkg-highlights"></ul>
+        </div>
+
+        <!-- Full-Width What's Included & Not Included -->
+        <div class="pkg-section pkg-section--full" id="pkg-inclusions-section">
+          <span class="pkg-section__eyebrow">Clarity &amp; Inclusions</span>
+          <h2 class="pkg-section__title" data-cms-id="tour_package__h2_04">What’s Included &amp; Excluded</h2>
+          <div class="pkg-inclusions-grid" id="pkg-inclusions"></div>
+        </div>
+
+        <!-- Full-Width International Traveler Essentials & Vehicle Matrix -->
+        <div class="pkg-section pkg-section--full" id="pkg-intl-section">
+          <span class="pkg-section__eyebrow">International Traveler Guide</span>
+          <h2 class="pkg-section__title" data-cms-id="tour_package__h2_05">Practical Logistics &amp; Planning Details</h2>
+          <div class="pkg-intl-grid" id="pkg-intl-grid"></div>
         </div>
 
         <!-- Full-Width Interactive Route Street Map -->
         <div class="pkg-section pkg-section--full" id="pkg-map-section">
           <span class="pkg-section__eyebrow">Route Map</span>
-          <h2 class="pkg-section__title">Destinations on the Map</h2>
+          <h2 class="pkg-section__title" data-cms-id="tour_package__h2_06">Destinations on the Map</h2>
           <div class="pkg-map-card">
             <div class="pkg-route-map" id="pkg-route-map" aria-label="Interactive street map showing tour route stops"></div>
             <p class="pkg-map-note">Tap any numbered pin or route stop above to preview the destination location.</p>
@@ -507,6 +521,10 @@
         </div>
 
         <div class="pkg-cta-row pkg-cta-row--center">
+          <button type="button" class="pkg-btn pkg-btn--whatsapp" id="pkg-bottom-wa-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.94 11.94 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.36 11.96-11.96a11.9 11.9 0 0 0-3.51-8.4z"/></svg>
+            <span>Send Full Details on WhatsApp</span>
+          </button>
           <a class="pkg-btn pkg-btn--gold pkg-cutout-cta" id="pkg-quote-btn" href="inquiry.html">Request Custom Quote &rarr;</a>
         </div>
       </div>
@@ -517,7 +535,7 @@
     <section class="pkg-related" aria-labelledby="pkg-related-title">
       <div class="container">
         <span class="pkg-section__eyebrow">Keep Exploring</span>
-        <h2 class="pkg-section__title" id="pkg-related-title">Related Sri Lanka Tours</h2>
+        <h2 class="pkg-section__title" id="pkg-related-title" data-cms-id="tour_package__h2_07">Related Sri Lanka Tours</h2>
         <div class="tours-grid" id="pkg-related-grid"></div>
       </div>
     </section>
@@ -525,7 +543,10 @@
 
   <div class="pkg-mobile-bar" id="pkg-mobile-bar" aria-label="Quick booking bar">
     <span class="pkg-mobile-bar__label" id="pkg-mobile-label">Private Tour</span>
-    <a class="pkg-btn pkg-btn--gold" id="pkg-mobile-btn" href="inquiry.html" style="padding:0.55rem 1rem;font-size:0.78rem;">Get Quote &rarr;</a>
+    <div style="display:flex;gap:0.4rem;flex-shrink:0;">
+      <button type="button" class="pkg-btn pkg-btn--whatsapp" id="pkg-mobile-wa-btn" style="padding:0.55rem 0.78rem;font-size:0.74rem;">WhatsApp</button>
+      <a class="pkg-btn pkg-btn--gold" id="pkg-mobile-btn" href="inquiry.html" style="padding:0.55rem 0.9rem;font-size:0.74rem;">Quote &rarr;</a>
+    </div>
   </div>
 
   <!-- WhatsApp Message Preview Modal (Smart Fallback When Direct Line Is Unset) -->
@@ -604,7 +625,7 @@
       <div class="cv-footer__grid">
         <div>
           <h3 class="cv-footer__heading">Colombo Desk</h3>
-          <p class="cv-footer__text" data-site-address>Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
+          <p class="cv-footer__text" data-site-address data-cms-id="global__footer_address">Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
 
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Telephone</h3>
           <p class="cv-footer__text">
@@ -613,7 +634,7 @@
 
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Official Correspondence</h3>
           <p class="cv-footer__text">
-            <a href="contact.html" data-site-email>Contact Our Planning Desk</a>
+            <a href="contact.html" data-site-email data-cms-id="global__footer_email">Contact Our Planning Desk</a>
           </p>
         </div>
 
@@ -719,15 +740,6 @@
         'sri-lanka-east-coast-tour-package-10-days': 'turquoise-eastern-sanctuary',
         'sri-lanka-east-coast-tour-package-12-days': 'pristine-seaboard-odyssey',
         'sri-lanka-east-coast-tour-package-14-days-13-nights': 'pristine-seaboard-odyssey',
-        'colombo-city-day-tour': 'three-millennia-of-living-heritage',
-        'colombo-to-galle-day-tour': 'southern-sands-serenade',
-        'colombo-to-yala-day-tour': 'wild-ceylon-predator-elephant-trail',
-        'colombo-to-dambulla-and-sigiriya-day-tour-with-village-safari': 'the-sacred-lotus-triangle',
-        'kandy-city-tour': 'the-sacred-tooth-monastic-sanctuaries',
-        'kandy-to-nuwara-eliya': 'ceylon-tea-trails-colonial-grandeur',
-        'kandy-to-pinnawala': 'island-wonder-multi-gen-family-discovery',
-        'kandy-to-sigiriya-day-tour': 'the-sacred-lotus-triangle',
-        'kandy-to-minneriya-tour': 'wild-ceylon-predator-elephant-trail',
         'sri-lanka-3-days-south-tour': 'southern-sands-serenade',
         '3-days-budget-tour': 'the-sacred-lotus-triangle',
         '4-days-city-budget-tour': 'three-millennia-of-living-heritage',
@@ -765,12 +777,12 @@
       var doneCount = 0;
       function markReady() {
         doneCount += 1;
-        if (doneCount === 2) loadScript('js/tour-package.js?v=18');
+        if (doneCount === 2) loadScript('js/tour-package.js?v=19');
       }
-      loadScript('js/tours-index.js?v=1', markReady, markReady);
+      loadScript('js/tours-index.js?v=2', markReady, markReady);
       if (slug) {
         loadScript('js/tours-chunks/' + slug + '.js?v=1', markReady, function () {
-          loadScript('js/tours-data.js?v=3', markReady, markReady);
+          loadScript('js/tours-data.js?v=4', markReady, markReady);
         });
       } else {
         loadScript('js/tours-data.js?v=3', markReady, markReady);
@@ -779,7 +791,7 @@
   </script>
   <script src="js/translator.js?v=1" defer></script>
   <link rel="stylesheet" href="css/cms-editor.css?v=1">
-  <script type="module" src="js/firebase-cms.js?v=2"></script>
+  <script type="module" src="js/firebase-cms.js?v=3"></script>
   <script src="js/sl-motion.js?v=1" defer></script>
 </body>
 </html>

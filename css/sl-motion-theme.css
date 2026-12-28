@@ -1,25 +1,24 @@
 /* ==========================================================================
-   CEYLON VOYAGE SRI LANKA — Tropical Palette Polish & srilanka.travel Motion
-   Applied across ALL 8 public pages (zero layout disruption).
-   Preserves Emerald #0F2C23 | Ivory #FAF7F2 | Gold #C89B3C
-   Adds vibrant Lagoon Teal (#0E7474) & Sunlit Coral-Amber (#E08E26) accents
+   CEYLON VOYAGE SRI LANKA — Bespoke Editorial Palette & Refined Motion
+   Strict Brand Palette: Emerald #0F2C23 | Ivory #FAF8F5 | Parchment #F3EFE6 | Gold #C89B3C / #8F6A1B
    ========================================================================== */
 
 :root {
-  --sl-lagoon: #0E7474;
-  --sl-lagoon-bright: #149696;
-  --sl-ocean-deep: #0B4F6C;
-  --sl-sun-amber: #E08E26;
+  --sl-lagoon: #0F2C23;
+  --sl-lagoon-bright: #1B4739;
+  --sl-ocean-deep: #0F2C23;
+  --sl-sun-amber: #8F6A1B;
   --sl-emerald-rich: #0F2C23;
-  --sl-ivory: #FAF7F2;
+  --sl-ivory: #FAF8F5;
   --sl-gold: #C89B3C;
+  --sl-gold-aa: #8F6A1B;
   --sl-ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* 1. Vibrant Tropical Accent Polish Across Headers, Tags & Links */
+/* 1. Strict Deep Ceylon Emerald Header & Editorial Eyebrow Tokens */
 .site-header,
 .site-header.is-scrolled {
-  background: linear-gradient(90deg, rgba(11, 56, 52, 0.94) 0%, rgba(15, 44, 35, 0.95) 55%, rgba(11, 66, 74, 0.94) 100%) !important;
+  background: #0F2C23 !important;
   border-bottom: 1px solid rgba(200, 155, 60, 0.28) !important;
 }
 
@@ -33,7 +32,7 @@
 .pkg-section__eyebrow,
 .about-eyebrow,
 .ct-eyebrow {
-  color: var(--sl-lagoon) !important;
+  color: var(--sl-gold-aa) !important;
 }
 
 /* 2. Smooth Scroll-Reveal Entrance (GPU-only, zero layout shift) */
@@ -67,9 +66,9 @@
 .dest-card:hover,
 .exp-photo-card:hover,
 .stagger-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 18px 38px rgba(14, 79, 82, 0.14);
-  border-color: rgba(14, 116, 116, 0.35);
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(15, 44, 35, 0.11);
+  border-color: rgba(200, 155, 60, 0.45);
 }
 
 .tour-card__media,
@@ -92,57 +91,37 @@
   transform: scale(1.045);
 }
 
-/* 4. Vibrant Button Hover Shimmer */
+/* 4. Restrained Editorial Button Transition (Zero Shimmer Cliché) */
 .pill-btn,
 .pkg-btn,
 .topic-sub-pill.is-active {
   position: relative;
   overflow: hidden;
-  transition: transform 0.28s var(--sl-ease), box-shadow 0.28s var(--sl-ease), background-color 0.28s ease;
-}
-
-.pill-btn::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.24) 50%, transparent 75%);
-  transform: translateX(-120%);
-  transition: transform 0.65s var(--sl-ease);
-  pointer-events: none;
-}
-
-.pill-btn:hover::after {
-  transform: translateX(120%);
+  transition: transform 0.24s var(--sl-ease), box-shadow 0.24s var(--sl-ease), background-color 0.24s ease, border-color 0.24s ease;
 }
 
 .pill-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(14, 116, 116, 0.26);
+  box-shadow: 0 8px 20px rgba(15, 44, 35, 0.16);
 }
 
-/* 5. Tropical Lagoon Accent on Topic Pills & Badges */
+/* 5. Ceylon Emerald & Gold Accent on Topic Pills & Badges */
 .topic-sub-pill:hover {
-  border-color: var(--sl-lagoon);
-  color: var(--sl-lagoon);
+  border-color: var(--sl-gold);
+  color: var(--sl-emerald-rich);
 }
 
 .topic-sub-pill.is-active {
-  background: linear-gradient(135deg, var(--sl-emerald-rich) 0%, var(--sl-lagoon) 100%) !important;
-  border-color: var(--sl-lagoon) !important;
-  color: #fff !important;
+  background: var(--sl-emerald-rich) !important;
+  border-color: var(--sl-gold) !important;
+  color: #FAF8F5 !important;
 }
 
-/* 6. Gentle Pulse Ring on Floating WhatsApp Button */
-@keyframes sl-wa-pulse {
-  0% { box-shadow: 0 0 0 0 rgba(20, 150, 150, 0.45); }
-  70% { box-shadow: 0 0 0 14px rgba(20, 150, 150, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(20, 150, 150, 0); }
-}
-
+/* 6. Clean Floating WhatsApp Button (No Pulse Ring) */
 .whatsapp-float,
 .wa-float,
 a[href*="wa.me"].float-btn {
-  animation: sl-wa-pulse 2.8s ease-out infinite;
+  animation: none;
 }
 
 /* 7. Unified 4-Side Seamless Auto-Blur for Scenic Background Images Across ALL Pages

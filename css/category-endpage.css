@@ -29,7 +29,7 @@
   line-height: 1.2;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: #0E7474;
+  color: #0F2C23;
 }
 
 .cv-watermark-title {
@@ -50,7 +50,7 @@
   font-size: 0.96rem;
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 500;
-  color: #0E7474;
+  color: #0F2C23;
 }
 
 /* ==========================================================================
@@ -373,7 +373,7 @@
 }
 
 .cv-season-card:nth-child(2) .cv-season-header {
-  background: linear-gradient(135deg, #0B5555 0%, #0E7474 100%);
+  background: linear-gradient(135deg, #0F2C23 0%, #0F2C23 100%);
   border-bottom-color: #E6CE90;
 }
 
@@ -447,7 +447,7 @@
 }
 
 .cv-season-card:nth-child(2) .cv-season-perks li::before {
-  background: #0E7474;
+  background: #0F2C23;
 }
 
 /* ==========================================================================
@@ -483,7 +483,7 @@
   border-radius: 6px;
   padding: 1.5rem 1.55rem 1.6rem;
   border: 1px solid rgba(15, 44, 35, 0.09);
-  border-top: 3px solid #0E7474;
+  border-top: 3px solid #0F2C23;
   transition: transform 0.22s ease, border-top-color 0.22s ease, box-shadow 0.22s ease;
 }
 
@@ -512,8 +512,8 @@
 }
 
 .cv-exp-card:nth-child(odd) .cv-exp-icon {
-  background: rgba(14, 116, 116, 0.11);
-  color: #0B5555;
+  background: rgba(15, 44, 35, 0.08);
+  color: #0F2C23;
 }
 
 .cv-exp-card h3 {
@@ -561,8 +561,8 @@
 }
 
 .cv-faq-item.is-open {
-  border-color: #0E7474;
-  border-left: 4px solid #0E7474;
+  border-color: #0F2C23;
+  border-left: 4px solid #0F2C23;
   background: #FFFFFF;
   box-shadow: 0 10px 24px -18px rgba(14, 116, 116, 0.28);
 }
@@ -586,7 +586,7 @@
 }
 
 .cv-faq-trigger:hover {
-  color: #0E7474;
+  color: #0F2C23;
 }
 
 .cv-faq-icon {
@@ -598,7 +598,7 @@
   align-items: center;
   justify-content: center;
   background: rgba(14, 116, 116, 0.1);
-  color: #0E7474;
+  color: #0F2C23;
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.15rem;
   font-weight: 600;

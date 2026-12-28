@@ -23,7 +23,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-bar">
       <a class="brand-logo-link" href="index.html" aria-label="Ceylon Voyage Sri Lanka Home">
-        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272">
+        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272" data-cms-id="global__brand_logo">
       </a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <ul class="nav-list">
@@ -41,12 +41,12 @@
 
   <main id="main-content">
     <section class="sl-hero" aria-label="Cancellation Policy">
-      <img class="dest-hero__bg" src="assets/images/heroes/hero-about.webp" alt="Ceylon Voyage Sri Lanka Policies" width="1600" height="900" fetchpriority="high">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-about.webp" alt="Ceylon Voyage Sri Lanka Policies" width="1600" height="900" fetchpriority="high" data-cms-id="cancellation_policy__img_01">
       <div class="sl-hero__scrim" aria-hidden="true"></div>
       <div class="sl-hero__grid">
         <div>
           <span class="sl-hero__eyebrow">Ceylon Voyage · Guest Policies</span>
-          <h1 class="sl-hero__display">
+          <h1 class="sl-hero__display" data-cms-id="cancellation_policy__h1_01">
             <span>Cancellation</span>
             <span>Policy</span>
           </h1>
@@ -79,21 +79,21 @@
             <span><strong>Last Updated:</strong> December 2026</span>
           </div>
           
-        <h2>1. Overview</h2>
+        <h2 data-cms-id="cancellation_policy__h2_01">1. Overview</h2>
         <p>Every confirmed booking involves dedicated vehicles, licensed chauffeur-guides, and third-party hotel or activity reservations. The guidelines below explain how cancellations and date changes are handled. Specific peak-season hotel policies may apply and will be confirmed in your written quote.</p>
-        <h2>2. Standard Notice Periods</h2>
+        <h2 data-cms-id="cancellation_policy__h2_02">2. Standard Notice Periods</h2>
         <ul>
           <li><strong>30 days or more prior to arrival:</strong> Eligible for a refund of refundable amounts, less non-refundable hotel deposits and bank transfer charges.</li>
           <li><strong>15 to 29 days prior to arrival:</strong> Partial cancellation fees may apply based on contracted hotel, train, and activity supplier terms.</li>
           <li><strong>Less than 15 days prior to arrival or no-show:</strong> Non-refundable supplier commitments generally apply; remaining recoverable amounts (if any) will be itemized transparently.</li>
         </ul>
-        <h2>3. Amendments and Date Changes</h2>
+        <h2 data-cms-id="cancellation_policy__h2_03">3. Amendments and Date Changes</h2>
         <p>If your flight or travel plans shift, contact us as early as possible. We will gladly assist with rescheduling your itinerary subject to hotel and guide availability and any seasonal rate differences.</p>
-        <h2>4. Unused Services</h2>
+        <h2 data-cms-id="cancellation_policy__h2_04">4. Unused Services</h2>
         <p>Voluntarily unused portions of a confirmed tour (such as skipped sightseeing stops, meals, or early check-outs) are generally non-refundable once arrangements have commenced.</p>
-        <h2>5. Refund Processing</h2>
+        <h2 data-cms-id="cancellation_policy__h2_05">5. Refund Processing</h2>
         <p>Approved refunds are processed using the original payment method where supported. International bank transfer fees or currency conversion differences are not refundable.</p>
-        <h2>6. Travel Insurance Recommendation</h2>
+        <h2 data-cms-id="cancellation_policy__h2_06">6. Travel Insurance Recommendation</h2>
         <p>We strongly recommend comprehensive travel insurance covering trip cancellation, medical emergencies, and flight disruptions so unexpected changes are protected.</p>
         
           <nav class="cv-policy-nav" aria-label="All Policies">
@@ -112,16 +112,16 @@
       <div class="cv-footer__grid">
         <div>
           <h3 class="cv-footer__heading">Colombo Desk</h3>
-          <p class="cv-footer__text" data-site-address>Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
+          <p class="cv-footer__text" data-site-address data-cms-id="global__footer_address">Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
 
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Telephone</h3>
           <p class="cv-footer__text">
-            <a href="inquiry.html" data-site-phone>Callback via Online Planner</a>
+            <a href="inquiry.html" data-site-phone data-cms-id="global__footer_phone">Callback via Online Planner</a>
           </p>
 
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Official Correspondence</h3>
           <p class="cv-footer__text">
-            <a href="contact.html" data-site-email>Contact Our Planning Desk</a>
+            <a href="contact.html" data-site-email data-cms-id="global__footer_email">Contact Our Planning Desk</a>
           </p>
         </div>
 
@@ -208,5 +208,7 @@
   <script src="js/main.js?v=33" defer></script>
   <script src="js/translator.js?v=1" defer></script>
   <script src="js/sl-motion.js?v=1" defer></script>
+  <link rel="stylesheet" href="css/cms-editor.css?v=1">
+  <script type="module" src="js/firebase-cms.js?v=3"></script>
 </body>
 </html>

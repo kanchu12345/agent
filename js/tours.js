@@ -62,23 +62,26 @@
   const TOPIC_VISUALS = {
     day: ['assets/images/sltda/colombo.webp', 'assets/images/tours/kandy-temple-of-tooth.webp'],
     round: ['assets/images/tours/nine-arch-bridge-train.webp', 'assets/images/tours/sigiriya-pidurangala-view.webp'],
-    cultural: ['assets/images/tours-lotus/cultural/sigiriya-1.webp', 'assets/images/tours-lotus/cultural/dambulla-cave-temple-2.webp'],
-    'buddhist-heritage': ['assets/images/tours-lotus/buddhist-heritage/ruwanwelisaya-2.webp', 'assets/images/tours-lotus/buddhist-heritage/temple-of-the-tooth-4.webp'],
-    wildlife: ['assets/images/tours-lotus/wildlife/yala-leopard-1.webp', 'assets/images/tours-lotus/wildlife/minneriya-elephant-gathering-2.webp'],
-    beach: ['assets/images/tours-lotus/beach/mirissa-1.webp', 'assets/images/tours-lotus/beach/pasikudah-5.webp'],
-    'hill-country': ['assets/images/tours-lotus/hill-country/nine-arches-bridge-1.webp', 'assets/images/tours-lotus/hill-country/nuwara-eliya-tea-2.webp'],
-    ayurvedic: ['assets/images/tours-lotus/ayurveda/herbal-treatment-1.webp', 'assets/images/tours-lotus/ayurveda/sri-lanka-yoga-3.webp'],
-    honeymoon: ['assets/images/tours-lotus/honeymoon/seaside-villa-1.webp', 'assets/images/tours-lotus/honeymoon/mirissa-sunset-2.webp'],
-    family: ['assets/images/tours-lotus/family/scenic-train-ride-2.webp', 'assets/images/tours-lotus/family/kosgoda-turtle-hatchery-1.webp'],
-    adventure: ['assets/images/tours-lotus/adventure/kitulgala-rafting-1.webp', 'assets/images/tours-lotus/adventure/knuckles-trek-4.webp'],
-    golf: ['assets/images/tours-lotus/golf/ceylon-championship-golf-1.webp', 'assets/images/tours-lotus/hill-country/nuwara-eliya-tea-2.webp'],
-    ramayana: ['assets/images/tours-lotus/ramayana/seetha-amman-temple-1.webp', 'assets/images/tours-lotus/ramayana/ravana-falls-2.webp'],
-    'east-coast': ['assets/images/tours-lotus/beach/pasikudah-5.webp', 'assets/images/tours-lotus/beach/nilaveli-6.webp'],
+    cultural: ['assets/images/tours/sigiriya-lion-rock.webp', 'assets/images/sltda/dambulla.webp'],
+    'buddhist-heritage': ['assets/images/sltda/anuradhapura.webp', 'assets/images/what-to-do/pilgrimage.webp'],
+    wildlife: ['assets/images/tours/yala-leopard.webp', 'assets/images/sltda/minneriya.webp'],
+    beach: ['assets/images/tours/mirissa-coconut-tree-hill.webp', 'assets/images/tours/trincomalee-nilaveli-beach.webp'],
+    'hill-country': ['assets/images/tours/nine-arch-bridge-train.webp', 'assets/images/tours/nuwara-eliya-tea-estates.webp'],
+    ayurvedic: ['assets/images/tours-lotus/ayurveda/herbal-treatment-1.webp', 'assets/images/what-to-do/rejuvenating-sri-lanka.webp'],
+    honeymoon: ['assets/images/what-to-do/romantic-sri-lanka.webp', 'assets/images/tours/ceylon-tea-bungalow-villa.webp'],
+    family: ['assets/images/tours/hill-country-scenic-train.webp', 'assets/images/tours/pinnawala-elephants-river.webp'],
+    adventure: ['assets/images/sltda/kitulgala.webp', 'assets/images/tours/sri-lanka-south-coast-surf.webp'],
+    golf: ['assets/images/tours-lotus/golf/ceylon-championship-golf-1.webp', 'assets/images/tours/nuwara-eliya-tea-estates.webp'],
+    ramayana: ['assets/images/tours/seetha-amman-temple.webp', 'assets/images/tours/ravana-falls-ella.webp'],
+    'east-coast': ['assets/images/tours/trincomalee-nilaveli-beach.webp', 'assets/images/sltda/arugambay.webp'],
     all: ['assets/images/tours/nine-arch-bridge-train.webp', 'assets/images/tours/galle-dutch-fort-lighthouse.webp']
   };
 
   const TOPIC_LINKS = [
-    { label: 'All Tours (29)', href: 'tours.html', active: !rawCat && !rawType },
+    { label: 'All Tours (38)', href: 'tours.html', active: !rawCat && !rawType },
+    { label: 'All Day Tours (9)', href: 'tours.html?type=day', active: rawType === 'day' },
+    { label: 'Colombo Day Tours', href: 'tours.html?category=colombo-day', active: rawCat === 'colombo-day' },
+    { label: 'Kandy Day Tours', href: 'tours.html?category=kandy-day', active: rawCat === 'kandy-day' },
     { label: 'Cultural Heritage', href: 'tours.html?category=cultural', active: rawCat === 'cultural' },
     { label: 'Buddhist Heritage', href: 'tours.html?category=buddhist-heritage', active: rawCat === 'buddhist-heritage' },
     { label: 'Wildlife Safaris', href: 'tours.html?category=wildlife', active: rawCat === 'wildlife' },
@@ -164,7 +167,7 @@
   }
 
   if (!filtered.length) {
-    gridEl.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:3rem;background:#fff;border-radius:1rem;border:1px dashed rgba(15,44,35,0.2);">No packages found for this category. <a href="tours.html" style="color:#9f7520;font-weight:700;">View all 46 tours &rarr;</a></div>';
+    gridEl.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:3rem;background:#fff;border-radius:1rem;border:1px dashed rgba(15,44,35,0.2);">No packages found for this category. <a href="tours.html" style="color:#8F6A1B;font-weight:700;">View all 38 tours &rarr;</a></div>';
     return;
   }
 

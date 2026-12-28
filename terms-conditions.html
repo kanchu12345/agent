@@ -23,7 +23,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-bar">
       <a class="brand-logo-link" href="index.html" aria-label="Ceylon Voyage Sri Lanka Home">
-        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272">
+        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272" data-cms-id="global__brand_logo">
       </a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <ul class="nav-list">
@@ -41,12 +41,12 @@
 
   <main id="main-content">
     <section class="sl-hero" aria-label="Terms and Conditions">
-      <img class="dest-hero__bg" src="assets/images/heroes/hero-about.webp" alt="Ceylon Voyage Sri Lanka Policies" width="1600" height="900" fetchpriority="high">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-about.webp" alt="Ceylon Voyage Sri Lanka Policies" width="1600" height="900" fetchpriority="high" data-cms-id="terms_conditions__img_01">
       <div class="sl-hero__scrim" aria-hidden="true"></div>
       <div class="sl-hero__grid">
         <div>
           <span class="sl-hero__eyebrow">Ceylon Voyage · Guest Policies</span>
-          <h1 class="sl-hero__display">
+          <h1 class="sl-hero__display" data-cms-id="terms_conditions__h1_01">
             <span>Terms</span>
             <span>and Conditions</span>
           </h1>
@@ -79,23 +79,23 @@
             <span><strong>Last Updated:</strong> December 2026</span>
           </div>
           
-        <h2>1. Introduction</h2>
+        <h2 data-cms-id="terms_conditions__h2_01">1. Introduction</h2>
         <p>These Terms and Conditions govern all tour inquiries, private itineraries, transportation services, and travel arrangements booked with Ceylon Voyage Sri Lanka. By submitting an inquiry or confirming a reservation, you agree to these terms.</p>
-        <h2>2. Quotations and Bookings</h2>
+        <h2 data-cms-id="terms_conditions__h2_02">2. Quotations and Bookings</h2>
         <ul>
           <li>All itineraries and prices shared by our planning desk are indicative until confirmed in writing with your final hotel tier, vehicle category, and travel dates.</li>
           <li>A booking is confirmed only once Ceylon Voyage Sri Lanka issues written confirmation following receipt of the agreed booking deposit.</li>
           <li>Prices are generally quoted in USD, EUR, GBP, or LKR and may adjust if government taxes, park fees, or fuel surcharges change prior to confirmation.</li>
         </ul>
-        <h2>3. Itinerary Flexibility and Changes</h2>
+        <h2 data-cms-id="terms_conditions__h2_03">3. Itinerary Flexibility and Changes</h2>
         <p>Because every journey is private, minor adjustments to daily pacing or sightseeing stops can be requested in advance or coordinated directly with your chauffeur-guide where practical. Major route or accommodation changes after confirmation may affect total pricing.</p>
-        <h2>4. Passports, Visas, and Travel Insurance</h2>
+        <h2 data-cms-id="terms_conditions__h2_04">4. Passports, Visas, and Travel Insurance</h2>
         <p>Guests are responsible for holding a valid passport (typically with at least six months remaining validity), securing the required Sri Lanka ETA or visa before departure, and purchasing comprehensive travel insurance covering medical care, cancellations, and personal belongings.</p>
-        <h2>5. Guest Conduct and Local Customs</h2>
+        <h2 data-cms-id="terms_conditions__h2_05">5. Guest Conduct and Local Customs</h2>
         <p>Guests agree to follow local laws, national park guidelines, and respectful dress codes when visiting Buddhist temples, Hindu kovils, and other sacred sites across Sri Lanka.</p>
-        <h2>6. Force Majeure</h2>
+        <h2 data-cms-id="terms_conditions__h2_06">6. Force Majeure</h2>
         <p>Ceylon Voyage Sri Lanka is not liable for delays, itinerary modifications, or cancellations caused by events outside reasonable control, including extreme weather, natural disasters, strikes, flight disruptions, or government directives.</p>
-        <h2>7. Contact Our Planning Desk</h2>
+        <h2 data-cms-id="terms_conditions__h2_07">7. Contact Our Planning Desk</h2>
         <p>For questions about these Terms and Conditions, please reach us through our <a href="contact.html">Contact Us</a> page or <a href="inquiry.html">Online Inquiry Planner</a>.</p>
         
           <nav class="cv-policy-nav" aria-label="All Policies">
@@ -114,16 +114,16 @@
       <div class="cv-footer__grid">
         <div>
           <h3 class="cv-footer__heading">Colombo Desk</h3>
-          <p class="cv-footer__text" data-site-address>Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
+          <p class="cv-footer__text" data-site-address data-cms-id="global__footer_address">Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
 
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Telephone</h3>
           <p class="cv-footer__text">
-            <a href="inquiry.html" data-site-phone>Callback via Online Planner</a>
+            <a href="inquiry.html" data-site-phone data-cms-id="global__footer_phone">Callback via Online Planner</a>
           </p>
 
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Official Correspondence</h3>
           <p class="cv-footer__text">
-            <a href="contact.html" data-site-email>Contact Our Planning Desk</a>
+            <a href="contact.html" data-site-email data-cms-id="global__footer_email">Contact Our Planning Desk</a>
           </p>
         </div>
 
@@ -210,5 +210,7 @@
   <script src="js/main.js?v=33" defer></script>
   <script src="js/translator.js?v=1" defer></script>
   <script src="js/sl-motion.js?v=1" defer></script>
+  <link rel="stylesheet" href="css/cms-editor.css?v=1">
+  <script type="module" src="js/firebase-cms.js?v=3"></script>
 </body>
 </html>

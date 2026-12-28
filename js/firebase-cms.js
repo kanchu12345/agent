@@ -808,6 +808,42 @@ function bootCMS() {
     firebaseConnected = false;
     updateStatusBadge();
   }
+
+  // Global Single-Source-of-Truth Sync (site_settings/global -> ALL 15 pages)
+  try {
+    const GLOBAL_SETTINGS_REF = doc(db, 'site_settings', 'global');
+    onSnapshot(
+      GLOBAL_SETTINGS_REF,
+      (snap) => {
+        if (!snap.exists()) return;
+        const g = snap.data() || {};
+        if (g.brandLogo && typeof g.brandLogo === 'string') {
+          document.querySelectorAll('.brand-logo-img, .footer-logo-img').forEach((img) => {
+            img.src = g.brandLogo;
+          });
+        }
+        if (g.address) {
+          document.querySelectorAll('[data-site-address]').forEach((el) => {
+            el.textContent = String(g.address);
+          });
+        }
+        if (g.phone) {
+          document.querySelectorAll('[data-site-phone]').forEach((el) => {
+            el.textContent = String(g.phone);
+            if (el.tagName === 'A') el.href = `tel:${String(g.phone).replace(/[^+\d]/g, '')}`;
+          });
+        }
+        if (g.email) {
+          document.querySelectorAll('[data-site-email]').forEach((el) => {
+            el.textContent = String(g.email);
+            if (el.tagName === 'A') el.href = `mailto:${String(g.email).trim()}`;
+          });
+        }
+        window.CV_GLOBAL_SETTINGS = g;
+      },
+      () => { /* fail silently for offline / unconfigured doc */ }
+    );
+  } catch { /* ignore if blocked */ }
 }
 
 if (document.readyState === 'loading') {

@@ -10,7 +10,7 @@
   }
 
   const TARGETS = [
-    'main > section:not(.hero-section):not(#home) > .container > *',
+    'main > section:not(.hero-section):not(#home) > .container > *:not(.pkg-layout):not(.pkg-section--full)',
     'main .tour-card',
     'main .dest-card',
     'main .exp-photo-card',
@@ -23,7 +23,7 @@
 
   function initReveals() {
     const els = Array.from(document.querySelectorAll(TARGETS)).filter(
-      (el) => !el.classList.contains('sl-reveal') && !el.closest('.sl-hero, .hero-section')
+      (el) => !el.classList.contains('sl-reveal') && !el.closest('.sl-hero, .hero-section') && el.offsetHeight < 1400
     );
     if (!els.length) return;
 
@@ -41,14 +41,13 @@
           }
         });
       },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.06 }
+      { rootMargin: '0px 0px 80px 0px', threshold: 0.01 }
     );
 
     els.forEach((el) => {
       el.classList.add('sl-reveal');
-      // Immediately reveal elements already above the fold
       const rect = el.getBoundingClientRect();
-      if (rect.top < (window.innerHeight || 900) * 0.95) {
+      if (rect.top < (window.innerHeight || 900) * 1.15) {
         el.classList.add('sl-in-view');
       } else {
         observer.observe(el);

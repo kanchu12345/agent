@@ -189,6 +189,81 @@
     highlightsEl.innerHTML = (pkg.highlights || []).map((h) => `<li>${cleanAmp(h)}</li>`).join('');
   }
 
+  // What's Included & Not Included
+  const incEl = document.getElementById('pkg-inclusions');
+  if (incEl) {
+    const incList = Array.isArray(pkg.included) && pkg.included.length
+      ? pkg.included
+      : [
+          'Private air-conditioned vehicle dedicated to your party',
+          'Licensed English-speaking Sri Lankan chauffeur-guide',
+          'All fuel, expressway tolls, parking fees, and local taxes',
+          'Chilled bottled drinking water in-vehicle daily'
+        ];
+    const notIncList = Array.isArray(pkg.notIncluded) && pkg.notIncluded.length
+      ? pkg.notIncluded
+      : [
+          'International flights and Sri Lanka ETA travel authorization',
+          'Personal lunches, beverages, and optional entrance permits unless stated',
+          'Personal travel insurance and discretionary gratuities'
+        ];
+    incEl.innerHTML = `
+      <article class="pkg-inc-card">
+        <h3 class="pkg-inc-card__title">Included in This Package</h3>
+        <ul class="pkg-inc-list">${incList.map((item) => `<li>${cleanAmp(item)}</li>`).join('')}</ul>
+      </article>
+      <article class="pkg-inc-card pkg-inc-card--excluded">
+        <h3 class="pkg-inc-card__title">Not Included</h3>
+        <ul class="pkg-inc-list">${notIncList.map((item) => `<li>${cleanAmp(item)}</li>`).join('')}</ul>
+      </article>
+    `;
+  }
+
+  // International Traveler Practical Essentials
+  const intlEl = document.getElementById('pkg-intl-grid');
+  if (intlEl) {
+    const isDayTour = pkg.type === 'day';
+    const cards = [
+      {
+        kicker: 'Physical Pace & Distance',
+        title: cleanAmp(pkg.physicalLabel || 'Comfortable Private Pace'),
+        text: `${pkg.approxDistanceKm ? `Route Distance: ${cleanAmp(pkg.approxDistanceKm)}. ` : ''}${pkg.avgDailyDrive ? `Daily Driving: ${cleanAmp(pkg.avgDailyDrive)}. ` : ''}Zero forced shopping stops — every pause is guided by your schedule.`
+      },
+      {
+        kicker: 'Private Fleet & Luggage',
+        title: 'Dedicated AC Vehicle by Group Size',
+        text: '1–3 guests: Executive Hybrid Sedan (2 suitcases + daypacks) · 4–6 guests: Toyota KDH High-Roof Van (6 large bags) · 7–14 guests: Luxury Mini-Coach.'
+      },
+      {
+        kicker: 'Dining & Dietary Care',
+        title: cleanAmp(pkg.mealBasis || (isDayTour ? 'Flexible Local Culinary Stops' : 'Daily Breakfast & Curated Dinners')),
+        text: cleanAmp(pkg.dietaryNote || 'Vegetarian, vegan, halal, Jain, and gluten-free preferences coordinated smoothly across hotels and local stops.')
+      },
+      {
+        kicker: 'Tickets & Park Permits',
+        title: 'Transparent Entry & Safari Handling',
+        text: cleanAmp(pkg.ticketGuidance || 'National park entries, private 4x4 safari jeeps, and heritage site permits arranged smoothly in advance.')
+      },
+      {
+        kicker: 'Entry Visa & Arrival',
+        title: 'ETA Visa & CMB Meet-and-Greet',
+        text: 'Apply online via official eta.gov.lk prior to travel. For airport pickups, your chauffeur tracks live flight arrival and waits inside the arrival foyer with a Ceylon Voyage placard.'
+      },
+      {
+        kicker: 'What to Pack & Dress Code',
+        title: 'Temple Modesty & Regional Climate',
+        text: cleanAmp(pkg.packingNote || 'Breathable cotton clothing covering shoulders and knees for temples (footwear removed at entrances), comfortable walking shoes, and sunscreen.')
+      }
+    ];
+    intlEl.innerHTML = cards.map((c) => `
+      <article class="pkg-intl-card">
+        <span class="pkg-intl-card__kicker">${c.kicker}</span>
+        <h3 class="pkg-intl-card__title">${c.title}</h3>
+        <p class="pkg-intl-card__text">${c.text}</p>
+      </article>
+    `).join('');
+  }
+
   // Exact GPS coordinates — landmarks first (more specific), then cities/regions
   const LANDMARKS = [
     // Kandy Landmarks
@@ -555,17 +630,102 @@
   }
 
   const railEl = document.getElementById('pkg-visual-rail');
+  const isDay = pkg.type === 'day';
+
+  function getSelectedCustomOptions() {
+    const getVal = (id, def) => {
+      const el = document.getElementById(id);
+      return (el && el.value ? el.value.trim() : '') || def;
+    };
+    return {
+      date: getVal('pkg-c-date', 'Flexible Dates'),
+      adults: getVal('pkg-c-adults', '2'),
+      children: getVal('pkg-c-children', '0'),
+      tier: isDay ? 'Private Day Excursion (No Overnight)' : getVal('pkg-c-tier', 'Boutique 4-Star'),
+      vehicle: getVal('pkg-c-vehicle', 'Auto-Matched Private AC Vehicle'),
+      diet: getVal('pkg-c-diet', 'Standard / Flexible'),
+      notes: getVal('pkg-c-notes', '')
+    };
+  }
+
+  function buildWhatsAppMessage() {
+    const opt = getSelectedCustomOptions();
+    const stopsText = rawRoute.length ? rawRoute.join(' -> ') : 'Colombo -> Sri Lanka Highlights';
+    const hlList = (pkg.highlights || []).slice(0, 4).map((h) => `• ${cleanAmp(h)}`).join('\n');
+    const incShort = (pkg.included || []).slice(0, 4).map((x) => `• ${cleanAmp(x)}`).join('\n');
+    return [
+      `Hello Ceylon Voyage Sri Lanka,`,
+      `I would like a tailored quote & availability for this private tour:`,
+      ``,
+      `PACKAGE: ${cleanAmp(pkg.title)}`,
+      `DURATION: ${cleanAmp(pkg.duration)}`,
+      `CATEGORY: ${cleanAmp(pkg.categoryLabel || pkg.category)}`,
+      `ROUTE: ${stopsText}`,
+      `PACKAGE LINK: ${window.location.href}`,
+      ``,
+      `--- MY TRIP DETAILS ---`,
+      `Preferred Start Date: ${opt.date}`,
+      `Travelers: ${opt.adults} Adult(s), ${opt.children} Child(ren)`,
+      `Comfort / Hotel Tier: ${opt.tier}`,
+      `Vehicle Preference: ${opt.vehicle}`,
+      `Dietary / Meal Preference: ${opt.diet}`,
+      pkg.physicalLabel ? `Pace / Logistics: ${cleanAmp(pkg.physicalLabel)}` : '',
+      pkg.approxDistanceKm ? `Approx. Distance: ${cleanAmp(pkg.approxDistanceKm)}` : '',
+      opt.notes ? `Special Notes / Hotel Pickup: ${opt.notes}` : '',
+      ``,
+      hlList ? `KEY HIGHLIGHTS:\n${hlList}` : '',
+      incShort ? `\nINCLUDED:\n${incShort}` : '',
+      ``,
+      `Please share availability and your private tour quotation.`
+    ].filter((line) => line !== '').join('\n');
+  }
+
+  function buildInquiryHref() {
+    const opt = getSelectedCustomOptions();
+    const qObj = new URLSearchParams({
+      tour: cleanAmp(pkg.title),
+      adults: opt.adults,
+      children: opt.children,
+      tier: opt.tier
+    });
+    if (rawRoute[0]) qObj.set('dest', rawRoute[0]);
+    if (opt.date && opt.date !== 'Flexible Dates') qObj.set('arrival', opt.date);
+    return `inquiry.html?${qObj.toString()}`;
+  }
+
+  function openWhatsAppBrief() {
+    const message = buildWhatsAppMessage();
+    const cfgWa = window.SITE_CONFIG && window.SITE_CONFIG.contact && window.SITE_CONFIG.contact.whatsappNumber;
+    const digits = String(cfgWa || '').replace(/\D/g, '');
+    const waUrl = digits.length >= 8
+      ? `https://api.whatsapp.com/send?phone=${digits}&text=${encodeURIComponent(message)}`
+      : `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
+
+    if (digits.length >= 8) {
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    const modal = document.getElementById('pkg-wa-modal');
+    const preview = document.getElementById('pkg-wa-modal-preview');
+    const modalOpen = document.getElementById('pkg-wa-modal-open');
+    const modalDesk = document.getElementById('pkg-wa-modal-desk');
+    if (preview) preview.textContent = message;
+    if (modalOpen) modalOpen.href = waUrl;
+    if (modalDesk) {
+      modalDesk.onclick = () => {
+        window.location.href = buildInquiryHref();
+      };
+    }
+    if (digits.length < 8 && modal) {
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+    }
+  }
+
   if (railEl) {
-    // Crisp, human-crafted sticky Trip Summary & Custom Quote card (no blurry faded bg image)
-    const primarySrc = pkg.heroImage || 'assets/images/tours-lotus/cultural/sigiriya-1.webp';
-    const firstDest = (pkg.routeStops && pkg.routeStops.length)
-      ? cleanAmp(typeof pkg.routeStops[0] === 'string' ? pkg.routeStops[0] : pkg.routeStops[0].name)
-      : '';
-    const cardQ = new URLSearchParams({ tour: cleanAmp(pkg.title) });
-    if (firstDest) cardQ.set('dest', firstDest);
-    const cardInqUrl = `inquiry.html?${cardQ.toString()}`;
+    const primarySrc = pkg.heroImage || 'assets/images/tours/sigiriya-lion-rock.webp';
     railEl.innerHTML = `
-      <aside class="pkg-summary-card" aria-label="Tour summary and quote">
+      <aside class="pkg-summary-card" aria-label="Tour summary and instant WhatsApp customizer">
         <div class="pkg-summary-card__media">
           <img src="${primarySrc}" alt="${cleanAmp(pkg.title)}" loading="lazy" width="640" height="400">
           <span class="pkg-summary-card__badge">${cleanAmp(pkg.categoryLabel || 'Private Tour')}</span>
@@ -575,22 +735,129 @@
           <dl class="pkg-summary-list">
             <div><dt>Duration</dt><dd>${cleanAmp(pkg.duration || 'Customizable')}</dd></div>
             <div><dt>Best Season</dt><dd>${cleanAmp(pkg.bestSeason || 'Year-Round')}</dd></div>
-            <div><dt>Travel Style</dt><dd>100% Private AC Vehicle</dd></div>
-            <div><dt>Pacing</dt><dd>${cleanAmp(pkg.pace || 'Comfortable')}</dd></div>
+            <div><dt>Distance</dt><dd>${cleanAmp(pkg.approxDistanceKm || 'Tailored Private Loop')}</dd></div>
+            <div><dt>Pacing</dt><dd>${cleanAmp(pkg.physicalLabel || pkg.pace || 'Comfortable')}</dd></div>
           </dl>
-          <a class="pkg-summary-card__cta" href="${cardInqUrl}">Request Custom Quote &rarr;</a>
-          <a class="pkg-summary-card__sec" href="contact.html">Speak With a Planner</a>
-          <p class="pkg-summary-card__note">Flexible dates, hotels, and stops — tailored exclusively around your journey.</p>
+
+          <div class="pkg-customizer" aria-label="Customize tour details for WhatsApp">
+            <p class="pkg-customizer__heading">Customize &amp; Auto-Fill Inquiry</p>
+            <div class="pkg-customizer__fields">
+              <div class="pkg-customizer__field pkg-customizer__field--full">
+                <label for="pkg-c-date">Preferred Start Date</label>
+                <input type="date" id="pkg-c-date">
+              </div>
+              <div class="pkg-customizer__field">
+                <label for="pkg-c-adults">Adults</label>
+                <select id="pkg-c-adults">
+                  <option value="1">1 Adult</option>
+                  <option value="2" selected>2 Adults</option>
+                  <option value="3">3 Adults</option>
+                  <option value="4">4 Adults</option>
+                  <option value="6">5–6 Adults</option>
+                  <option value="8">7+ Group</option>
+                </select>
+              </div>
+              <div class="pkg-customizer__field">
+                <label for="pkg-c-children">Children</label>
+                <select id="pkg-c-children">
+                  <option value="0" selected>0</option>
+                  <option value="1">1 Child</option>
+                  <option value="2">2 Children</option>
+                  <option value="3">3+ Children</option>
+                </select>
+              </div>
+              ${isDay ? '' : `
+              <div class="pkg-customizer__field pkg-customizer__field--full">
+                <label for="pkg-c-tier">Hotel Comfort Tier</label>
+                <select id="pkg-c-tier">
+                  <option value="Comfort 3-Star">Comfort 3-Star Boutique</option>
+                  <option value="Boutique 4-Star" selected>Boutique 4-Star Collection</option>
+                  <option value="Luxury 5-Star">Luxury 5-Star &amp; Heritage</option>
+                  <option value="Ultra-Luxury Private Villas">Ultra-Luxury Villas &amp; Lodges</option>
+                </select>
+              </div>`}
+              <div class="pkg-customizer__field">
+                <label for="pkg-c-vehicle">Vehicle</label>
+                <select id="pkg-c-vehicle">
+                  <option value="Auto by Party Size" selected>Auto-Matched</option>
+                  <option value="Executive Sedan (1-3 pax)">Executive Sedan</option>
+                  <option value="Toyota KDH High-Roof Van (4-6 pax)">KDH Luxury Van</option>
+                  <option value="Luxury Mini-Coach (7-14 pax)">Mini-Coach</option>
+                </select>
+              </div>
+              <div class="pkg-customizer__field">
+                <label for="pkg-c-diet">Dining / Diet</label>
+                <select id="pkg-c-diet">
+                  <option value="Flexible / Standard" selected>Flexible</option>
+                  <option value="Vegetarian">Vegetarian</option>
+                  <option value="Vegan">Vegan</option>
+                  <option value="Halal">Halal</option>
+                  <option value="Jain / Pure Veg">Jain / Pure Veg</option>
+                  <option value="Gluten-Free">Gluten-Free</option>
+                </select>
+              </div>
+              <div class="pkg-customizer__field pkg-customizer__field--full">
+                <label for="pkg-c-notes">Pickup Hotel / Flight / Special Notes</label>
+                <input type="text" id="pkg-c-notes" placeholder="Optional flight number, hotel, or pace preference">
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="pkg-summary-card__wa" id="pkg-wa-send-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.94 11.94 0 0 0 5.82 1.48h.01c6.6 0 11.96-5.36 11.96-11.96a11.9 11.9 0 0 0-3.51-8.4z"/></svg>
+            <span>Send Full Details on WhatsApp</span>
+          </button>
+          <a class="pkg-summary-card__cta" id="pkg-rail-quote-link" href="${buildInquiryHref()}">Request Custom Quote &rarr;</a>
+          <p class="pkg-summary-card__note">All selected dates, party size, and route stops auto-fill into WhatsApp or our inquiry desk.</p>
         </div>
       </aside>
     `;
+
+    const waBtn = document.getElementById('pkg-wa-send-btn');
+    if (waBtn) waBtn.addEventListener('click', openWhatsAppBrief);
+    ['pkg-c-date', 'pkg-c-adults', 'pkg-c-children', 'pkg-c-tier'].forEach((id) => {
+      const inp = document.getElementById(id);
+      if (inp) {
+        inp.addEventListener('change', () => {
+          const link = document.getElementById('pkg-rail-quote-link');
+          if (link) link.href = buildInquiryHref();
+        });
+      }
+    });
+  }
+
+  const waBottomBtn = document.getElementById('pkg-bottom-wa-btn');
+  const waMobileBtn = document.getElementById('pkg-mobile-wa-btn');
+  if (waBottomBtn) waBottomBtn.addEventListener('click', openWhatsAppBrief);
+  if (waMobileBtn) waMobileBtn.addEventListener('click', openWhatsAppBrief);
+
+  document.querySelectorAll('[data-wa-modal-close]').forEach((el) => {
+    el.addEventListener('click', () => {
+      const modal = document.getElementById('pkg-wa-modal');
+      if (modal) {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+    });
+  });
+
+  const waCopyBtn = document.getElementById('pkg-wa-modal-copy');
+  if (waCopyBtn) {
+    waCopyBtn.addEventListener('click', () => {
+      const preview = document.getElementById('pkg-wa-modal-preview');
+      const txt = preview ? preview.textContent : buildWhatsAppMessage();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(() => {
+          waCopyBtn.textContent = 'Copied Full Message';
+          setTimeout(() => { waCopyBtn.textContent = 'Copy Full Message'; }, 2200);
+        });
+      }
+    });
   }
 
   const quoteBtn = document.getElementById('pkg-quote-btn');
   const mobileBtn = document.getElementById('pkg-mobile-btn');
-  const firstStop = (pkg.routeStops && pkg.routeStops.length)
-    ? cleanAmp(typeof pkg.routeStops[0] === 'string' ? pkg.routeStops[0] : pkg.routeStops[0].name)
-    : '';
+  const firstStop = rawRoute[0] || '';
   const q = new URLSearchParams({ tour: cleanAmp(pkg.title) });
   if (firstStop) q.set('dest', firstStop);
   const inquiryUrl = `inquiry.html?${q.toString()}`;

@@ -218,7 +218,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-bar">
       <a class="brand-logo-link" href="index.html" aria-label="Ceylon Voyage Sri Lanka Home">
-        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272">
+        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272" data-cms-id="global__brand_logo">
       </a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <ul class="nav-list">
@@ -236,12 +236,12 @@
 
   <main id="main-content">
     <section class="sl-hero" aria-label="Private Vehicle Fleet">
-      <img class="dest-hero__bg" src="assets/images/fleet/fleet-suv.webp" alt="Private touring SUV in Sri Lanka highlands" width="1152" height="864" fetchpriority="high">
+      <img class="dest-hero__bg" src="assets/images/fleet/fleet-suv.webp" alt="Private touring SUV in Sri Lanka highlands" width="1152" height="864" fetchpriority="high" data-cms-id="fleet__img_01">
       <div class="sl-hero__scrim" aria-hidden="true"></div>
       <div class="sl-hero__grid">
         <div>
           <span class="sl-hero__eyebrow">Private Chauffeur Transport</span>
-          <h1 class="sl-hero__display">
+          <h1 class="sl-hero__display" data-cms-id="fleet__h1_01">
             <span>Our Private</span>
             <span>Vehicle</span>
             <span>Fleet</span>
@@ -271,7 +271,7 @@
       <div class="container">
         <div class="fleet-intro">
           <span class="fleet-eyebrow">Choose Your Comfort</span>
-          <h2>Vehicles for Every Sri Lanka Journey</h2>
+          <h2 data-cms-id="fleet__h2_01">Vehicles for Every Sri Lanka Journey</h2>
           <p>Select your preferred vehicle class below to pre-fill your custom tour inquiry — our Colombo desk will confirm availability and the best match for your route and luggage.</p>
         </div>
 
@@ -382,11 +382,11 @@
       <div class="cv-footer__grid">
         <div>
           <h3 class="cv-footer__heading">Colombo Desk</h3>
-          <p class="cv-footer__text" data-site-address>Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
+          <p class="cv-footer__text" data-site-address data-cms-id="global__footer_address">Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Telephone</h3>
-          <p class="cv-footer__text"><a href="inquiry.html" data-site-phone>Callback via Online Planner</a></p>
+          <p class="cv-footer__text"><a href="inquiry.html" data-site-phone data-cms-id="global__footer_phone">Callback via Online Planner</a></p>
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Official Correspondence</h3>
-          <p class="cv-footer__text"><a href="contact.html" data-site-email>Contact Our Planning Desk</a></p>
+          <p class="cv-footer__text"><a href="contact.html" data-site-email data-cms-id="global__footer_email">Contact Our Planning Desk</a></p>
         </div>
         <div>
           <h3 class="cv-footer__heading">Quick Links</h3>
@@ -452,5 +452,7 @@
   <script src="js/main.js?v=33" defer></script>
   <script src="js/translator.js?v=1" defer></script>
   <script src="js/sl-motion.js?v=1" defer></script>
+  <link rel="stylesheet" href="css/cms-editor.css?v=1">
+  <script type="module" src="js/firebase-cms.js?v=3"></script>
 </body>
 </html>

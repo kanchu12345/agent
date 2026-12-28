@@ -136,7 +136,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-bar">
       <a class="brand-logo-link" href="index.html" aria-label="Ceylon Voyage Sri Lanka Home">
-        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272">
+        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272" data-cms-id="global__brand_logo">
       </a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <ul class="nav-list">
@@ -154,12 +154,12 @@
 
   <main id="main-content">
     <section class="sl-hero" aria-label="Plan Your Private Tour">
-      <img class="dest-hero__bg" src="assets/images/heroes/hero-tours.webp" alt="Sri Lanka misty highlands" width="1600" height="900" fetchpriority="high">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-tours.webp" alt="Sri Lanka misty highlands" width="1600" height="900" fetchpriority="high" data-cms-id="inquiry__img_01">
       <div class="sl-hero__scrim" aria-hidden="true"></div>
       <div class="sl-hero__grid">
         <div>
           <span class="sl-hero__eyebrow">Direct Specialist Request</span>
-          <h1 class="sl-hero__display">
+          <h1 class="sl-hero__display" data-cms-id="inquiry__h1_01">
             <span>Plan Your</span>
             <span>Private</span>
             <span>Journey</span>
@@ -190,7 +190,7 @@
         <div class="inq-card">
           <div class="inq-card__head">
             <span class="inq-card__eyebrow">Detailed Tour Request</span>
-            <h2 class="inq-card__title">Direct Specialist Request</h2>
+            <h2 class="inq-card__title" data-cms-id="inquiry__h2_01">Direct Specialist Request</h2>
             <p class="inq-card__sub">Complete the sections below so our Colombo planners can prepare an accurate, personalized Sri Lanka itinerary proposal with zero obligation.</p>
           </div>
 
@@ -288,7 +288,7 @@
                   <input class="inq-input" id="inq-rooms" type="number" min="1" max="25" value="1">
                 </div>
                 <div class="inq-field">
-                  <label class="inq-label" for="inq-vehicle">Preferred Vehicle (<a href="fleet.html" style="color:#0E7474;">View Fleet &rarr;</a>)</label>
+                  <label class="inq-label" for="inq-vehicle">Preferred Vehicle (<a href="fleet.html" style="color:#8F6A1B;">View Fleet &rarr;</a>)</label>
                   <select class="inq-select" id="inq-vehicle">
                     <option value="">Recommend best vehicle for my group</option>
                     <option value="Luxury Sedan / Hybrid Car">Luxury Sedan / Hybrid Car (1–2 Guests)</option>
@@ -361,8 +361,8 @@
         <div class="inq-fleet-wrap">
           <div class="inq-fleet-head">
             <div>
-              <span style="display:block;font-size:0.68rem;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:#0E7474;margin-bottom:0.25rem;">Private Transport</span>
-              <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;font-weight:600;color:#0F2C23;">Select Your Preferred Vehicle</h2>
+              <span style="display:block;font-size:0.68rem;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:#8F6A1B;margin-bottom:0.25rem;">Private Transport</span>
+              <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;font-weight:600;color:#0F2C23;" data-cms-id="inquiry__h2_02">Select Your Preferred Vehicle</h2>
             </div>
             <a href="fleet.html" style="font-size:0.8rem;font-weight:700;color:#8F6A1B;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;">View Full Fleet &rarr;</a>
           </div>
@@ -394,11 +394,11 @@
       <div class="cv-footer__grid">
         <div>
           <h3 class="cv-footer__heading">Colombo Desk</h3>
-          <p class="cv-footer__text" data-site-address>Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
+          <p class="cv-footer__text" data-site-address data-cms-id="global__footer_address">Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Telephone</h3>
-          <p class="cv-footer__text"><a href="inquiry.html" data-site-phone>Callback via Online Planner</a></p>
+          <p class="cv-footer__text"><a href="inquiry.html" data-site-phone data-cms-id="global__footer_phone">Callback via Online Planner</a></p>
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Official Correspondence</h3>
-          <p class="cv-footer__text"><a href="contact.html" data-site-email>Contact Our Planning Desk</a></p>
+          <p class="cv-footer__text"><a href="contact.html" data-site-email data-cms-id="global__footer_email">Contact Our Planning Desk</a></p>
         </div>
         <div>
           <h3 class="cv-footer__heading">Quick Links</h3>
@@ -474,6 +474,15 @@
         document.getElementById('inq-package').value = cat;
       }
       if (vehicle && vehicleSel) vehicleSel.value = vehicle;
+      var qAdults = params.get('adults');
+      var qChild = params.get('children');
+      var qArrival = params.get('arrival');
+      if (qAdults && document.getElementById('inq-adults')) document.getElementById('inq-adults').value = qAdults;
+      if (qChild && document.getElementById('inq-children')) document.getElementById('inq-children').value = qChild;
+      if ((qAdults || qChild) && document.getElementById('inq-pax')) {
+        document.getElementById('inq-pax').value = String((Number(qAdults || 2) + Number(qChild || 0)) || 2);
+      }
+      if (qArrival && document.getElementById('inq-arrival')) document.getElementById('inq-arrival').value = qArrival;
 
       // Auto-calculate trip duration pill
       var arrEl = document.getElementById('inq-arrival');
@@ -527,11 +536,57 @@
         var hotels = Array.from(document.querySelectorAll('input[name="hotel_cat"]:checked')).map(function (c) { return c.value; }).join(', ') || 'Flexible';
         var interests = Array.from(document.querySelectorAll('input[name="interests"]:checked')).map(function (c) { return c.value; }).join(', ') || 'General Highlights';
         var meal = (document.querySelector('input[name="meal_plan"]:checked') || {}).value || 'Flexible';
+        var tourTitle = ((document.getElementById('inq-package') || {}).value || '').trim() || 'Custom Sri Lanka Tour';
+        var arrival = (arrEl && arrEl.value) ? arrEl.value : 'Flexible';
+        var departure = (depEl && depEl.value) ? depEl.value : 'Flexible';
+        var pax = (document.getElementById('inq-pax') || {}).value || '2';
+        var adults = (document.getElementById('inq-adults') || {}).value || '2';
+        var children = (document.getElementById('inq-children') || {}).value || '0';
+        var rooms = (document.getElementById('inq-rooms') || {}).value || '1';
+        var budget = ((document.getElementById('inq-budget') || {}).value || '').trim();
+        var chosenVehicle = (vehicleSel && vehicleSel.value) ? vehicleSel.value : 'Auto-Matched Private AC Vehicle';
+        var notes = ((document.getElementById('inq-message') || {}).value || '').trim();
+
+        var waLines = [
+          'Hello Ceylon Voyage Sri Lanka,',
+          'Please find my detailed trip inquiry:',
+          '',
+          'Guest Name: ' + name + ' (' + country + ')',
+          'Email: ' + email,
+          'Preferred Package: ' + tourTitle,
+          'Dates: ' + arrival + ' to ' + departure + (durPill && !durPill.hidden ? ' (' + durPill.textContent + ')' : ''),
+          'Party Size: ' + pax + ' Pax (' + adults + ' Adult(s), ' + children + ' Child(ren)) · Rooms: ' + rooms,
+          'Hotel Comfort Tier: ' + hotels,
+          'Meal Plan: ' + meal,
+          'Vehicle Preference: ' + chosenVehicle,
+          'Key Interests: ' + interests,
+          budget ? ('Target Budget: ' + budget) : '',
+          notes ? ('Notes / Flight Details: ' + notes) : ''
+        ].filter(Boolean).join('\n');
+
+        var cfgWa = window.SITE_CONFIG && window.SITE_CONFIG.contact && window.SITE_CONFIG.contact.whatsappNumber;
+        var digits = String(cfgWa || '').replace(/\D/g, '');
+        var waUrl = digits.length >= 8
+          ? 'https://api.whatsapp.com/send?phone=' + digits + '&text=' + encodeURIComponent(waLines)
+          : 'https://api.whatsapp.com/send?text=' + encodeURIComponent(waLines);
+
         status.hidden = false;
-        status.style.background = '#ECFDF3';
-        status.style.color = '#166534';
-        status.style.borderColor = 'rgba(22,101,52,0.25)';
-        status.textContent = 'Thank you, ' + name + '! Your detailed Ceylon Voyage request (' + hotels + ' · ' + meal + ' · ' + interests + ') has been prepared. Connect your live WhatsApp/email endpoint in js/site-config.js or Firebase Functions to deliver inquiries automatically.';
+        status.style.background = '#FAF8F5';
+        status.style.color = '#0F2C23';
+        status.style.borderColor = 'rgba(200,155,60,0.45)';
+        status.innerHTML = '<div style="margin-bottom:0.75rem;"><strong>Thank you, ' + name.replace(/[<>&]/g, '') + '!</strong> Your complete inquiry (' + hotels + ' · ' + meal + ' · ' + interests + ') is ready.</div>'
+          + '<div style="display:flex;flex-wrap:wrap;gap:0.65rem;align-items:center;">'
+          + '<a class="pkg-btn pkg-btn--whatsapp" target="_blank" rel="noopener noreferrer" href="' + waUrl + '" style="display:inline-flex;align-items:center;padding:0.6rem 1.1rem;background:#0F2C23;color:#FAF8F5;border-radius:3px;font-weight:700;font-size:0.8rem;text-decoration:none;">Send Complete Inquiry on WhatsApp &rarr;</a>'
+          + '<button type="button" id="inq-copy-wa-btn" style="padding:0.6rem 1rem;background:#F3EFE6;color:#0F2C23;border:1px solid rgba(15,44,35,0.25);border-radius:3px;font-weight:700;font-size:0.8rem;cursor:pointer;">Copy Inquiry Brief</button>'
+          + '</div>';
+        var copyBtn = document.getElementById('inq-copy-wa-btn');
+        if (copyBtn && navigator.clipboard && navigator.clipboard.writeText) {
+          copyBtn.addEventListener('click', function () {
+            navigator.clipboard.writeText(waLines).then(function () {
+              copyBtn.textContent = 'Copied Brief';
+            });
+          });
+        }
       });
     })();
   </script>
@@ -539,5 +594,7 @@
   <script src="js/main.js?v=33" defer></script>
   <script src="js/translator.js?v=1" defer></script>
   <script src="js/sl-motion.js?v=1" defer></script>
+  <link rel="stylesheet" href="css/cms-editor.css?v=1">
+  <script type="module" src="js/firebase-cms.js?v=3"></script>
 </body>
 </html>

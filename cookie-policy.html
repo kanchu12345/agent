@@ -23,7 +23,7 @@
   <header class="site-header" id="site-header">
     <div class="container header-bar">
       <a class="brand-logo-link" href="index.html" aria-label="Ceylon Voyage Sri Lanka Home">
-        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272">
+        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272" data-cms-id="global__brand_logo">
       </a>
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <ul class="nav-list">
@@ -41,12 +41,12 @@
 
   <main id="main-content">
     <section class="sl-hero" aria-label="Cookie Policy">
-      <img class="dest-hero__bg" src="assets/images/heroes/hero-about.webp" alt="Ceylon Voyage Sri Lanka Policies" width="1600" height="900" fetchpriority="high">
+      <img class="dest-hero__bg" src="assets/images/heroes/hero-about.webp" alt="Ceylon Voyage Sri Lanka Policies" width="1600" height="900" fetchpriority="high" data-cms-id="cookie_policy__img_01">
       <div class="sl-hero__scrim" aria-hidden="true"></div>
       <div class="sl-hero__grid">
         <div>
           <span class="sl-hero__eyebrow">Ceylon Voyage · Guest Policies</span>
-          <h1 class="sl-hero__display">
+          <h1 class="sl-hero__display" data-cms-id="cookie_policy__h1_01">
             <span>Cookie</span>
             <span>Policy</span>
           </h1>
@@ -79,17 +79,17 @@
             <span><strong>Last Updated:</strong> December 2026</span>
           </div>
           
-        <h2>1. What Are Cookies?</h2>
+        <h2 data-cms-id="cookie_policy__h2_01">1. What Are Cookies?</h2>
         <p>Cookies and similar browser storage technologies are small text files stored on your device to help websites remember preferences, keep pages working reliably, and load interactive tools such as maps.</p>
-        <h2>2. Categories We Use</h2>
+        <h2 data-cms-id="cookie_policy__h2_02">2. Categories We Use</h2>
         <ul>
           <li><strong>Essential Functionality:</strong> Required for core site navigation, form handling, and security checks.</li>
           <li><strong>Preferences:</strong> Saves conveniences such as your selected language preference or saved tour shortlist inside your browser.</li>
           <li><strong>Third-Party Interactive Embeds:</strong> Interactive route maps (OpenStreetMap / Leaflet) and font services may make standard browser requests to display maps and typography accurately.</li>
         </ul>
-        <h2>3. Managing Your Cookie Preferences</h2>
+        <h2 data-cms-id="cookie_policy__h2_03">3. Managing Your Cookie Preferences</h2>
         <p>You can inspect, block, or delete cookies at any time through your web browser settings. Disabling certain browser storage features may affect saved shortlists or language persistence.</p>
-        <h2>4. Questions</h2>
+        <h2 data-cms-id="cookie_policy__h2_04">4. Questions</h2>
         <p>If you have questions about how this site uses cookies or local storage, please reach out via our <a href="contact.html">Contact Us</a> page.</p>
         
           <nav class="cv-policy-nav" aria-label="All Policies">
@@ -108,16 +108,16 @@
       <div class="cv-footer__grid">
         <div>
           <h3 class="cv-footer__heading">Colombo Desk</h3>
-          <p class="cv-footer__text" data-site-address>Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
+          <p class="cv-footer__text" data-site-address data-cms-id="global__footer_address">Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
 
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Telephone</h3>
           <p class="cv-footer__text">
-            <a href="inquiry.html" data-site-phone>Callback via Online Planner</a>
+            <a href="inquiry.html" data-site-phone data-cms-id="global__footer_phone">Callback via Online Planner</a>
           </p>
 
           <h3 class="cv-footer__heading cv-footer__heading--spaced">Official Correspondence</h3>
           <p class="cv-footer__text">
-            <a href="contact.html" data-site-email>Contact Our Planning Desk</a>
+            <a href="contact.html" data-site-email data-cms-id="global__footer_email">Contact Our Planning Desk</a>
           </p>
         </div>
 
@@ -204,5 +204,7 @@
   <script src="js/main.js?v=33" defer></script>
   <script src="js/translator.js?v=1" defer></script>
   <script src="js/sl-motion.js?v=1" defer></script>
+  <link rel="stylesheet" href="css/cms-editor.css?v=1">
+  <script type="module" src="js/firebase-cms.js?v=3"></script>
 </body>
 </html>

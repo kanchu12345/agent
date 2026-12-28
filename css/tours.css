@@ -4218,7 +4218,7 @@
 }
 
 .pkg-tl-card:nth-child(even) .pkg-tl-marker {
-  background: #0E7474;
+  background: #0F2C23;
   border-color: #E6CE90;
   color: #FFFFFF;
 }
@@ -4234,7 +4234,7 @@
 }
 
 .pkg-tl-card:nth-child(even) .pkg-tl-body {
-  border-left-color: #0E7474;
+  border-left-color: #0F2C23;
   background: #FBF9F4;
 }
 
@@ -4256,8 +4256,8 @@
 }
 
 .pkg-tl-card:nth-child(even) .pkg-tl-day {
-  background: rgba(14, 116, 116, 0.11);
-  color: #0B5555;
+  background: rgba(15, 44, 35, 0.08);
+  color: #0F2C23;
 }
 
 .pkg-tl-body .pkg-step-card__title {
@@ -4546,7 +4546,7 @@
   font-size: 0.66rem;
   font-weight: 700;
   letter-spacing: 0.03em;
-  color: #0E7474;
+  color: #0F2C23;
   background: rgba(14, 116, 116, 0.08);
   border: 1px solid rgba(14, 116, 116, 0.18);
   padding: 0.2rem 0.52rem;
@@ -4567,7 +4567,7 @@
 }
 
 .tour-card:hover .tour-card__cta {
-  background: #0E7474;
+  background: #0F2C23;
   color: #ffffff !important;
   transform: translateX(2px);
 }
@@ -4815,4 +4815,213 @@
   .cv-parallax-frame {
     transform: none !important;
   }
+}
+
+/* ==========================================================================
+   tour-package.html — Inclusions, International Essentials & WA Customizer
+   Strict Brand Palette: Emerald #0F2C23 | Ivory #FAF8F5 | Parchment #F3EFE6 | Gold #C89B3C / #8F6A1B
+   ========================================================================== */
+.pkg-inclusions-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .pkg-inclusions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.pkg-inc-card {
+  background: #FAF8F5;
+  border: 1px solid rgba(15, 44, 35, 0.13);
+  border-top: 3px solid #0F2C23;
+  border-radius: 4px;
+  padding: 1.35rem 1.45rem;
+}
+
+.pkg-inc-card--excluded {
+  background: #F3EFE6;
+  border-top-color: #8F6A1B;
+}
+
+.pkg-inc-card__title {
+  margin: 0 0 0.85rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #0F2C23;
+}
+
+.pkg-inc-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.pkg-inc-list li {
+  position: relative;
+  padding-left: 1.35rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #1F2933;
+}
+
+.pkg-inc-card:not(.pkg-inc-card--excluded) .pkg-inc-list li::before {
+  content: '\2713';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 800;
+  color: #0F2C23;
+}
+
+.pkg-inc-card--excluded .pkg-inc-list li::before {
+  content: '\2014';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+  color: #8F6A1B;
+}
+
+.pkg-intl-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 720px) {
+  .pkg-intl-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .pkg-intl-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.pkg-intl-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 44, 35, 0.12);
+  border-radius: 4px;
+  padding: 1.15rem 1.25rem;
+}
+
+.pkg-intl-card__kicker {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8F6A1B;
+}
+
+.pkg-intl-card__title {
+  margin: 0 0 0.45rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: #0F2C23;
+}
+
+.pkg-intl-card__text {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.58;
+  color: #46535E;
+}
+
+.pkg-customizer {
+  margin-top: 1rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(15, 44, 35, 0.1);
+}
+
+.pkg-customizer__heading {
+  margin: 0 0 0.65rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8F6A1B;
+}
+
+.pkg-customizer__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+  margin-bottom: 0.85rem;
+}
+
+.pkg-customizer__field--full {
+  grid-column: 1 / -1;
+}
+
+.pkg-customizer__field label {
+  display: block;
+  margin-bottom: 0.22rem;
+  font-size: 0.67rem;
+  font-weight: 700;
+  color: #0F2C23;
+  letter-spacing: 0.04em;
+}
+
+.pkg-customizer__field input,
+.pkg-customizer__field select {
+  width: 100%;
+  min-height: 36px;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid rgba(15, 44, 35, 0.2);
+  border-radius: 3px;
+  background: #FAF8F5;
+  color: #0F2C23;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.78rem;
+}
+
+.pkg-summary-card__wa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 0.55rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid #0F2C23;
+  border-radius: 3px;
+  background: #0F2C23;
+  color: #FAF8F5;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.pkg-summary-card__wa:hover {
+  background: #1B4739;
+  border-color: #C89B3C;
+  color: #F3D792;
+}
+
+.pkg-btn--whatsapp {
+  background: #0F2C23;
+  color: #FAF8F5;
+  border: 1px solid #0F2C23;
+}
+
+.pkg-btn--whatsapp:hover {
+  background: #1B4739;
+  border-color: #C89B3C;
+  color: #F3D792;
 }

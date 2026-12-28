@@ -2156,7 +2156,7 @@
 
 /* ==========================================================================
    Lotus-Style Centered Hero + Floating Pill Search + Centered Filter Tabs
-   (Ceylon Voyage Emerald #0F2C23 + Lagoon Teal #0E7474 + Gold #C89B3C)
+   (Ceylon Voyage Emerald #0F2C23 + Lagoon Teal #0F2C23 + Gold #C89B3C)
    ========================================================================== */
 .dest-lotus-hero {
   position: relative;
@@ -2266,7 +2266,7 @@
 }
 
 .dest-pill.is-active {
-  background: linear-gradient(135deg, #0F2C23 0%, #0E7474 100%) !important;
-  border-color: #0E7474 !important;
+  background: linear-gradient(135deg, #0F2C23 0%, #0F2C23 100%) !important;
+  border-color: #0F2C23 !important;
   color: #FFFFFF !important;
 }
