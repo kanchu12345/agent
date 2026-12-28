@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Private Vehicle Fleet | Ceylon Voyage Sri Lanka</title>
+  <meta name="description" content="Travel Sri Lanka in comfort with Ceylon Voyage private air-conditioned sedans, SUVs, high-roof touring vans, and mini coaches with licensed chauffeur-guides.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0F2C23">
+  <link rel="canonical" href="https://kanchu12345.github.io/agent/fleet.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ceylon Voyage Sri Lanka">
+  <meta property="og:title" content="Our Private Vehicle Fleet | Ceylon Voyage Sri Lanka">
+  <meta property="og:description" content="Private air-conditioned sedans, SUVs, high-roof touring vans, and mini coaches for tailor-made Sri Lanka tours.">
+  <meta property="og:url" content="https://kanchu12345.github.io/agent/fleet.html">
+  <meta property="og:image" content="https://kanchu12345.github.io/agent/assets/images/fleet/fleet-suv.webp">
+  <link rel="icon" href="assets/brand/ceylon-voyage-logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=82">
+  <link rel="stylesheet" href="css/destinations.css?v=10">
+  <link rel="stylesheet" href="css/sl-hero.css?v=2">
+  <link rel="stylesheet" href="css/internal-refinement.css?v=1">
+  <link rel="stylesheet" href="css/sl-motion-theme.css?v=1">
+  <link rel="stylesheet" href="css/footer-policies.css?v=1">
+  <style>
+    .fleet-section {
+      padding: clamp(3.25rem, 6vw, 5rem) 0;
+      background: #FAF7F2;
+    }
+    .fleet-intro {
+      max-width: 720px;
+      margin: 0 0 clamp(2rem, 4vw, 2.75rem);
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid rgba(15, 44, 35, 0.14);
+    }
+    .fleet-eyebrow {
+      display: inline-block;
+      margin-bottom: 0.5rem;
+      padding-bottom: 0.25rem;
+      border-bottom: 2px solid #C89B3C;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #0E7474;
+    }
+    .fleet-intro h2 {
+      margin: 0 0 0.5rem;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      font-weight: 600;
+      color: #0F2C23;
+    }
+    .fleet-intro p {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.7;
+      color: #46525e;
+    }
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.65rem;
+    }
+    @media (min-width: 768px) {
+      .fleet-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .fleet-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 44, 35, 0.12);
+      border-top: 3px solid #0E7474;
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .fleet-card:nth-child(even) {
+      border-top-color: #C89B3C;
+    }
+    .fleet-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px -20px rgba(15, 44, 35, 0.24);
+    }
+    .fleet-card__media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #0F2C23;
+    }
+    .fleet-card__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .fleet-card:hover .fleet-card__media img {
+      transform: scale(1.04);
+    }
+    .fleet-card__cap {
+      position: absolute;
+      left: 0.85rem;
+      bottom: 0.85rem;
+      padding: 0.28rem 0.65rem;
+      border-radius: 3px;
+      background: rgba(15, 44, 35, 0.9);
+      color: #F4DC9A;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .fleet-card__body {
+      padding: 1.4rem 1.5rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .fleet-card__title {
+      margin: 0 0 0.45rem;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: #0F2C23;
+    }
+    .fleet-card__desc {
+      margin: 0 0 1rem;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: #46525e;
+    }
+    .fleet-specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem 1rem;
+      padding: 0.85rem 0;
+      margin: 0 0 1.15rem;
+      border-top: 1px solid rgba(15, 44, 35, 0.1);
+      border-bottom: 1px solid rgba(15, 44, 35, 0.1);
+      font-size: 0.82rem;
+    }
+    .fleet-specs div {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+    .fleet-specs span {
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #8F6A1B;
+    }
+    .fleet-specs strong {
+      color: #0F2C23;
+      font-weight: 600;
+    }
+    .fleet-card__cta {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem 1.35rem;
+      border-radius: 3px;
+      background: #0F2C23;
+      color: #FAF7F2;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+    .fleet-card__cta:hover {
+      background: #0E7474;
+    }
+    .fleet-note {
+      margin-top: 1.75rem;
+      font-size: 0.84rem;
+      color: #5c686e;
+      font-style: italic;
+    }
+    .fleet-standards {
+      padding: clamp(3rem, 5vw, 4.25rem) 0;
+      background: #0F2C23;
+      color: #FAF7F2;
+      border-top: 3px solid #C89B3C;
+    }
+    .fleet-standards__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .fleet-standard {
+      padding-left: 1rem;
+      border-left: 2px solid #C89B3C;
+    }
+    .fleet-standard h3 {
+      margin: 0 0 0.35rem;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.12rem;
+      color: #F4DC9A;
+    }
+    .fleet-standard p {
+      margin: 0;
+      font-size: 0.86rem;
+      line-height: 1.6;
+      color: rgba(250, 247, 242, 0.84);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-bar">
+      <a class="brand-logo-link" href="index.html" aria-label="Ceylon Voyage Sri Lanka Home">
+        <img class="brand-logo-img" src="assets/brand/ceylon-voyage-logo.webp" alt="Ceylon Voyage Sri Lanka Official Logo" width="895" height="272">
+      </a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#home">Home</a></li>
+          <li><a class="nav-link" href="destinations.html">Explore Sri Lanka</a></li>
+          <li><a class="nav-link" href="tours.html?type=day">Day Tours</a></li>
+          <li><a class="nav-link" href="tours.html?type=round">Round Tours</a></li>
+          <li><a class="nav-link" href="ramayana-tours.html">Ramayana Tours</a></li>
+          <li><a class="nav-link" href="blog.html">Blog</a></li>
+          <li><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li><a class="nav-link" href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="sl-hero" aria-label="Private Vehicle Fleet">
+      <img class="dest-hero__bg" src="assets/images/fleet/fleet-suv.webp" alt="Private touring SUV in Sri Lanka highlands" width="1152" height="864" fetchpriority="high">
+      <div class="sl-hero__scrim" aria-hidden="true"></div>
+      <div class="sl-hero__grid">
+        <div>
+          <span class="sl-hero__eyebrow">Private Chauffeur Transport</span>
+          <h1 class="sl-hero__display">
+            <span>Our Private</span>
+            <span>Vehicle</span>
+            <span>Fleet</span>
+          </h1>
+          <p class="sl-hero__desc">Clean, modern, air-conditioned vehicles paired with licensed local chauffeur-guides — matched comfortably to your group size, luggage, and route across Sri Lanka.</p>
+        </div>
+        <div class="sl-hero__polaroids" aria-hidden="false">
+          <a class="sl-polaroid sl-polaroid--1" href="#fleet-grid">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/fleet/fleet-sedan.webp" alt="Luxury Hybrid Sedan" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">COUPLES</span>
+            </div>
+            <div class="sl-polaroid__label"><span class="sl-polaroid__num">01</span><span>Sedans</span></div>
+          </a>
+          <a class="sl-polaroid sl-polaroid--2" href="#fleet-grid">
+            <div class="sl-polaroid__img-wrap">
+              <img src="assets/images/fleet/fleet-van.webp" alt="High-Roof Touring Van" width="480" height="360" loading="eager">
+              <span class="sl-polaroid__tag">FAMILIES</span>
+            </div>
+            <div class="sl-polaroid__label"><span class="sl-polaroid__num">02</span><span>Tour Vans</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="fleet-section" id="fleet-grid">
+      <div class="container">
+        <div class="fleet-intro">
+          <span class="fleet-eyebrow">Choose Your Comfort</span>
+          <h2>Vehicles for Every Sri Lanka Journey</h2>
+          <p>Select your preferred vehicle class below to pre-fill your custom tour inquiry — our Colombo desk will confirm availability and the best match for your route and luggage.</p>
+        </div>
+
+        <div class="fleet-grid">
+          <article class="fleet-card">
+            <div class="fleet-card__media">
+              <img src="assets/images/fleet/fleet-sedan.webp" alt="Luxury Hybrid Sedan in Sri Lanka" width="1152" height="864" loading="lazy">
+              <span class="fleet-card__cap">1–2 Guests</span>
+            </div>
+            <div class="fleet-card__body">
+              <h3 class="fleet-card__title">Luxury Sedan / Hybrid Car</h3>
+              <p class="fleet-card__desc">Ideal for solo travellers, couples, and business guests seeking a quiet, fuel-efficient private ride across coastal highways and heritage cities.</p>
+              <div class="fleet-specs">
+                <div><span>Passengers</span><strong>1–2 Adults</strong></div>
+                <div><span>Luggage</span><strong>2 Large + 2 Carry-on</strong></div>
+                <div><span>Air Conditioning</span><strong>Dual-Zone AC</strong></div>
+                <div><span>Best For</span><strong>Day Tours &amp; Couples</strong></div>
+              </div>
+              <a class="fleet-card__cta" href="inquiry.html?vehicle=Luxury+Sedan+%2F+Hybrid+Car">Request This Vehicle &rarr;</a>
+            </div>
+          </article>
+
+          <article class="fleet-card">
+            <div class="fleet-card__media">
+              <img src="assets/images/fleet/fleet-suv.webp" alt="Comfort Touring SUV overlooking Sri Lanka tea hills" width="1152" height="864" loading="lazy">
+              <span class="fleet-card__cap">1–4 Guests</span>
+            </div>
+            <div class="fleet-card__body">
+              <h3 class="fleet-card__title">Comfort Touring SUV</h3>
+              <p class="fleet-card__desc">Elevated seating and smooth suspension ideal for scenic hill-country climbs, national park transfers, and travellers who appreciate extra legroom.</p>
+              <div class="fleet-specs">
+                <div><span>Passengers</span><strong>1–4 Adults</strong></div>
+                <div><span>Luggage</span><strong>3–4 Large Suitcases</strong></div>
+                <div><span>Air Conditioning</span><strong>Full Cabin AC</strong></div>
+                <div><span>Best For</span><strong>Hills, Wildlife &amp; Long Loops</strong></div>
+              </div>
+              <a class="fleet-card__cta" href="inquiry.html?vehicle=Comfort+Touring+SUV">Request This Vehicle &rarr;</a>
+            </div>
+          </article>
+
+          <article class="fleet-card">
+            <div class="fleet-card__media">
+              <img src="assets/images/fleet/fleet-van.webp" alt="High-Roof Touring Van along Sri Lanka coast" width="1152" height="864" loading="lazy">
+              <span class="fleet-card__cap">4–9 Guests</span>
+            </div>
+            <div class="fleet-card__body">
+              <h3 class="fleet-card__title">High-Roof Touring Van</h3>
+              <p class="fleet-card__desc">Our most popular option for families and small groups — reclining seats, generous luggage space, and comfortable visibility for scenic routes.</p>
+              <div class="fleet-specs">
+                <div><span>Passengers</span><strong>4–9 Travellers</strong></div>
+                <div><span>Luggage</span><strong>6–9 Large Suitcases</strong></div>
+                <div><span>Air Conditioning</span><strong>Dual Rear &amp; Front AC</strong></div>
+                <div><span>Best For</span><strong>Families &amp; Small Groups</strong></div>
+              </div>
+              <a class="fleet-card__cta" href="inquiry.html?vehicle=High-Roof+Touring+Van">Request This Vehicle &rarr;</a>
+            </div>
+          </article>
+
+          <article class="fleet-card">
+            <div class="fleet-card__media">
+              <img src="assets/images/fleet/fleet-coach.webp" alt="Tourist Mini Coach in Sri Lanka" width="1152" height="864" loading="lazy">
+              <span class="fleet-card__cap">10–30+ Guests</span>
+            </div>
+            <div class="fleet-card__body">
+              <h3 class="fleet-card__title">Mini Coach / Tour Coach</h3>
+              <p class="fleet-card__desc">Spacious private coaches tailored for extended family gatherings, pilgrimage groups, corporate retreats, and multi-day group round tours.</p>
+              <div class="fleet-specs">
+                <div><span>Passengers</span><strong>10–30+ Travellers</strong></div>
+                <div><span>Luggage</span><strong>Dedicated Luggage Hold</strong></div>
+                <div><span>Comfort</span><strong>Reclining Seats &amp; PA</strong></div>
+                <div><span>Best For</span><strong>Groups &amp; Pilgrimages</strong></div>
+              </div>
+              <a class="fleet-card__cta" href="inquiry.html?vehicle=Mini+Coach+%2F+Tour+Coach">Request This Vehicle &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="fleet-note">*Representative vehicle imagery shown. Exact model and colour may vary by travel dates and availability; all vehicles are assigned privately to your group.</p>
+      </div>
+    </section>
+
+    <section class="fleet-standards" aria-label="Included Comfort Standards">
+      <div class="container">
+        <div class="fleet-standards__grid">
+          <div class="fleet-standard">
+            <h3>100% Private Transport</h3>
+            <p>Never shared with strangers — every vehicle is reserved exclusively for your group from arrival to departure.</p>
+          </div>
+          <div class="fleet-standard">
+            <h3>Licensed Chauffeur-Guides</h3>
+            <p>Courteous, experienced local drivers familiar with coastal highways, mountain passes, and heritage sites.</p>
+          </div>
+          <div class="fleet-standard">
+            <h3>Flexible Daily Stops</h3>
+            <p>Pause anytime for scenic viewpoints, fresh king coconut, local tea tastings, or comfortable rest breaks.</p>
+          </div>
+          <div class="fleet-standard">
+            <h3>Airport Meet &amp; Greet</h3>
+            <p>Smooth direct pick-up and drop-off at Bandaranaike International Airport (CMB) with luggage assistance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cv-footer" id="site-footer">
+    <div class="container">
+      <div class="cv-footer__grid">
+        <div>
+          <h3 class="cv-footer__heading">Colombo Desk</h3>
+          <p class="cv-footer__text" data-site-address>Colombo, Sri Lanka<br>Online Planning Desk &middot; Mon&ndash;Sun (UTC+5:30)</p>
+          <h3 class="cv-footer__heading cv-footer__heading--spaced">Telephone</h3>
+          <p class="cv-footer__text"><a href="inquiry.html" data-site-phone>Callback via Online Planner</a></p>
+          <h3 class="cv-footer__heading cv-footer__heading--spaced">Official Correspondence</h3>
+          <p class="cv-footer__text"><a href="contact.html" data-site-email>Contact Our Planning Desk</a></p>
+        </div>
+        <div>
+          <h3 class="cv-footer__heading">Quick Links</h3>
+          <div class="cv-footer__links-grid">
+            <ul class="cv-footer__links">
+              <li><a href="index.html#home">Home</a></li>
+              <li><a href="tours.html">Sri Lanka Tours</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="things-to-do.html">Things to Do</a></li>
+              <li><a href="fleet.html">Our Fleet</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <ul class="cv-footer__links">
+              <li><a href="tours.html?category=cultural">Cultural Heritage</a></li>
+              <li><a href="tours.html?category=buddhist-heritage">Buddhist Pilgrimage</a></li>
+              <li><a href="tours.html?category=wildlife">Wildlife and Safari</a></li>
+              <li><a href="tours.html?category=beach">Coast and Beaches</a></li>
+              <li><a href="tours.html?category=hill-country">Highlands and Tea</a></li>
+              <li><a href="ramayana-tours.html">Ramayana Trail</a></li>
+              <li><a href="inquiry.html">Custom Inquiry</a></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h3 class="cv-footer__heading">Newsletter</h3>
+          <form class="cv-footer__newsletter" onsubmit="event.preventDefault(); var m=this.nextElementSibling; if(m) m.textContent='Thank you for subscribing to Ceylon Voyage updates.'; this.reset();">
+            <input type="email" placeholder="Enter your email address" aria-label="Enter your email address" required>
+            <button type="submit" aria-label="Subscribe"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+          </form>
+          <p class="cv-footer__newsletter-msg" role="status" aria-live="polite"></p>
+          <h3 class="cv-footer__heading cv-footer__heading--spaced">Our Payment Partners</h3>
+          <div class="cv-footer__payments" aria-label="Accepted payment methods">
+            <span class="cv-pay-badge" title="Visa"><svg width="36" height="12" viewBox="0 0 60 20" fill="none" aria-hidden="true"><path d="M25.6 18.8H21.7L24.2 3.2h3.9l-2.5 15.6zm16.1-15.2c-.8-.3-2-.6-3.5-.6-3.8 0-6.5 2-6.5 4.8 0 2.1 1.9 3.3 3.4 4 1.5.7 2 1.2 2 1.9 0 1-1.2 1.5-2.4 1.5-1.6 0-2.5-.2-3.8-.8l-.5-.2-.6 3.4c.9.4 2.7.8 4.5.8 4.1 0 6.7-2 6.8-5 0-1.7-1-3-3.3-4-1.4-.7-2.2-1.1-2.2-1.8 0-.6.7-1.3 2.2-1.3 1.3 0 2.2.3 2.9.6l.4.2.5-3.5zm9.9-.4h-3c-.9 0-1.6.3-2 1.2l-5.8 13.7h4.1l.8-2.2h5l.5 2.2h3.6L51.6 3.2zm-4.8 9.9l1.6-4.2.6-1.6.3 1.5.9 4.3h-3.4zM18.9 3.2l-3.8 10.6-.4-2.1C14 9.3 11.8 6.8 9.4 5.5l3.5 13.3h4.1l6.1-15.6h-4.2z" fill="#1434CB"/><path d="M11.6 3.2H5.3L5.2 3.5c4.9 1.2 8.1 4.2 9.5 7.8L13.3 4.4c-.2-.9-.9-1.2-1.7-1.2z" fill="#F9A533"/></svg></span>
+            <span class="cv-pay-badge" title="Mastercard"><svg width="28" height="17" viewBox="0 0 36 22" fill="none" aria-hidden="true"><circle cx="13" cy="11" r="9" fill="#EB001B"/><circle cx="23" cy="11" r="9" fill="#F79E1B"/><path d="M18 3.9a9 9 0 0 0 0 14.2 9 9 0 0 0 0-14.2z" fill="#FF5F00"/></svg></span>
+            <span class="cv-pay-badge" title="American Express" style="background:#006FCF;color:#fff;font-weight:800;font-size:10px;letter-spacing:0.06em;padding:0 0.45rem;">AMEX</span>
+            <span class="cv-pay-badge" title="Bank Transfer / SWIFT" style="color:#0F2C23;font-weight:700;font-size:9.5px;letter-spacing:0.04em;">SWIFT</span>
+          </div>
+          <div class="cv-footer__socials" aria-label="Follow Ceylon Voyage Sri Lanka">
+            <a href="contact.html" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg></a>
+            <a href="contact.html" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="contact.html" aria-label="YouTube"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="cv-footer__bottom">
+        <div>&copy; <span id="footer-year">2026</span> Ceylon Voyage Sri Lanka. All rights reserved.</div>
+        <nav class="cv-footer__legal-links" aria-label="Policies">
+          <a href="terms-conditions.html">Terms and Conditions</a>
+          <span class="cv-footer__sep" aria-hidden="true">|</span>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <span class="cv-footer__sep" aria-hidden="true">|</span>
+          <a href="cancellation-policy.html">Cancellation Policy</a>
+          <span class="cv-footer__sep" aria-hidden="true">|</span>
+          <a href="cookie-policy.html">Cookie Policy</a>
+        </nav>
+      </div>
+      <div class="cv-footer__credit">Crafted with distinction by <a href="https://infiniteweb.dev/" target="_blank" rel="noopener">Infinite Web Design</a></div>
+    </div>
+  </footer>
+
+  <script src="js/site-config.js?v=1" defer></script>
+  <script src="js/main.js?v=33" defer></script>
+  <script src="js/translator.js?v=1" defer></script>
+  <script src="js/sl-motion.js?v=1" defer></script>
+</body>
+</html>

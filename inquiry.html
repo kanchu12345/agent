@@ -223,6 +223,17 @@
               </div>
 
               <div class="inq-field inq-field--full">
+                <label class="inq-label" for="inq-vehicle">Preferred Vehicle (<a href="fleet.html" style="color:#0E7474;text-decoration:underline;">View Fleet &rarr;</a>)</label>
+                <select class="inq-select" id="inq-vehicle">
+                  <option value="">Recommend best vehicle for my group</option>
+                  <option value="Luxury Sedan / Hybrid Car">Luxury Sedan / Hybrid Car (1–2 Guests)</option>
+                  <option value="Comfort Touring SUV">Comfort Touring SUV (1–4 Guests)</option>
+                  <option value="High-Roof Touring Van">High-Roof Touring Van (4–9 Guests)</option>
+                  <option value="Mini Coach / Tour Coach">Mini Coach / Tour Coach (10–30+ Guests)</option>
+                </select>
+              </div>
+
+              <div class="inq-field inq-field--full">
                 <label class="inq-label" for="inq-package">Selected Tour / Route (Auto-Filled)</label>
                 <input class="inq-input" id="inq-package" type="text" placeholder="Optional — e.g. 10-Day Classic Sri Lanka Loop">
               </div>
@@ -239,6 +250,35 @@
             </div>
             <div class="inq-status" id="inq-status" role="status" aria-live="polite" hidden></div>
           </form>
+        </div>
+
+        <!-- Compact Visual Vehicle Fleet Picker -->
+        <div style="max-width:860px;margin:2.5rem auto 0;">
+          <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0.75rem;margin-bottom:1.15rem;padding-bottom:0.75rem;border-bottom:1px solid rgba(15,44,35,0.14);">
+            <div>
+              <span style="display:block;font-size:0.68rem;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:#0E7474;margin-bottom:0.25rem;">Private Transport</span>
+              <h2 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;font-weight:600;color:#0F2C23;">Select Your Preferred Vehicle</h2>
+            </div>
+            <a href="fleet.html" style="font-size:0.8rem;font-weight:700;color:#8F6A1B;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;">View Full Fleet &rarr;</a>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:1rem;">
+            <button type="button" class="inq-fleet-pick" data-vehicle="Luxury Sedan / Hybrid Car" style="text-align:left;padding:0;background:#fff;border:1px solid rgba(15,44,35,0.14);border-radius:5px;overflow:hidden;cursor:pointer;">
+              <img src="assets/images/fleet/fleet-sedan.webp" alt="Luxury Sedan / Hybrid Car" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
+              <div style="padding:0.75rem 0.85rem;"><strong style="display:block;font-size:0.86rem;color:#0F2C23;">Luxury Sedan</strong><span style="font-size:0.74rem;color:#526068;">1–2 Guests &middot; Hybrid AC</span></div>
+            </button>
+            <button type="button" class="inq-fleet-pick" data-vehicle="Comfort Touring SUV" style="text-align:left;padding:0;background:#fff;border:1px solid rgba(15,44,35,0.14);border-radius:5px;overflow:hidden;cursor:pointer;">
+              <img src="assets/images/fleet/fleet-suv.webp" alt="Comfort Touring SUV" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
+              <div style="padding:0.75rem 0.85rem;"><strong style="display:block;font-size:0.86rem;color:#0F2C23;">Comfort SUV</strong><span style="font-size:0.74rem;color:#526068;">1–4 Guests &middot; Hill Ready</span></div>
+            </button>
+            <button type="button" class="inq-fleet-pick" data-vehicle="High-Roof Touring Van" style="text-align:left;padding:0;background:#fff;border:1px solid rgba(15,44,35,0.14);border-radius:5px;overflow:hidden;cursor:pointer;">
+              <img src="assets/images/fleet/fleet-van.webp" alt="High-Roof Touring Van" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
+              <div style="padding:0.75rem 0.85rem;"><strong style="display:block;font-size:0.86rem;color:#0F2C23;">High-Roof Van</strong><span style="font-size:0.74rem;color:#526068;">4–9 Guests &middot; Families</span></div>
+            </button>
+            <button type="button" class="inq-fleet-pick" data-vehicle="Mini Coach / Tour Coach" style="text-align:left;padding:0;background:#fff;border:1px solid rgba(15,44,35,0.14);border-radius:5px;overflow:hidden;cursor:pointer;">
+              <img src="assets/images/fleet/fleet-coach.webp" alt="Mini Coach / Tour Coach" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
+              <div style="padding:0.75rem 0.85rem;"><strong style="display:block;font-size:0.86rem;color:#0F2C23;">Mini Coach</strong><span style="font-size:0.74rem;color:#526068;">10–30+ Guests &middot; Groups</span></div>
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -345,9 +385,27 @@
       var params = new URLSearchParams(window.location.search);
       var tour = params.get('tour') || '';
       var dest = params.get('dest') || '';
+      var vehicle = params.get('vehicle') || '';
+      var vehicleSel = document.getElementById('inq-vehicle');
       if (tour && document.getElementById('inq-package')) {
         document.getElementById('inq-package').value = dest ? (tour + ' (via ' + dest + ')') : tour;
       }
+      if (vehicle && vehicleSel) {
+        vehicleSel.value = vehicle;
+      }
+      document.querySelectorAll('.inq-fleet-pick').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var v = btn.getAttribute('data-vehicle') || '';
+          if (vehicleSel) {
+            vehicleSel.value = v;
+            vehicleSel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          document.querySelectorAll('.inq-fleet-pick').forEach(function (b) {
+            b.style.borderColor = (b === btn) ? '#C89B3C' : 'rgba(15,44,35,0.14)';
+            b.style.boxShadow = (b === btn) ? '0 0 0 2px #C89B3C' : 'none';
+          });
+        });
+      });
       var form = document.getElementById('cv-detailed-inquiry-form');
       var status = document.getElementById('inq-status');
       form?.addEventListener('submit', function (e) {
