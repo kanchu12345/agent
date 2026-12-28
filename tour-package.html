@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=82">
   <link rel="stylesheet" href="css/destinations.css?v=8">
-  <link rel="stylesheet" href="css/tours.css?v=17">
+  <link rel="stylesheet" href="css/tours.css?v=18">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <script type="application/ld+json" id="pkg-jsonld">
   {
@@ -751,7 +751,7 @@
       var doneCount = 0;
       function markReady() {
         doneCount += 1;
-        if (doneCount === 2) loadScript('js/tour-package.js?v=17');
+        if (doneCount === 2) loadScript('js/tour-package.js?v=18');
       }
       loadScript('js/tours-index.js?v=1', markReady, markReady);
       if (slug) {

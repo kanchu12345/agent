@@ -155,24 +155,29 @@
     }).join('');
   }
 
-  // Compact Visual Journey Plan Cards
+  // Rich Visual Journey Timeline Cards (fixes Option B step.description & step.label!)
   const timelineEl = document.getElementById('pkg-timeline');
   if (timelineEl) {
-    timelineEl.innerHTML = (pkg.itinerary || []).map((step) => {
-      const firstLine = cleanAmp(String(step.desc || '').split(/(?<=\.)\s+/)[0] || '');
+    timelineEl.innerHTML = (pkg.itinerary || []).map((step, idx) => {
+      const numStr = String(step.day || (idx + 1)).padStart(2, '0');
+      const dayLabel = cleanAmp(step.label || `DAY ${numStr}`);
+      const fullDesc = cleanAmp(step.description || step.desc || '');
       const stopChips = Array.isArray(step.stops) && step.stops.length
-        ? `<div class="pkg-step-chips">${step.stops.slice(0, 3).map((st) => `<span>${cleanAmp(st)}</span>`).join('')}</div>`
+        ? `<div class="pkg-step-chips">${step.stops.slice(0, 4).map((st) => `<span>${cleanAmp(st)}</span>`).join('')}</div>`
         : '';
       const shortDrive = cleanAmp(String(step.drive || '').split('·').slice(-2).join('·').trim());
       return `
-        <article class="pkg-step-card">
-          <div class="pkg-step-card__head">
-            <span class="pkg-day__badge">${cleanAmp(step.day || step.badge)}</span>
-            <span class="pkg-step-card__drive">${shortDrive}</span>
+        <article class="pkg-step-card pkg-tl-card">
+          <div class="pkg-tl-marker" aria-hidden="true">${numStr}</div>
+          <div class="pkg-tl-body">
+            <div class="pkg-step-card__head">
+              <span class="pkg-tl-day">${dayLabel}</span>
+              ${shortDrive ? `<span class="pkg-step-card__drive">${shortDrive}</span>` : ''}
+            </div>
+            <h3 class="pkg-step-card__title">${cleanAmp(step.title)}</h3>
+            ${fullDesc ? `<p class="pkg-step-card__desc">${fullDesc}</p>` : ''}
+            ${stopChips}
           </div>
-          <h3 class="pkg-step-card__title">${cleanAmp(step.title)}</h3>
-          ${stopChips}
-          <p class="pkg-step-card__desc">${firstLine}</p>
         </article>
       `;
     }).join('');
