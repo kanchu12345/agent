@@ -62,11 +62,18 @@
   const TOPIC_VISUALS = {
     day: ['assets/images/sltda/colombo.webp', 'assets/images/tours/kandy-temple-of-tooth.webp'],
     round: ['assets/images/tours/nine-arch-bridge-train.webp', 'assets/images/tours/sigiriya-pidurangala-view.webp'],
-    ramayana: ['assets/images/tours/seetha-amman-temple.webp', 'assets/images/tours/ravana-falls-ella.webp'],
-    honeymoon: ['assets/images/tours/ceylon-tea-bungalow-villa.webp', 'assets/images/tours/mirissa-coconut-tree-hill.webp'],
-    'east-coast': ['assets/images/tours/trincomalee-nilaveli-beach.webp', 'assets/images/tours/koneswaram-temple-trincomalee.webp'],
-    wildlife: ['assets/images/tours/yala-leopard.webp', 'assets/images/tours/udawalawe-elephants.webp'],
-    beach: ['assets/images/tours/unawatuna-golden-beach.webp', 'assets/images/tours/sri-lanka-south-coast-surf.webp'],
+    cultural: ['assets/images/tours-lotus/cultural/sigiriya-1.webp', 'assets/images/tours-lotus/cultural/dambulla-cave-temple-2.webp'],
+    'buddhist-heritage': ['assets/images/tours-lotus/buddhist-heritage/ruwanwelisaya-2.webp', 'assets/images/tours-lotus/buddhist-heritage/temple-of-the-tooth-4.webp'],
+    wildlife: ['assets/images/tours-lotus/wildlife/yala-leopard-1.webp', 'assets/images/tours-lotus/wildlife/minneriya-elephant-gathering-2.webp'],
+    beach: ['assets/images/tours-lotus/beach/mirissa-1.webp', 'assets/images/tours-lotus/beach/pasikudah-5.webp'],
+    'hill-country': ['assets/images/tours-lotus/hill-country/nine-arches-bridge-1.webp', 'assets/images/tours-lotus/hill-country/nuwara-eliya-tea-2.webp'],
+    ayurvedic: ['assets/images/tours-lotus/ayurveda/herbal-treatment-1.webp', 'assets/images/tours-lotus/ayurveda/sri-lanka-yoga-3.webp'],
+    honeymoon: ['assets/images/tours-lotus/honeymoon/seaside-villa-1.webp', 'assets/images/tours-lotus/honeymoon/mirissa-sunset-2.webp'],
+    family: ['assets/images/tours-lotus/family/scenic-train-ride-2.webp', 'assets/images/tours-lotus/family/kosgoda-turtle-hatchery-1.webp'],
+    adventure: ['assets/images/tours-lotus/adventure/kitulgala-rafting-1.webp', 'assets/images/tours-lotus/adventure/knuckles-trek-4.webp'],
+    golf: ['assets/images/tours-lotus/golf/ceylon-championship-golf-1.webp', 'assets/images/tours-lotus/hill-country/nuwara-eliya-tea-2.webp'],
+    ramayana: ['assets/images/tours-lotus/ramayana/seetha-amman-temple-1.webp', 'assets/images/tours-lotus/ramayana/ravana-falls-2.webp'],
+    'east-coast': ['assets/images/tours-lotus/beach/pasikudah-5.webp', 'assets/images/tours-lotus/beach/nilaveli-6.webp'],
     all: ['assets/images/tours/nine-arch-bridge-train.webp', 'assets/images/tours/galle-dutch-fort-lighthouse.webp']
   };
 
